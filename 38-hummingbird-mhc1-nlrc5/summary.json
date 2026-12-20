@@ -1,0 +1,70 @@
+{
+  "conjecture_id": 38,
+  "title": "Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells",
+  "source_url": "https://conjectures.claude.com/genome-gazing/38",
+  "audit_date": "2026-12-20",
+  "verdict": "STRONGLY_CONFIRMED_AND_EXTENDED",
+  "summary": "All core genomic, syntenic, reading-frame, and spleen RNA-seq claims of Conjecture #38 are independently replicated on raw assemblies and 6.23M raw spleen RNA-seq reads, with zero intact MHC-I, B2M, CD8A, CD8B, TAP1, or TAP2 transcripts detected in two Anna's hummingbird spleens despite strong expression of MHC-II, CD74, CIITA, CD4, CD3E, CD28, and CD5. Independently extended by discovering a shared ancestral >92% deletion and frameshift of NLRC5 (MHC-I master transactivator) in the gapless CPNE2-CETP locus across all 7 hummingbird species (0 spleen RNA-seq reads vs 696 locus / 30 strict DIAMOND reads in common swift) and loss/silencing of TAPBPR.",
+  "genomes_audited": {
+    "outgroups": [
+      "GCF_020740795.1 (Apus apus, common swift)",
+      "GCF_016699485.2 (Gallus gallus, chicken)"
+    ],
+    "hummingbirds": [
+      "GCF_003957555.1 (Calypte anna, Anna's hummingbird)",
+      "GCF_036169615.1 (Heliangelus exortis, tourmaline sunangel)",
+      "GCA_023079485.1 (Archilochus colubris, ruby-throated hummingbird)",
+      "GCA_023637945.2 (Phaethornis superciliosus, long-tailed hermit — basal hermit)",
+      "GCA_038090715.1 (Florisuga fusca, black jacobin — basal topaz)",
+      "GCA_055772915.1 (Campylopterus hemileucurus, violet sabrewing — restored B2M frame)",
+      "GCA_055772935.1 (Campylopterus largipennis, gray-breasted sabrewing — restored B2M frame)"
+    ]
+  },
+  "syntenic_lesions": {
+    "B2M_exon2": {
+      "swift_length_bp": 279,
+      "ancestral_deletion": "5-bp deletion (AGACG) at swift exon 2 pos 31-35, present in all 7 hummingbirds including basal topaz and hermit",
+      "premature_stops_non_sabrewing": "1-6 stops in exon 2",
+      "sabrewing_restoration": "Campylopterus hemileucurus and C. largipennis carry a net -6 bp compound indel (+1 bp A / -7 bp CGCCGTG), restoring a 273-bp stop-free reading frame"
+    },
+    "CD8A_CD8B": {
+      "swift_RMND5A_KRCC1_kb": 57.75,
+      "hummingbird_RMND5A_KRCC1_kb_range": [33.95, 38.47],
+      "gapless_hummingbird_assemblies": "6 of 7 (N=0)",
+      "CD8A_max_aa_hummingbirds": "72-91 of 234 aa (missing C-terminal Ig, hinge, TM, cytoplasmic tail)",
+      "CD8B_exon3_donor": "Mutated GT->GG in 6/7 hummingbirds (GT->TA in H. exortis); exons 4-5 (TM + tail) deleted in 7/7"
+    },
+    "NLRC5_extension": {
+      "swift_CPNE2_CETP_kb": 62.70,
+      "swift_NLRC5_coverage_pct": 76.9,
+      "hummingbird_NLRC5_coverage_pct_range": [5.4, 8.0],
+      "shared_indels": "+14 bp and +4 bp frameshifting indels in degraded exon 4 remnant across all 7 hummingbirds"
+    }
+  },
+  "rnaseq_spleen_audit": {
+    "libraries": {
+      "SRR26500052": {"species": "Apus apus (common swift)", "reads_analyzed": 1069275},
+      "SRR26486703": {"species": "Calypte anna (Anna's spleen #1)", "reads_analyzed": 4000000},
+      "SRR26486731": {"species": "Calypte anna (Anna's spleen #2)", "reads_analyzed": 1164348}
+    },
+    "strict_counts_and_rpm": {
+      "MHCI_groove_TM": {"SRR26500052": [178, 166.47], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "B2M_diamond": {"SRR26500052": [287, 268.41], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "B2M_native_exons1_3": {"SRR26500052": [367, 343.22], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "CD8A_diamond": {"SRR26500052": [4, 3.74], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "CD8B_diamond": {"SRR26500052": [2, 1.87], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "TAP1_TAP2_adjudicated": {"SRR26500052": [67, 62.66], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "NLRC5_diamond": {"SRR26500052": [30, 28.06], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "NLRC5_native_locus": {"SRR26500052": [696, 650.91], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "TAPBPR_diamond": {"SRR26500052": [25, 23.38], "SRR26486703": [0, 0.0], "SRR26486731": [0, 0.0]},
+      "MHCII_A": {"SRR26500052": [718, 671.48], "SRR26486703": [2036, 509.0], "SRR26486731": [964, 827.93]},
+      "MHCII_B": {"SRR26500052": [1125, 1052.11], "SRR26486703": [4167, 1041.75], "SRR26486731": [2083, 1788.98]},
+      "CD74": {"SRR26500052": [1454, 1359.8], "SRR26486703": [10404, 2601.0], "SRR26486731": [3114, 2674.46]},
+      "CIITA": {"SRR26500052": [42, 39.28], "SRR26486703": [246, 61.5], "SRR26486731": [112, 96.19]},
+      "CD4": {"SRR26500052": [41, 38.34], "SRR26486703": [212, 53.0], "SRR26486731": [39, 33.5]},
+      "CD3E": {"SRR26500052": [49, 45.83], "SRR26486703": [142, 35.5], "SRR26486731": [45, 38.65]},
+      "CD28": {"SRR26500052": [2, 1.87], "SRR26486703": [32, 8.0], "SRR26486731": [7, 6.01]},
+      "CD5": {"SRR26500052": [3, 2.81], "SRR26486703": [56, 14.0], "SRR26486731": [23, 19.75]}
+    }
+  }
+}
