@@ -1,0 +1,51 @@
+{
+  "extracted_pairs_total": 26306,
+  "extracted_pairs_dedup": 16378,
+  "ch2_junction_total": {
+    "hinge_to_CH2": 10148,
+    "unspliced_intron": 427,
+    "J_to_CH2": 3440,
+    "other": 1600
+  },
+  "ch2_junction_dedup": {
+    "hinge_to_CH2": 5620,
+    "unspliced_intron": 315,
+    "J_to_CH2": 2748,
+    "other": 920
+  },
+  "j_to_ch2_share_total_pct": 25.32,
+  "j_to_ch2_share_dedup_pct": 32.84,
+  "unique_offsets_j_to_ch2": 64,
+  "unique_offsets_hinge_to_ch2": 64,
+  "by_group_class_dedup": {
+    "G07:hinge_to_CH2": 2590,
+    "H1_12_14:hinge_to_CH2": 2701,
+    "H1_12_14:unspliced_intron": 207,
+    "H1_12_14:J_to_CH2": 2740,
+    "G07:other": 344,
+    "G11:hinge_to_CH2": 56,
+    "G10:hinge_to_CH2": 263,
+    "G09:other": 21,
+    "H1_12_14:other": 537,
+    "G15:other": 12,
+    "G10:other": 4,
+    "G07:unspliced_intron": 98,
+    "G09:hinge_to_CH2": 5,
+    "G09:unspliced_intron": 1,
+    "G15:hinge_to_CH2": 5,
+    "G08:other": 2,
+    "G07:J_to_CH2": 8,
+    "G10:unspliced_intron": 8,
+    "G15:unspliced_intron": 1
+  },
+  "a93_linkage_dedup": {
+    "J_to_CH2_A93": 237,
+    "J_to_CH2_G93": 1,
+    "hinge_to_CH2_A93": 3,
+    "hinge_to_CH2_G93": 436
+  },
+  "fr2_h1_kabat44": {},
+  "fr2_h1_kabat47": {},
+  "fr2_conv_kabat44": {},
+  "fr2_conv_kabat47": {}
+}

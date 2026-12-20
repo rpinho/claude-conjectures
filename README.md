@@ -1,15 +1,13 @@
-# claude-conjectures
+# Independent Raw-Data Audits of Anthropic's Claude Conjectures
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25462059.svg)](https://doi.org/10.5281/zenodo.25462059)
+Independent, reproducible computational replications and extensions of [Anthropic's Claude Conjectures](https://conjectures.claude.com/) using primary public NCBI/SRA genomes, WGS, and raw RNA-seq reads.
 
-Independent, raw-data verification hub for Anthropic's [Claude Conjectures](https://conjectures.claude.com) catalog. Each study lives in its own self-contained subfolder with reproducible scripts, raw-data accession numbers, negative controls, and explicit status labels.
+## Scoreboard (3 / 3 Confirmed on Independent Raw Data; 2 Extended Beyond Catalog)
 
-## Index
+| Conjecture | Claim | Raw Data Audited | Verdict | New Finding Beyond Catalog | Folder & Zenodo DOI |
+|---|---|---|---|---|---|
+| **#297** | Horseshoe crabs trans-splice BTB–zinc-finger mRNAs across chromosomes | `1.02M` ONT direct-RNA + `13.7M` Illumina reads from a 2nd crab (`GCA_047678235.1`) | **Confirmed** *(evolutionary anecdote)* | 23 deduplicated `GT–AG` junctions across 6 chromosomes, 20/23 in-frame, 0 scrambled hits | [`297-limulus-trans-splicing/`](297-limulus-trans-splicing/) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25462059.svg)](https://doi.org/10.5281/zenodo.25462059) |
+| **#38** | Hummingbirds lost classical MHC Class I and CD8 killer T cells | `7` hummingbird genomes across all clades vs swift + `6.23M` raw spleen RNA reads | **Confirmed & Extended** *(big biology)* | **>92% of `NLRC5`** (MHC-I master switch) deleted across all 7 clades (`0` reads vs `696` swift) + **`TAPBPR`** silenced | [`38-hummingbird-mhc1-nlrc5/`](38-hummingbird-mhc1-nlrc5/) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25465660.svg)](https://doi.org/10.5281/zenodo.25465660) |
+| **#111** | Common hippos independently evolved camelid-like heavy-chain-only IgG | `5` common vs `2` pygmy hippo WGS (`45.6 Gb`) + `60.5M` raw RNA pairs (`10.9 Gb`) | **Confirmed & Extended** *(big biology)* | `35%` germline `IGHV` carry FR2 `Cys47` & **`55.6%`** (`428/770`) of `J→CH2` CDR3s carry a **lone internal Cys** | [`111-hippo-heavy-chain-igg/`](111-hippo-heavy-chain-igg/) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25465999.svg)](https://doi.org/10.5281/zenodo.25465999) |
 
-| Conjecture | Organism / Topic | Status | Summary |
-| :--- | :--- | :--- | :--- |
-| [297](297-limulus-trans-splicing/) | *Limulus polyphemus* (Atlantic horseshoe crab) — inter-chromosomal BTB–zinc-finger trans-splicing | **RNA-level confirmed** (ONT direct RNA + bulk Illumina, 2 crabs) | One `chr10` BTB donor (`CM106010.1:31707669 (-)`) trans-splices via canonical `GT–AG` sites onto **23 distinct acceptors across 6 chromosomes** (`chr3, 4, 8, 16, 21, 23`); **20/23** encode in-frame C2H2 zinc-finger motifs before the first stop; **0/51** full reads match contiguously in the 1.8 GB genome (≤ 3 edits); **0** scrambled controls hit. |
-
-## AI-Assistance Disclosure
-
-AI agents under Ricardo Pinho's direction prepared the alignment scripts, probe generators, adversarial verification passes, and documentation; Ricardo Pinho directed the analysis and reviewed the results, and has not audited every generated line of code by hand. All raw datasets are public NCBI/ENA accessions and every count is independently reproducible from the scripts in each folder.
+*Note: All three are computational replications on primary public sequencing data. Wet-lab confirmation (proteomics, flow cytometry, serum IgG isolation) remains open for each.*

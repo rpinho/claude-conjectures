@@ -1,0 +1,71 @@
+{
+  "conjecture_id": 111,
+  "title": "Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids",
+  "audit_date": "2026-12-20",
+  "verdict": "REPLICATED_AND_EXTENDED_COMPUTATIONALLY_WETLAB_OPEN",
+  "genomic_audit": {
+    "reference_assembly": "GCF_030028045.1",
+    "chromosome": "NC_080189.1",
+    "ighg_gene_count": 9,
+    "h1_gene_id": "LOC130852013",
+    "h1_coords_minus_strand": "NC_080189.1:187761597-187764520",
+    "exact_ch1_deletion_bp": 1091,
+    "closest_paralogs": ["LOC130852014", "LOC130852012"],
+    "breakpoint_60bp": "AGGCCACAGACAGGCCTGCAGGCCTGCACC|TGCCAACACCAGGCCCTGCCCTAAGCCCAC",
+    "hinge_donor_mutation": "GT->AT (GTAATT->ATAATT)",
+    "ch2_a93_unique_among_9_ighg": true,
+    "ch2_ch3_orf_intact": true,
+    "second_ch1_less_gene": "LOC130852015",
+    "pygmy_hippo_assembly_checked": "GCA_023065765.1 (CM041152.1:185185493-185585493)",
+    "pygmy_assembly_h1_markers": {"H1_del_bp": 0, "H1_hinge_AT": 0, "H1_CH2_A93": 0},
+    "camel_control": "GCF_000767855.1 (NW_011509943.1): intact CH1 exon with GT->AT (ATAAG) 5' splice donor",
+    "hippo_germline_ighv_fr2_count": 20,
+    "hippo_germline_ighv_kabat47": {"W": 11, "C": 7, "Y": 1, "G": 1},
+    "hippo_germline_ighv_kabat44": {"G": 19, "E": 1},
+    "hippo_germline_ighv_tetrads": {"GLEW": 11, "GLEC": 6, "ELEC": 1, "GLEY": 1, "GLEG": 1}
+  },
+  "rnaseq_audit_SRR2183469": {
+    "spots_scanned": 60470753,
+    "fraction_of_run": 1.0,
+    "extracted_igg_pairs_total": 26306,
+    "extracted_igg_pairs_dedup": 16378,
+    "j_to_ch2_total": 3440,
+    "hinge_to_ch2_total": 10148,
+    "j_to_ch2_share_total_pct": 25.32,
+    "j_to_ch2_dedup": 2748,
+    "hinge_to_ch2_dedup": 5620,
+    "j_to_ch2_share_dedup_pct": 32.84,
+    "unique_start_offsets_j_to_ch2": 64,
+    "unique_start_offsets_hinge_to_ch2": 64,
+    "unspliced_intron_dedup": 315,
+    "a93_linkage_dedup": {
+      "J_to_CH2_A93": 237,
+      "J_to_CH2_G93": 1,
+      "J_to_CH2_A93_pct": 99.58,
+      "hinge_to_CH2_A93": 3,
+      "hinge_to_CH2_G93": 436,
+      "hinge_to_CH2_A93_pct": 0.68,
+      "fisher_exact_p": 7.075e-181,
+      "odds_ratio": 34444.0
+    },
+    "second_ch1_less_gene_LOC130852015_dedup": {"J_to_CH2": 0, "hinge_to_CH2": 5},
+    "h1_cdr3_internal_cys": {
+      "unique_cdr3_bodies": 770,
+      "cys_0": 264,
+      "cys_1": 428,
+      "cys_2": 74,
+      "cys_3plus": 4,
+      "ge1_cys_pct": 65.71,
+      "lone_cys_1_pct": 55.58
+    }
+  },
+  "wgs_audit_7_animals": {
+    "spots_per_run": 24000000,
+    "common_hippo_runs_positive_for_del_bp": "5/5",
+    "pygmy_hippo_runs_positive_for_del_bp": "0/2",
+    "common_hippo_totals": {"gb": 31.20, "H1_del_bp": 12, "H1_hinge_AT": 6, "H1_CH2_A93": 6, "WT_L": 31, "WT_R": 6, "WT_GT": 31, "WT_G93": 18},
+    "pygmy_hippo_totals": {"gb": 14.37, "H1_del_bp": 0, "H1_hinge_AT": 0, "H1_CH2_A93": 0, "WT_L": 0, "WT_R": 20, "WT_GT": 22, "WT_G93": 14},
+    "fisher_exact_p_h1_vs_wt_conserved": 4.617e-07,
+    "fisher_exact_p_del_bp_vs_wt_r": 6.857e-06
+  }
+}
