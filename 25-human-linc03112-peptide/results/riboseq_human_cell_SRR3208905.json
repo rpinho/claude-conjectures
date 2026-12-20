@@ -1,0 +1,188 @@
+{
+  "species": "human_cell",
+  "fastqs": [
+    "SRR3208905_human_cell.fastq.gz"
+  ],
+  "raw_reads": 1525890,
+  "trimmed_reads": 1428463,
+  "ctrl_mapped_reads": 27079,
+  "target_mapped_reads": 1,
+  "ctrl_all_frame_counts": [
+    17952,
+    2944,
+    1484
+  ],
+  "ctrl_all_f0_frac": 0.8021,
+  "ctrl_high_per_lens": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "ctrl_high_per_frame_counts": [
+    17514,
+    2671,
+    1241
+  ],
+  "ctrl_high_per_f0_frac": 0.8174,
+  "psite_calibration": {
+    "24": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 954,
+      "ctrl_frame_counts": [
+        438,
+        273,
+        243
+      ],
+      "ctrl_f0_frac": 0.4591
+    },
+    "25": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 1151,
+      "ctrl_frame_counts": [
+        582,
+        459,
+        110
+      ],
+      "ctrl_f0_frac": 0.5056
+    },
+    "26": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 1509,
+      "ctrl_frame_counts": [
+        983,
+        277,
+        249
+      ],
+      "ctrl_f0_frac": 0.6514
+    },
+    "27": {
+      "offset": 12,
+      "start_peak_rel": -10,
+      "start_peak_count": 6,
+      "ctrl_cds_total": 2335,
+      "ctrl_frame_counts": [
+        1322,
+        667,
+        346
+      ],
+      "ctrl_f0_frac": 0.5662
+    },
+    "28": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 22,
+      "ctrl_cds_total": 6573,
+      "ctrl_frame_counts": [
+        5452,
+        969,
+        152
+      ],
+      "ctrl_f0_frac": 0.8295
+    },
+    "29": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 31,
+      "ctrl_cds_total": 7836,
+      "ctrl_frame_counts": [
+        7396,
+        262,
+        178
+      ],
+      "ctrl_f0_frac": 0.9438
+    },
+    "30": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 6,
+      "ctrl_cds_total": 2022,
+      "ctrl_frame_counts": [
+        1779,
+        37,
+        206
+      ],
+      "ctrl_f0_frac": 0.8798
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 1,
+    "frame_counts": [
+      1,
+      0,
+      0
+    ],
+    "frame_fracs": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "unique_psites_by_frame": [
+      1,
+      0,
+      0
+    ],
+    "p_f0_vs_third": 0.3333333333333333,
+    "p_f0_vs_f2": 0.5,
+    "overlapping_orf_full_counts": [
+      0,
+      1,
+      0
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      0,
+      0,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        102,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 1,
+    "frame_counts": [
+      1,
+      0,
+      0
+    ],
+    "frame_fracs": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "unique_psites_by_frame": [
+      1,
+      0,
+      0
+    ],
+    "p_f0_vs_third": 0.3333333333333333,
+    "p_f0_vs_f2": 0.5,
+    "overlapping_orf_full_counts": [
+      0,
+      1,
+      0
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      0,
+      0,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        102,
+        1
+      ]
+    ]
+  }
+}

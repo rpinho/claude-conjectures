@@ -1,0 +1,34 @@
+{
+  "runs": [
+    "rat_SRR11853159_hippo1",
+    "rat_SRR11853163_hippo2",
+    "rat_SRR11853167_somata1",
+    "rat_SRR11853170_somata2"
+  ],
+  "ctrl_all_frames": [
+    172468,
+    47805,
+    47176
+  ],
+  "ctrl_all_f0": 0.6449,
+  "ctrl_hi_frames": [
+    134644,
+    20375,
+    31316
+  ],
+  "ctrl_hi_f0": 0.7226,
+  "target_all_frames": [
+    11,
+    6,
+    6
+  ],
+  "target_all_f0": 0.4783,
+  "target_all_p_vs_third": 0.10687642996939448,
+  "target_hi_frames": [
+    9,
+    0,
+    5
+  ],
+  "target_hi_f0": 0.6429,
+  "target_hi_p_vs_third": 0.01743373206056746
+}

@@ -1,0 +1,63 @@
+{
+  "conjecture_id": 26,
+  "title": "Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L",
+  "verdict": "PARTIALLY_CONFIRMED",
+  "verdict_breakdown": {
+    "rnasel_dependent_uu_ua_mrna_deletions_bulk_rnaseq": "CONFIRMED",
+    "native_rna_existence_no_rt_nanopore_drna": "CONFIRMED",
+    "in_vivo_translation_and_specific_Asite_stop_pausing_riboseq": "WEAK_AND_CONFOUNDED"
+  },
+  "bulk_rnaseq_PRJNA510831": {
+    "wt_pIC_pooled_uu_ua_tx_dels": "49/288 (17.0%)",
+    "ko_pIC_pooled_uu_ua_tx_dels": "7/236 (3.0%)",
+    "odds_ratio": 6.71,
+    "fisher_p": 4.7036419189276854e-08,
+    "strict_left_aligned_4_rl_pairs_wt_vs_ko": "24 vs 0",
+    "strict_fisher_p": 3.6788586359694575e-07,
+    "wt_excess_over_shifted_3to8": 33.34,
+    "ko_excess_over_shifted_3to8": -3.5
+  },
+  "nanopore_drna_PRJNA1269731": {
+    "wt_25A_unannotated_uu_ua_cds": "176/4385 (4.01%)",
+    "wt_ctrl_unannotated_uu_ua_cds": "69/4952 (1.39%)",
+    "fisher_p_cds_frac": 1.1450033274308461e-15,
+    "strict_left_aligned_4_rl_pairs_25A_vs_ctrl": "63 vs 14",
+    "strict_rate_ratio_per_mapped_read": 5.02,
+    "strict_fisher_p": 2.5926527005057785e-10,
+    "out_of_frame_uu_ua_cds_25A_vs_ctrl": "96 vs 26",
+    "excess_over_shifted_25A_vs_ctrl": "53.5 vs -37.0"
+  },
+  "riboseq_PRJNA1021597": {
+    "wt_active_exclusive_rl_fps_per_1M_cds": 27.518,
+    "inactive_ko_ctrl_exclusive_rl_fps_per_1M_cds": 15.574,
+    "exclusive_rl_motif_fraction_active_vs_inactive": "56/244 (23.0%) vs 71/442 (16.1%)",
+    "exclusive_motif_fisher_p": 0.017730796843253845,
+    "wt_active_exclusive_rl_Asite_stop_vs_sense": {
+      "stop_inA": 3,
+      "stop_outA": 2,
+      "stop_frac": 0.6,
+      "sense_inA": 7,
+      "sense_outA": 38,
+      "sense_frac": 0.1556,
+      "OR_haldane": 7.19,
+      "fisher_p": 0.0482603031962091
+    },
+    "wt_active_exclusive_nonrl_Asite_stop_vs_sense": {
+      "stop_inA": 4,
+      "stop_outA": 1,
+      "stop_frac": 0.8,
+      "sense_inA": 28,
+      "sense_outA": 107,
+      "sense_frac": 0.2074,
+      "OR_haldane": 11.32,
+      "fisher_p": 0.009797107256310167
+    },
+    "inactive_ko_ctrl_Asite_stop_counts": {
+      "rl_stop_inA": 0,
+      "rl_stop_outA": 1,
+      "nonrl_stop_inA": 0,
+      "nonrl_stop_outA": 0
+    },
+    "canonical_stop_artifact_note": "1 of 3 WT_active_EXCLUSIVE rl_stop_inA hits (KRT81:1559-1583) lies 4 nt from the canonical annotated stop codon (CDS ends 1587); removing it leaves 2/4 (50%). Crucially, non-UU/UA control deletions (CT/AC, GT/CC, CT/AA, TA/TC) show even stronger A-site stop enrichment (4/5 = 80%, OR=11.32, P=0.0098)."
+  }
+}

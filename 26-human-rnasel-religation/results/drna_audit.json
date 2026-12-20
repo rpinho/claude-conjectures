@@ -1,0 +1,492 @@
+{
+  "WT_25A_dRNA": {
+    "label": "WT_25A_dRNA",
+    "fastq": "SRR33793356_dRNA_WT_25A.600k.fq.gz",
+    "mapped_fwd_mapq20_reads": 144245,
+    "distinct_all_tx_dels": 11612,
+    "distinct_rnasel_tx_dels": 882,
+    "distinct_all_cds_dels": 7252,
+    "distinct_rnasel_cds_dels": 223,
+    "distinct_non_rnasel_cds_dels": 7029,
+    "rnasel_cds_fraction": 0.0308,
+    "shifted_3to8_rnasel_cds_mean": 188.17,
+    "excess_rnasel_cds_over_shifted": 34.83,
+    "rnasel_cds_per_1M_mapped": 1545.98,
+    "rnasel_cds_reads": 359,
+    "non_rnasel_cds_reads": 15677,
+    "left_aligned_4_rl_pairs": 79,
+    "left_aligned_top10_dinuc_pairs": [
+      [
+        "AA_AG",
+        161
+      ],
+      [
+        "AG_AA",
+        154
+      ],
+      [
+        "AG_CA",
+        118
+      ],
+      [
+        "CA_AG",
+        114
+      ],
+      [
+        "TG_CA",
+        103
+      ],
+      [
+        "AG_AT",
+        98
+      ],
+      [
+        "AG_GA",
+        97
+      ],
+      [
+        "GA_AG",
+        89
+      ],
+      [
+        "CC_CA",
+        83
+      ],
+      [
+        "CT_CA",
+        80
+      ]
+    ],
+    "frame_rnasel": {
+      "2": 59,
+      "0": 102,
+      "1": 62
+    },
+    "frame_non_rnasel": {
+      "0": 3368,
+      "1": 1893,
+      "2": 1768
+    },
+    "distinct_genes_rnasel_cds": 189,
+    "top_genes_rnasel_cds": [
+      [
+        "FTL",
+        6
+      ],
+      [
+        "RPLP1",
+        4
+      ],
+      [
+        "EEF1A1",
+        4
+      ],
+      [
+        "RPS3",
+        3
+      ],
+      [
+        "RPL17",
+        3
+      ],
+      [
+        "CFAP36",
+        3
+      ],
+      [
+        "PDIA4",
+        3
+      ],
+      [
+        "RPS3A",
+        3
+      ],
+      [
+        "ALDH1A1",
+        3
+      ],
+      [
+        "RPL32",
+        2
+      ],
+      [
+        "RPLP0",
+        2
+      ],
+      [
+        "TBCB",
+        2
+      ],
+      [
+        "SLC3A2",
+        2
+      ],
+      [
+        "ALS2",
+        2
+      ],
+      [
+        "RPS16",
+        2
+      ]
+    ],
+    "median_del_len_rnasel": 57,
+    "example_juncs": [
+      {
+        "gene": "TUBA1B",
+        "d1": 506,
+        "d2": 577,
+        "del_len": 71,
+        "m5": "TT",
+        "m3": "TA",
+        "left_ctx": "CTTCTTGGTT",
+        "del_end_ctx": "TGATTA",
+        "right_ctx": "TGGCAAGAAG"
+      },
+      {
+        "gene": "FBL",
+        "d1": 682,
+        "d2": 712,
+        "del_len": 30,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "TGACCTCATT",
+        "del_end_ctx": "ATCATT",
+        "right_ctx": "CCTGTGATCG"
+      },
+      {
+        "gene": "RPS3",
+        "d1": 275,
+        "d2": 324,
+        "del_len": 49,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "GTGTAGAGTT",
+        "del_end_ctx": "AAGCTT",
+        "right_ctx": "TATGCTGAAA"
+      },
+      {
+        "gene": "RPL27A",
+        "d1": 296,
+        "d2": 434,
+        "del_len": 138,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "AATGCTGCTA",
+        "del_end_ctx": "AGATTA",
+        "right_ctx": "AGAGTGTTGG"
+      },
+      {
+        "gene": "RPL32",
+        "d1": 151,
+        "d2": 205,
+        "del_len": 54,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "TGTCAAAATT",
+        "del_end_ctx": "TTCCTT",
+        "right_ctx": "CAGCGTAACT"
+      },
+      {
+        "gene": "RPL37",
+        "d1": 60,
+        "d2": 90,
+        "del_len": 30,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "CGTCATCGTT",
+        "del_end_ctx": "CACGTT",
+        "right_ctx": "GTGCCGCCGC"
+      },
+      {
+        "gene": "RPLP0",
+        "d1": 560,
+        "d2": 932,
+        "del_len": 372,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "CTGCCTCATA",
+        "del_end_ctx": "TTGATA",
+        "right_ctx": "TCACAGAGGA"
+      },
+      {
+        "gene": "TBCB",
+        "d1": 601,
+        "d2": 715,
+        "del_len": 114,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "CATGTATGTA",
+        "del_end_ctx": "ATTATA",
+        "right_ctx": "GGTCTCACAG"
+      },
+      {
+        "gene": "VPS39",
+        "d1": 308,
+        "d2": 360,
+        "del_len": 52,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "ATGACCTATT",
+        "del_end_ctx": "CTGTTT",
+        "right_ctx": "ACTTGTGACC"
+      },
+      {
+        "gene": "RPL34",
+        "d1": 148,
+        "d2": 169,
+        "del_len": 21,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "ACCCCTGGTA",
+        "del_end_ctx": "TTTATA",
+        "right_ctx": "CCAAGAAGGT"
+      }
+    ]
+  },
+  "WT_Ctrl_dRNA": {
+    "label": "WT_Ctrl_dRNA",
+    "fastq": "SRR33793357_dRNA_WT_Ctrl.600k.fq.gz",
+    "mapped_fwd_mapq20_reads": 161066,
+    "distinct_all_tx_dels": 13188,
+    "distinct_rnasel_tx_dels": 560,
+    "distinct_all_cds_dels": 8344,
+    "distinct_rnasel_cds_dels": 131,
+    "distinct_non_rnasel_cds_dels": 8213,
+    "rnasel_cds_fraction": 0.0157,
+    "shifted_3to8_rnasel_cds_mean": 182.33,
+    "excess_rnasel_cds_over_shifted": -51.33,
+    "rnasel_cds_per_1M_mapped": 813.33,
+    "rnasel_cds_reads": 350,
+    "non_rnasel_cds_reads": 21363,
+    "left_aligned_4_rl_pairs": 32,
+    "left_aligned_top10_dinuc_pairs": [
+      [
+        "AA_AG",
+        203
+      ],
+      [
+        "AG_CA",
+        160
+      ],
+      [
+        "AG_AA",
+        145
+      ],
+      [
+        "CA_AG",
+        132
+      ],
+      [
+        "AG_GA",
+        117
+      ],
+      [
+        "TG_CA",
+        108
+      ],
+      [
+        "CT_CA",
+        103
+      ],
+      [
+        "AG_CT",
+        98
+      ],
+      [
+        "GA_AG",
+        96
+      ],
+      [
+        "AG_AT",
+        94
+      ]
+    ],
+    "frame_rnasel": {
+      "0": 73,
+      "1": 26,
+      "2": 32
+    },
+    "frame_non_rnasel": {
+      "2": 2097,
+      "0": 3931,
+      "1": 2185
+    },
+    "distinct_genes_rnasel_cds": 111,
+    "top_genes_rnasel_cds": [
+      [
+        "RPS3",
+        4
+      ],
+      [
+        "CFAP36",
+        3
+      ],
+      [
+        "RPL32",
+        3
+      ],
+      [
+        "PDIA4",
+        3
+      ],
+      [
+        "TBCB",
+        2
+      ],
+      [
+        "RPS16",
+        2
+      ],
+      [
+        "MMD",
+        2
+      ],
+      [
+        "TKT",
+        2
+      ],
+      [
+        "RPS17",
+        2
+      ],
+      [
+        "SLC30A6",
+        2
+      ],
+      [
+        "PPP6C",
+        2
+      ],
+      [
+        "ARRB2",
+        2
+      ],
+      [
+        "EEF1A1",
+        2
+      ],
+      [
+        "ATP9B",
+        2
+      ],
+      [
+        "ABI2",
+        2
+      ]
+    ],
+    "median_del_len_rnasel": 81,
+    "example_juncs": [
+      {
+        "gene": "ATP5MK",
+        "d1": 622,
+        "d2": 640,
+        "del_len": 18,
+        "m5": "TA",
+        "m3": "TT",
+        "left_ctx": "ACTGGTATTA",
+        "del_end_ctx": "ACTCTT",
+        "right_ctx": "ATACTCTCAC"
+      },
+      {
+        "gene": "CFAP36",
+        "d1": 315,
+        "d2": 391,
+        "del_len": 76,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "ATGTGAAGTT",
+        "del_end_ctx": "TTGTTT",
+        "right_ctx": "TTGATGATGA"
+      },
+      {
+        "gene": "SLC3A2",
+        "d1": 455,
+        "d2": 548,
+        "del_len": 93,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "TGCTGAGGTT",
+        "del_end_ctx": "GGGATT",
+        "right_ctx": "ACAGGCACCA"
+      },
+      {
+        "gene": "RPS3",
+        "d1": 275,
+        "d2": 324,
+        "del_len": 49,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "GTGTAGAGTT",
+        "del_end_ctx": "AAGCTT",
+        "right_ctx": "TATGCTGAAA"
+      },
+      {
+        "gene": "PITHD1",
+        "d1": 298,
+        "d2": 343,
+        "del_len": 45,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "GCTCCAAGTT",
+        "del_end_ctx": "TCCATT",
+        "right_ctx": "TACGGGCAAT"
+      },
+      {
+        "gene": "MCM4",
+        "d1": 1301,
+        "d2": 1424,
+        "del_len": 123,
+        "m5": "TT",
+        "m3": "TT",
+        "left_ctx": "AGTGAATGTT",
+        "del_end_ctx": "GGGATT",
+        "right_ctx": "ACAGGCATCT"
+      },
+      {
+        "gene": "FXR1",
+        "d1": 1162,
+        "d2": 1249,
+        "del_len": 87,
+        "m5": "TA",
+        "m3": "TT",
+        "left_ctx": "CAGATTGGTA",
+        "del_end_ctx": "AAGGTT",
+        "right_ctx": "CTAGGTCTTA"
+      },
+      {
+        "gene": "TBCB",
+        "d1": 601,
+        "d2": 715,
+        "del_len": 114,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "CATGTATGTA",
+        "del_end_ctx": "ATTATA",
+        "right_ctx": "GGTCTCACAG"
+      },
+      {
+        "gene": "GTF2I",
+        "d1": 1325,
+        "d2": 1389,
+        "del_len": 64,
+        "m5": "TA",
+        "m3": "TT",
+        "left_ctx": "TATCAATATA",
+        "del_end_ctx": "GCCTTT",
+        "right_ctx": "GCAAGGAAGC"
+      },
+      {
+        "gene": "RPL32",
+        "d1": 141,
+        "d2": 198,
+        "del_len": 57,
+        "m5": "TA",
+        "m3": "TA",
+        "left_ctx": "CAGACCGATA",
+        "del_end_ctx": "GTATTA",
+        "right_ctx": "TTTCCTTCAG"
+      }
+    ]
+  }
+}

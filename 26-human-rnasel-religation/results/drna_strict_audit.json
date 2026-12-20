@@ -1,0 +1,222 @@
+{
+  "WT_25A_dRNA": {
+    "label": "WT_25A_dRNA",
+    "mapped_reads": 144245,
+    "isoform_colinear_excluded": 145993,
+    "unannotated_all_tx_dels": 6971,
+    "unannotated_rnasel_tx_dels": 740,
+    "unannotated_all_cds_dels": 4385,
+    "unannotated_rnasel_cds_dels": 176,
+    "rnasel_cds_fraction": 0.0401,
+    "shifted_3to8_rnasel_cds_mean": 122.5,
+    "excess_rnasel_cds_over_shifted": 53.5,
+    "rnasel_cds_per_1M_mapped": 1220.15,
+    "rnasel_cds_reads": 185,
+    "left_aligned_4_rl_pairs": 63,
+    "left_aligned_top10_dinuc_pairs": [
+      [
+        "AA_AG",
+        108
+      ],
+      [
+        "AG_AA",
+        98
+      ],
+      [
+        "CA_AG",
+        65
+      ],
+      [
+        "AG_CA",
+        62
+      ],
+      [
+        "AG_GA",
+        62
+      ],
+      [
+        "AG_AT",
+        61
+      ],
+      [
+        "TG_CA",
+        60
+      ],
+      [
+        "GA_AG",
+        60
+      ],
+      [
+        "CC_CA",
+        54
+      ],
+      [
+        "CT_CA",
+        50
+      ]
+    ],
+    "frame_rnasel": {
+      "2": 48,
+      "0": 80,
+      "1": 48
+    },
+    "frame_non_rnasel": {
+      "2": 1035,
+      "0": 2074,
+      "1": 1100
+    },
+    "distinct_genes_rnasel_cds": 154,
+    "top_genes": [
+      [
+        "FTL",
+        6
+      ],
+      [
+        "RPLP1",
+        4
+      ],
+      [
+        "EEF1A1",
+        4
+      ],
+      [
+        "RPL17",
+        3
+      ],
+      [
+        "ALDH1A1",
+        3
+      ],
+      [
+        "RPLP0",
+        2
+      ],
+      [
+        "CFAP36",
+        2
+      ],
+      [
+        "RPL26",
+        2
+      ],
+      [
+        "FANCI",
+        2
+      ],
+      [
+        "TXNRD1",
+        2
+      ]
+    ]
+  },
+  "WT_Ctrl_dRNA": {
+    "label": "WT_Ctrl_dRNA",
+    "mapped_reads": 161066,
+    "isoform_colinear_excluded": 156906,
+    "unannotated_all_tx_dels": 7618,
+    "unannotated_rnasel_tx_dels": 438,
+    "unannotated_all_cds_dels": 4952,
+    "unannotated_rnasel_cds_dels": 69,
+    "rnasel_cds_fraction": 0.0139,
+    "shifted_3to8_rnasel_cds_mean": 106.0,
+    "excess_rnasel_cds_over_shifted": -37.0,
+    "rnasel_cds_per_1M_mapped": 428.4,
+    "rnasel_cds_reads": 87,
+    "left_aligned_4_rl_pairs": 14,
+    "left_aligned_top10_dinuc_pairs": [
+      [
+        "AA_AG",
+        124
+      ],
+      [
+        "AG_CA",
+        89
+      ],
+      [
+        "AG_AA",
+        79
+      ],
+      [
+        "CA_AG",
+        74
+      ],
+      [
+        "AG_GA",
+        70
+      ],
+      [
+        "CT_AG",
+        64
+      ],
+      [
+        "AG_CT",
+        60
+      ],
+      [
+        "TG_CA",
+        60
+      ],
+      [
+        "CT_CA",
+        56
+      ],
+      [
+        "AG_AT",
+        56
+      ]
+    ],
+    "frame_rnasel": {
+      "0": 43,
+      "1": 12,
+      "2": 14
+    },
+    "frame_non_rnasel": {
+      "0": 2449,
+      "2": 1157,
+      "1": 1277
+    },
+    "distinct_genes_rnasel_cds": 65,
+    "top_genes": [
+      [
+        "CFAP36",
+        2
+      ],
+      [
+        "PDIA4",
+        2
+      ],
+      [
+        "ARRB2",
+        2
+      ],
+      [
+        "EEF1A1",
+        2
+      ],
+      [
+        "ATP5MK",
+        1
+      ],
+      [
+        "SLC3A2",
+        1
+      ],
+      [
+        "PITHD1",
+        1
+      ],
+      [
+        "FXR1",
+        1
+      ],
+      [
+        "GTF2I",
+        1
+      ],
+      [
+        "LSM5",
+        1
+      ]
+    ]
+  }
+}

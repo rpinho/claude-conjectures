@@ -1,0 +1,241 @@
+{
+  "species": "rat_SRR11853159_hippo1",
+  "fastqs": [
+    "SRR11853159_rat_hippo.fastq.gz"
+  ],
+  "raw_reads": 5827474,
+  "trimmed_reads": 4692863,
+  "ctrl_mapped_reads": 113000,
+  "target_mapped_reads": 11,
+  "ctrl_all_frame_counts": [
+    79370,
+    9169,
+    15708
+  ],
+  "ctrl_all_f0_frac": 0.7614,
+  "ctrl_high_per_lens": [
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "ctrl_high_per_frame_counts": [
+    77461,
+    7442,
+    15190
+  ],
+  "ctrl_high_per_f0_frac": 0.7739,
+  "psite_calibration": {
+    "24": {
+      "offset": 11,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 3022,
+      "ctrl_frame_counts": [
+        1816,
+        639,
+        567
+      ],
+      "ctrl_f0_frac": 0.6009
+    },
+    "25": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 23,
+      "ctrl_cds_total": 3785,
+      "ctrl_frame_counts": [
+        2729,
+        810,
+        246
+      ],
+      "ctrl_f0_frac": 0.721
+    },
+    "26": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 19,
+      "ctrl_cds_total": 4154,
+      "ctrl_frame_counts": [
+        1909,
+        1727,
+        518
+      ],
+      "ctrl_f0_frac": 0.4596
+    },
+    "27": {
+      "offset": 11,
+      "start_peak_rel": -11,
+      "start_peak_count": 45,
+      "ctrl_cds_total": 11804,
+      "ctrl_frame_counts": [
+        8287,
+        841,
+        2676
+      ],
+      "ctrl_f0_frac": 0.7021
+    },
+    "28": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 195,
+      "ctrl_cds_total": 46779,
+      "ctrl_frame_counts": [
+        42849,
+        3249,
+        681
+      ],
+      "ctrl_f0_frac": 0.916
+    },
+    "29": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 41,
+      "ctrl_cds_total": 27983,
+      "ctrl_frame_counts": [
+        16932,
+        277,
+        10774
+      ],
+      "ctrl_f0_frac": 0.6051
+    },
+    "30": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 10,
+      "ctrl_cds_total": 6076,
+      "ctrl_frame_counts": [
+        4471,
+        1432,
+        173
+      ],
+      "ctrl_f0_frac": 0.7358
+    },
+    "31": {
+      "offset": 13,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 644,
+      "ctrl_frame_counts": [
+        377,
+        194,
+        73
+      ],
+      "ctrl_f0_frac": 0.5854
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 10,
+    "frame_counts": [
+      7,
+      0,
+      3
+    ],
+    "frame_fracs": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "unique_psites_by_frame": [
+      5,
+      0,
+      2
+    ],
+    "p_f0_vs_third": 0.019661636945587535,
+    "p_f0_vs_f2": 0.1718749999999999,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        102,
+        3
+      ],
+      [
+        86,
+        2
+      ],
+      [
+        457,
+        1
+      ],
+      [
+        84,
+        1
+      ],
+      [
+        104,
+        1
+      ],
+      [
+        123,
+        1
+      ],
+      [
+        87,
+        1
+      ],
+      [
+        90,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 10,
+    "frame_counts": [
+      7,
+      0,
+      3
+    ],
+    "frame_fracs": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "unique_psites_by_frame": [
+      5,
+      0,
+      2
+    ],
+    "p_f0_vs_third": 0.019661636945587535,
+    "p_f0_vs_f2": 0.1718749999999999,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        102,
+        3
+      ],
+      [
+        86,
+        2
+      ],
+      [
+        457,
+        1
+      ],
+      [
+        84,
+        1
+      ],
+      [
+        104,
+        1
+      ],
+      [
+        123,
+        1
+      ],
+      [
+        87,
+        1
+      ],
+      [
+        90,
+        1
+      ]
+    ]
+  }
+}

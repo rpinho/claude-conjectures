@@ -1,0 +1,293 @@
+{
+  "species": "human_neuron",
+  "fastqs": [
+    "SRR15175567_human_ribo.fastq.gz"
+  ],
+  "raw_reads": 19197742,
+  "trimmed_reads": 18081263,
+  "ctrl_mapped_reads": 126209,
+  "target_mapped_reads": 5,
+  "ctrl_all_frame_counts": [
+    67726,
+    27175,
+    19441
+  ],
+  "ctrl_all_f0_frac": 0.5923,
+  "ctrl_high_per_lens": [
+    24,
+    25,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "ctrl_high_per_frame_counts": [
+    59496,
+    20288,
+    17038
+  ],
+  "ctrl_high_per_f0_frac": 0.6145,
+  "psite_calibration": {
+    "24": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 3592,
+      "ctrl_frame_counts": [
+        2252,
+        410,
+        930
+      ],
+      "ctrl_f0_frac": 0.6269
+    },
+    "25": {
+      "offset": 13,
+      "start_peak_rel": -12,
+      "start_peak_count": 6,
+      "ctrl_cds_total": 4464,
+      "ctrl_frame_counts": [
+        2318,
+        1849,
+        297
+      ],
+      "ctrl_f0_frac": 0.5193
+    },
+    "26": {
+      "offset": 10,
+      "start_peak_rel": -9,
+      "start_peak_count": 6,
+      "ctrl_cds_total": 4017,
+      "ctrl_frame_counts": [
+        1801,
+        1455,
+        761
+      ],
+      "ctrl_f0_frac": 0.4483
+    },
+    "27": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 15,
+      "ctrl_cds_total": 7630,
+      "ctrl_frame_counts": [
+        4807,
+        1100,
+        1723
+      ],
+      "ctrl_f0_frac": 0.63
+    },
+    "28": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 27,
+      "ctrl_cds_total": 12428,
+      "ctrl_frame_counts": [
+        6282,
+        841,
+        5305
+      ],
+      "ctrl_f0_frac": 0.5055
+    },
+    "29": {
+      "offset": 10,
+      "start_peak_rel": -9,
+      "start_peak_count": 64,
+      "ctrl_cds_total": 13503,
+      "ctrl_frame_counts": [
+        6429,
+        5432,
+        1642
+      ],
+      "ctrl_f0_frac": 0.4761
+    },
+    "30": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 83,
+      "ctrl_cds_total": 17834,
+      "ctrl_frame_counts": [
+        10980,
+        1187,
+        5667
+      ],
+      "ctrl_f0_frac": 0.6157
+    },
+    "31": {
+      "offset": 13,
+      "start_peak_rel": -12,
+      "start_peak_count": 53,
+      "ctrl_cds_total": 21768,
+      "ctrl_frame_counts": [
+        13261,
+        7786,
+        721
+      ],
+      "ctrl_f0_frac": 0.6092
+    },
+    "32": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 51,
+      "ctrl_cds_total": 14949,
+      "ctrl_frame_counts": [
+        10359,
+        3563,
+        1027
+      ],
+      "ctrl_f0_frac": 0.693
+    },
+    "33": {
+      "offset": 13,
+      "start_peak_rel": -13,
+      "start_peak_count": 14,
+      "ctrl_cds_total": 7731,
+      "ctrl_frame_counts": [
+        4797,
+        2290,
+        644
+      ],
+      "ctrl_f0_frac": 0.6205
+    },
+    "34": {
+      "offset": 13,
+      "start_peak_rel": -13,
+      "start_peak_count": 12,
+      "ctrl_cds_total": 4275,
+      "ctrl_frame_counts": [
+        3028,
+        870,
+        377
+      ],
+      "ctrl_f0_frac": 0.7083
+    },
+    "35": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 11,
+      "ctrl_cds_total": 1576,
+      "ctrl_frame_counts": [
+        1090,
+        251,
+        235
+      ],
+      "ctrl_f0_frac": 0.6916
+    },
+    "36": {
+      "offset": 13,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 575,
+      "ctrl_frame_counts": [
+        322,
+        141,
+        112
+      ],
+      "ctrl_f0_frac": 0.56
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 2,
+    "frame_counts": [
+      0,
+      1,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "unique_psites_by_frame": [
+      0,
+      1,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": [
+      2,
+      1,
+      1
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      1,
+      1,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        8,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        -82,
+        1
+      ],
+      [
+        153,
+        1
+      ],
+      [
+        -105,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 2,
+    "frame_counts": [
+      0,
+      1,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "unique_psites_by_frame": [
+      0,
+      1,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": [
+      1,
+      1,
+      1
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      0,
+      1,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        8,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        153,
+        1
+      ],
+      [
+        -105,
+        1
+      ]
+    ]
+  }
+}

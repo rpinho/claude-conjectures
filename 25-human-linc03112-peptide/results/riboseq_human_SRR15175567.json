@@ -1,0 +1,283 @@
+{
+  "species": "human",
+  "fastq": "SRR15175567_human_ribo.fastq.gz",
+  "raw_reads": 14371284,
+  "trimmed_reads": 13535391,
+  "ctrl_mapped_reads": 94471,
+  "target_mapped_reads": 4,
+  "ctrl_all_frame_counts": [
+    50971,
+    20190,
+    14502
+  ],
+  "ctrl_all_f0_frac": 0.595,
+  "ctrl_high_per_lens": [
+    24,
+    25,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "ctrl_high_per_frame_counts": [
+    44784,
+    15041,
+    12689
+  ],
+  "ctrl_high_per_f0_frac": 0.6176,
+  "psite_calibration": {
+    "24": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 2729,
+      "ctrl_frame_counts": [
+        1738,
+        310,
+        681
+      ],
+      "ctrl_f0_frac": 0.6369
+    },
+    "25": {
+      "offset": 13,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 3359,
+      "ctrl_frame_counts": [
+        1747,
+        1391,
+        221
+      ],
+      "ctrl_f0_frac": 0.5201
+    },
+    "26": {
+      "offset": 13,
+      "start_peak_rel": -16,
+      "start_peak_count": 3,
+      "ctrl_cds_total": 3024,
+      "ctrl_frame_counts": [
+        1378,
+        1075,
+        571
+      ],
+      "ctrl_f0_frac": 0.4557
+    },
+    "27": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 10,
+      "ctrl_cds_total": 5719,
+      "ctrl_frame_counts": [
+        3619,
+        832,
+        1268
+      ],
+      "ctrl_f0_frac": 0.6328
+    },
+    "28": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 23,
+      "ctrl_cds_total": 9274,
+      "ctrl_frame_counts": [
+        4663,
+        628,
+        3983
+      ],
+      "ctrl_f0_frac": 0.5028
+    },
+    "29": {
+      "offset": 10,
+      "start_peak_rel": -9,
+      "start_peak_count": 47,
+      "ctrl_cds_total": 10125,
+      "ctrl_frame_counts": [
+        4809,
+        4074,
+        1242
+      ],
+      "ctrl_f0_frac": 0.475
+    },
+    "30": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 62,
+      "ctrl_cds_total": 13307,
+      "ctrl_frame_counts": [
+        8252,
+        862,
+        4193
+      ],
+      "ctrl_f0_frac": 0.6201
+    },
+    "31": {
+      "offset": 10,
+      "start_peak_rel": -9,
+      "start_peak_count": 41,
+      "ctrl_cds_total": 16290,
+      "ctrl_frame_counts": [
+        9997,
+        5762,
+        531
+      ],
+      "ctrl_f0_frac": 0.6137
+    },
+    "32": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 40,
+      "ctrl_cds_total": 11199,
+      "ctrl_frame_counts": [
+        7795,
+        2619,
+        785
+      ],
+      "ctrl_f0_frac": 0.696
+    },
+    "33": {
+      "offset": 13,
+      "start_peak_rel": -13,
+      "start_peak_count": 11,
+      "ctrl_cds_total": 5829,
+      "ctrl_frame_counts": [
+        3643,
+        1693,
+        493
+      ],
+      "ctrl_f0_frac": 0.625
+    },
+    "34": {
+      "offset": 13,
+      "start_peak_rel": -15,
+      "start_peak_count": 8,
+      "ctrl_cds_total": 3206,
+      "ctrl_frame_counts": [
+        2268,
+        655,
+        283
+      ],
+      "ctrl_f0_frac": 0.7074
+    },
+    "35": {
+      "offset": 10,
+      "start_peak_rel": -10,
+      "start_peak_count": 9,
+      "ctrl_cds_total": 1170,
+      "ctrl_frame_counts": [
+        811,
+        186,
+        173
+      ],
+      "ctrl_f0_frac": 0.6932
+    },
+    "36": {
+      "offset": 13,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 432,
+      "ctrl_frame_counts": [
+        251,
+        103,
+        78
+      ],
+      "ctrl_f0_frac": 0.581
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 2,
+    "frame_counts": [
+      0,
+      1,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "unique_psites_by_frame": [
+      0,
+      1,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": [
+      2,
+      0,
+      1
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      1,
+      0,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        8,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        -82,
+        1
+      ],
+      [
+        153,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 2,
+    "frame_counts": [
+      0,
+      1,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "unique_psites_by_frame": [
+      0,
+      1,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": [
+      1,
+      0,
+      1
+    ],
+    "overlapping_orf_upstream_only_counts": [
+      0,
+      0,
+      0
+    ],
+    "top_psite_offsets": [
+      [
+        8,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        153,
+        1
+      ]
+    ]
+  }
+}

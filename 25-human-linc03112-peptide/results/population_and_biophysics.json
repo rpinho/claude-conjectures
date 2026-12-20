@@ -1,0 +1,30 @@
+{
+  "n_variant_records": 37,
+  "syn": 17,
+  "mis": 24,
+  "nonsense": 2,
+  "stop_loss": 1,
+  "indels": 0,
+  "obs_mis_to_syn": 1.412,
+  "neutral_mis_to_syn": 3.124,
+  "nonsense_details": [
+    [
+      "rs1313712262",
+      2584065,
+      "W30*",
+      "TGG->TGA"
+    ],
+    [
+      "rs2046169077",
+      2584077,
+      "Y26*",
+      "TAC->TAA"
+    ]
+  ],
+  "max_19aa_kd_hydropathy": 3.337,
+  "tm_window_aa": [
+    11,
+    29
+  ],
+  "tm_seq": "AILVALFIFAILLILYVIL"
+}

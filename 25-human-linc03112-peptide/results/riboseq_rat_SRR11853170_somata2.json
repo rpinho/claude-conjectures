@@ -1,0 +1,244 @@
+{
+  "species": "rat_SRR11853170_somata2",
+  "fastqs": [
+    "SRR11853170_rat_somata2.fastq.gz"
+  ],
+  "raw_reads": 4894883,
+  "trimmed_reads": 3782574,
+  "ctrl_mapped_reads": 56847,
+  "target_mapped_reads": 7,
+  "ctrl_all_frame_counts": [
+    29013,
+    14908,
+    7490
+  ],
+  "ctrl_all_f0_frac": 0.5643,
+  "ctrl_high_per_lens": [
+    24,
+    27,
+    29,
+    31,
+    33,
+    34
+  ],
+  "ctrl_high_per_frame_counts": [
+    16684,
+    4016,
+    4957
+  ],
+  "ctrl_high_per_f0_frac": 0.6503,
+  "psite_calibration": {
+    "24": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 924,
+      "ctrl_frame_counts": [
+        494,
+        172,
+        258
+      ],
+      "ctrl_f0_frac": 0.5346
+    },
+    "25": {
+      "offset": 13,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 1095,
+      "ctrl_frame_counts": [
+        390,
+        368,
+        337
+      ],
+      "ctrl_f0_frac": 0.3562
+    },
+    "26": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 10,
+      "ctrl_cds_total": 1410,
+      "ctrl_frame_counts": [
+        662,
+        429,
+        319
+      ],
+      "ctrl_f0_frac": 0.4695
+    },
+    "27": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 15,
+      "ctrl_cds_total": 1800,
+      "ctrl_frame_counts": [
+        948,
+        264,
+        588
+      ],
+      "ctrl_f0_frac": 0.5267
+    },
+    "28": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 39,
+      "ctrl_cds_total": 2310,
+      "ctrl_frame_counts": [
+        964,
+        635,
+        711
+      ],
+      "ctrl_f0_frac": 0.4173
+    },
+    "29": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 147,
+      "ctrl_cds_total": 7408,
+      "ctrl_frame_counts": [
+        5363,
+        872,
+        1173
+      ],
+      "ctrl_f0_frac": 0.7239
+    },
+    "30": {
+      "offset": 13,
+      "start_peak_rel": -12,
+      "start_peak_count": 140,
+      "ctrl_cds_total": 14014,
+      "ctrl_frame_counts": [
+        6876,
+        6454,
+        684
+      ],
+      "ctrl_f0_frac": 0.4907
+    },
+    "31": {
+      "offset": 13,
+      "start_peak_rel": -13,
+      "start_peak_count": 97,
+      "ctrl_cds_total": 13560,
+      "ctrl_frame_counts": [
+        8694,
+        2177,
+        2689
+      ],
+      "ctrl_f0_frac": 0.6412
+    },
+    "32": {
+      "offset": 14,
+      "start_peak_rel": -14,
+      "start_peak_count": 60,
+      "ctrl_cds_total": 6925,
+      "ctrl_frame_counts": [
+        3437,
+        3006,
+        482
+      ],
+      "ctrl_f0_frac": 0.4963
+    },
+    "33": {
+      "offset": 14,
+      "start_peak_rel": -14,
+      "start_peak_count": 18,
+      "ctrl_cds_total": 1650,
+      "ctrl_frame_counts": [
+        1027,
+        435,
+        188
+      ],
+      "ctrl_f0_frac": 0.6224
+    },
+    "34": {
+      "offset": 11,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 315,
+      "ctrl_frame_counts": [
+        158,
+        96,
+        61
+      ],
+      "ctrl_f0_frac": 0.5016
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 7,
+    "frame_counts": [
+      4,
+      3,
+      0
+    ],
+    "frame_fracs": [
+      0.5714,
+      0.4286,
+      0.0
+    ],
+    "unique_psites_by_frame": [
+      4,
+      2,
+      0
+    ],
+    "p_f0_vs_third": 0.1732967535436673,
+    "p_f0_vs_f2": 0.0625,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        103,
+        2
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        90,
+        1
+      ],
+      [
+        105,
+        1
+      ],
+      [
+        102,
+        1
+      ],
+      [
+        88,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 2,
+    "frame_counts": [
+      2,
+      0,
+      0
+    ],
+    "frame_fracs": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "unique_psites_by_frame": [
+      2,
+      0,
+      0
+    ],
+    "p_f0_vs_third": 0.11111111111111109,
+    "p_f0_vs_f2": 0.25,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        90,
+        1
+      ],
+      [
+        105,
+        1
+      ]
+    ]
+  }
+}

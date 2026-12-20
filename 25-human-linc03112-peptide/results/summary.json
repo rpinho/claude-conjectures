@@ -1,0 +1,97 @@
+{
+  "conjecture_id": 25,
+  "title": "The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates",
+  "audit_date": "2026-12-20",
+  "verdict": "PARTIALLY_CONFIRMED",
+  "verdict_breakdown": {
+    "evolutionary_protein_coding_conservation": "STRONGLY_CONFIRMED",
+    "independence_from_dhrsx_regulation": "CONFIRMED",
+    "competing_ncrna_and_overlapping_orf_hypotheses": "FALSIFIED",
+    "rat_neuronal_riboseq_translation": "CONFIRMED_MODEST_DEPTH",
+    "human_riboseq_translation": "UNRESOLVED_LOW_COVERAGE"
+  },
+  "human_orf": {
+    "gene": "LINC03112 (ENSG00000289007)",
+    "assembly": "hg38",
+    "coordinates": "chrX:2584026-2584154 (-1 strand, PAR1)",
+    "codons": 42,
+    "stop_codon": "TGA",
+    "peptide": "MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI",
+    "max_19aa_kd_hydropathy": 3.34,
+    "tm_helix_aa": "11-29 (AILVALFIFAILLILYVIL)",
+    "competing_overlapping_plus2_orf": {
+      "coordinates": "chrX:2584039-2584260 (-1 strand)",
+      "codons": 73,
+      "conserved_in_vertebrates": false,
+      "internal_stops_in_non_mammals": "frog, coelacanth, zebrafish, medaka, fugu"
+    }
+  },
+  "rat_ortholog": {
+    "gene": "LOC120098985 (adjacent to Cd99; rat Dhrsx is on chr12)",
+    "assembly": "rn7",
+    "coordinates": "chr20:54423436-54423565 (+ strand)",
+    "peptide": "MQPLVSPVTKALLVALFVFAILLILYVILWYICRDADCDHGL",
+    "aa_identity_vs_human": "36/42",
+    "ng86_dN": 0.0837,
+    "ng86_dS": 0.6408,
+    "ng86_dN_dS": 0.1307,
+    "nt_diffs_pos_1_2_3": [5, 1, 15]
+  },
+  "evolutionary_conservation": {
+    "n_orthologs_collected": 31,
+    "representative_jawed_vertebrates_tested": 16,
+    "non_rat_identical_42_of_42": "14/15",
+    "stop_codon_TGA_conserved": "16/16",
+    "human_vs_zebrafish": {
+      "zebrafish_transcript": "ENSDART00000187194",
+      "aa_identity": "42/42",
+      "codon_diffs": 29,
+      "nt_diffs_pos_1_2_3": [3, 0, 29]
+    },
+    "human_vs_chicken": {"aa_identity": "42/42", "nt_diffs_pos_1_2_3": [0, 0, 10], "dN_dS": 0.0},
+    "human_vs_anole": {"aa_identity": "42/42", "nt_diffs_pos_1_2_3": [0, 0, 7], "dN_dS": 0.0},
+    "human_vs_platypus": {"aa_identity": "42/42", "nt_diffs_pos_1_2_3": [0, 0, 9], "dN_dS": 0.0},
+    "human_vs_frog": {"aa_identity": "42/42", "nt_diffs_pos_1_2_3": [1, 0, 26]}
+  },
+  "human_population_variation": {
+    "records": 37,
+    "synonymous": 17,
+    "missense": 24,
+    "nonsense": 2,
+    "stop_loss": 1,
+    "indels": 0,
+    "observed_mis_to_syn": 1.412,
+    "neutral_expected_mis_to_syn": 3.124
+  },
+  "riboseq_audit": {
+    "total_raw_reads_processed": 39523429,
+    "rat_SRP264878_4runs_per_run_calibrated": {
+      "runs": ["SRR11853159", "SRR11853163", "SRR11853167", "SRR11853170"],
+      "raw_reads": 18799797,
+      "canonical_ctrl_hi_per_f0": 0.7226,
+      "peak_ctrl_f0": "0.916 (SRR11853159 L=28)",
+      "target_hi_per_n": 14,
+      "target_hi_per_frames": [9, 0, 5],
+      "target_hi_per_f0": 0.6429,
+      "target_hi_per_p_vs_third": 0.01743,
+      "target_all_cal_n": 23,
+      "target_all_cal_frames": [11, 6, 6],
+      "target_all_cal_f0": 0.4783,
+      "target_all_cal_p_vs_third": 0.1069,
+      "cleanest_run_SRR11853159": {"ctrl_f0": 0.7739, "target_n": 10, "target_frames": [7, 0, 3], "target_f0": 0.7, "p_vs_third": 0.01966}
+    },
+    "human_SRP328685_SRR15175567_ipsc_neurons": {
+      "raw_reads": 19197742,
+      "canonical_ctrl_hi_per_f0": 0.6145,
+      "target_n": 2,
+      "target_frames": [0, 1, 1]
+    },
+    "human_SRP071235_SRR3208905_cells": {
+      "raw_reads": 1525890,
+      "canonical_ctrl_hi_per_f0": 0.8174,
+      "peak_ctrl_f0": "0.944 (L=29)",
+      "target_n": 1,
+      "target_frames": [1, 0, 0]
+    }
+  }
+}

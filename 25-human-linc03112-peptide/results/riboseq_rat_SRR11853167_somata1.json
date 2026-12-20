@@ -1,0 +1,220 @@
+{
+  "species": "rat_SRR11853167_somata1",
+  "fastqs": [
+    "SRR11853167_rat_ribo.fastq.gz"
+  ],
+  "raw_reads": 3357948,
+  "trimmed_reads": 3090893,
+  "ctrl_mapped_reads": 49419,
+  "target_mapped_reads": 3,
+  "ctrl_all_frame_counts": [
+    29047,
+    4865,
+    10899
+  ],
+  "ctrl_all_f0_frac": 0.6482,
+  "ctrl_high_per_lens": [
+    25,
+    27,
+    28,
+    29,
+    30,
+    32
+  ],
+  "ctrl_high_per_frame_counts": [
+    23960,
+    3479,
+    6239
+  ],
+  "ctrl_high_per_f0_frac": 0.7114,
+  "psite_calibration": {
+    "24": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 639,
+      "ctrl_frame_counts": [
+        292,
+        202,
+        145
+      ],
+      "ctrl_f0_frac": 0.457
+    },
+    "25": {
+      "offset": 12,
+      "start_peak_rel": null,
+      "start_peak_count": 0,
+      "ctrl_cds_total": 865,
+      "ctrl_frame_counts": [
+        456,
+        202,
+        207
+      ],
+      "ctrl_f0_frac": 0.5272
+    },
+    "26": {
+      "offset": 9,
+      "start_peak_rel": -9,
+      "start_peak_count": 10,
+      "ctrl_cds_total": 1279,
+      "ctrl_frame_counts": [
+        506,
+        370,
+        403
+      ],
+      "ctrl_f0_frac": 0.3956
+    },
+    "27": {
+      "offset": 11,
+      "start_peak_rel": -9,
+      "start_peak_count": 14,
+      "ctrl_cds_total": 2784,
+      "ctrl_frame_counts": [
+        1599,
+        370,
+        815
+      ],
+      "ctrl_f0_frac": 0.5744
+    },
+    "28": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 34,
+      "ctrl_cds_total": 4898,
+      "ctrl_frame_counts": [
+        3624,
+        787,
+        487
+      ],
+      "ctrl_f0_frac": 0.7399
+    },
+    "29": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 156,
+      "ctrl_cds_total": 9216,
+      "ctrl_frame_counts": [
+        7101,
+        896,
+        1219
+      ],
+      "ctrl_f0_frac": 0.7705
+    },
+    "30": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 167,
+      "ctrl_cds_total": 12747,
+      "ctrl_frame_counts": [
+        9496,
+        488,
+        2763
+      ],
+      "ctrl_f0_frac": 0.745
+    },
+    "31": {
+      "offset": 12,
+      "start_peak_rel": -12,
+      "start_peak_count": 63,
+      "ctrl_cds_total": 8407,
+      "ctrl_frame_counts": [
+        3965,
+        494,
+        3948
+      ],
+      "ctrl_f0_frac": 0.4716
+    },
+    "32": {
+      "offset": 13,
+      "start_peak_rel": -14,
+      "start_peak_count": 61,
+      "ctrl_cds_total": 3168,
+      "ctrl_frame_counts": [
+        1684,
+        736,
+        748
+      ],
+      "ctrl_f0_frac": 0.5316
+    },
+    "33": {
+      "offset": 14,
+      "start_peak_rel": -14,
+      "start_peak_count": 36,
+      "ctrl_cds_total": 808,
+      "ctrl_frame_counts": [
+        324,
+        320,
+        164
+      ],
+      "ctrl_f0_frac": 0.401
+    }
+  },
+  "target_all_calibrated_lens": {
+    "n_footprints": 1,
+    "frame_counts": [
+      0,
+      0,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "unique_psites_by_frame": [
+      0,
+      0,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        -103,
+        1
+      ],
+      [
+        559,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ]
+  },
+  "target_high_periodicity_lens": {
+    "n_footprints": 1,
+    "frame_counts": [
+      0,
+      0,
+      1
+    ],
+    "frame_fracs": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "unique_psites_by_frame": [
+      0,
+      0,
+      1
+    ],
+    "p_f0_vs_third": 1.0,
+    "p_f0_vs_f2": 1.0,
+    "overlapping_orf_full_counts": null,
+    "overlapping_orf_upstream_only_counts": null,
+    "top_psite_offsets": [
+      [
+        -103,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ]
+  }
+}
