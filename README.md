@@ -1,5 +1,7 @@
 # claude-conjectures
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25462059.svg)](https://doi.org/10.5281/zenodo.25462059)
+
 Independent, raw-data verification hub for Anthropic's [Claude Conjectures](https://conjectures.claude.com) catalog. Each study lives in its own self-contained subfolder with reproducible scripts, raw-data accession numbers, negative controls, and explicit status labels.
 
 ## Index
