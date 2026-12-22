@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25508590.svg)](https://doi.org/10.5281/zenodo.25508590)
 
+> **Interactive 270-Study Stack-Rank Explorer:** **[https://rpinho.github.io/claude-conjectures/](https://rpinho.github.io/claude-conjectures/)** — filter all 270 conjectures by raw-data truth (`150/270` audited), Opus 5.6 "Why Care?" impact (`43/247` survivors), wet-lab requirement, cost band, DIY tractability, biological cluster, and Anthropic's live lab status (`4` bench-confirmed · `18` in-lab).
+
 **Are Anthropic's 270 [Claude Conjectures](https://conjectures.claude.com/) real biology or AI hype?**
 
 This open-science hub independently audits Anthropic's Claude Conjectures against **primary public sequencing, genomic, and structural data** using canonical bioinformatics tools (`minimap2`, `bwa`, `samtools`, `BLAST+`, `DIAMOND`, `HMMER`, `MAFFT`, `IQ-TREE`, `BEDTools`, `Pyrodigal`), a **4-agent cross-model pipeline** (`2× Blind GPT-6.2 Sol` → `GPT-6.3 Astra` hostile referee → `Claude Fable 5.2` final judge), and an adversarial **Blue Team (Anthropic Defense Counsel) vs. Red Team court** before publishing any public criticism.

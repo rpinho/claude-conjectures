@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Conjectures — Interactive 270-Study Stack-Rank & Audit Explorer</title>
+<style>
+  :root {
+    --bg: #f5f2ea; --card: #fffdf8; --ink: #1e1e24; --muted: #6c665c;
+    --rule: #d8d0c2; --red: #a93b28; --green: #2a724e; --amber: #9c6615; --blue: #245685;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.45; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
+  header { border-bottom: 2px solid var(--rule); padding-bottom: 18px; margin-bottom: 22px; }
+  .kicker { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 700; display: flex; justify-content: space-between; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(26px, 3.6vw, 40px); margin: 10px 0 8px; line-height: 1.15; }
+  h1 span { color: var(--red); }
+  .sub { color: var(--muted); max-width: 880px; margin: 0; font-size: 15px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0 22px; }
+  .kpi { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 16px; }
+  .kpi .num { font-size: 28px; font-weight: 800; line-height: 1.1; }
+  .kpi .lbl { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 14px; margin-bottom: 18px; position: sticky; top: 8px; z-index: 10; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
+  .controls label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+  .controls input, .controls select { width: 100%; padding: 7px 9px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; font-size: 13px; color: var(--ink); }
+  .countbar { font-size: 13px; color: var(--muted); margin-bottom: 10px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .list { display: grid; gap: 12px; }
+  .item { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; }
+  .item-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+  .item-title { font-size: 17px; font-weight: 700; margin: 0; }
+  .item-title a { color: var(--ink); text-decoration: none; }
+  .item-title a:hover { color: var(--red); text-decoration: underline; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .b { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; border: 1px solid transparent; }
+  .b-green { background: #e6f3ec; color: var(--green); border-color: #bddcc9; }
+  .b-amber { background: #fbf2e1; color: var(--amber); border-color: #ebd3a7; }
+  .b-gray { background: #efece5; color: var(--muted); border-color: #dad3c6; }
+  .b-red { background: #f9e8e5; color: var(--red); border-color: #e8beb6; }
+  .b-blue { background: #e8f0f8; color: var(--blue); border-color: #c2d7ec; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 12px; padding-top: 10px; border-top: 1px solid #ede7db; font-size: 13px; }
+  .field b { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 2px; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker"><span>CLAUDE CONJECTURES · INTERACTIVE STACK-RANK EXPLORER</span><span>N = 270 CATALOG</span></div>
+    <h1>Which of Anthropic's <span>270 Claude Conjectures</span> are actually worth testing?</h1>
+    <p class="sub">Filter and stack-rank every conjecture by raw-data verification, Opus 5.6 adversarial "why care?" impact, wet-lab requirement, estimated cost, DIY tractability, biological cluster, and Anthropic's live lab status.</p>
+    <div class="kpis" id="kpis"></div>
+  </header>
+
+  <div class="controls">
+    <div><label>Search</label><input id="q" placeholder="hippo, RNase L, CRISPR, #111..."></div>
+    <div><label>Raw-Data Truth</label>
+      <select id="fVerdict">
+        <option value="">All verdicts</option>
+        <option value="SEQUENCE_VERIFIED">Sequence-Verified</option>
+        <option value="OVERSTATED_REVISED">Overstated / Needs Revision</option>
+        <option value="UNCHECKABLE_DATA_MISSING">Uncheckable (Data Missing)</option>
+        <option value="NOT_YET_AUDITED">Queued (Wave 5)</option>
+      </select>
+    </div>
+    <div><label>Opus 5.6 "Why Care?"</label>
+      <select id="fWhyCare">
+        <option value="">All (270)</option>
+        <option value="survivors">Survivors Only (43/247)</option>
+        <option value="6plus">Impact >= 6/10</option>
+      </select>
+    </div>
+    <div><label>Category</label>
+      <select id="fCat">
+        <option value="">All categories</option>
+        <option value="HUMAN_MEDICINE">Human / Medicine</option>
+        <option value="BIOTECH_TOOL">Biotech Tool</option>
+        <option value="FUNDAMENTAL_RULE">Fundamental Rule</option>
+        <option value="EVOLUTIONARY_CURIOSITY">Evolutionary Curiosity</option>
+      </select>
+    </div>
+    <div><label>Wet Lab / DIY</label>
+      <select id="fTier">
+        <option value="">All tiers</option>
+        <option value="DECIDABLE_BY_SEQUENCING">No Wet Lab (Solo / Public Data)</option>
+        <option value="NEEDS_WET_LAB_EASY">Standard Bench Lab</option>
+        <option value="NEEDS_WET_LAB_HARD">Hard / Non-Model Lab</option>
+      </select>
+    </div>
+    <div><label>Cost Band</label>
+      <select id="fCost">
+        <option value="">All costs</option>
+        <option value="<10k_computational">&lt;$10k (Computational)</option>
+        <option value="10k_50k_bench">$10k–$50k (Standard Bench)</option>
+        <option value="50k_250k_lab">$50k–$250k (Lab Project)</option>
+        <option value=">250k_hard">&gt;$250k (Hard / Multi-Year)</option>
+      </select>
+    </div>
+    <div><label>Anthropic Lab Status</label>
+      <select id="fAnth">
+        <option value="">All statuses</option>
+        <option value="Bench-Confirmed (Anthropic)">Bench-Confirmed (4)</option>
+        <option value="Actively In Wet Lab">Actively In Wet Lab (18)</option>
+      </select>
+    </div>
+    <div><label>Cluster</label><select id="fCluster"><option value="">All clusters</option></select></div>
+    <div><label>Sort By</label>
+      <select id="fSort">
+        <option value="stack_rank">Composite Stack Rank</option>
+        <option value="impact">Breakthrough Impact (High→Low)</option>
+        <option value="cost">Cheapest to Test First</option>
+        <option value="id">Conjecture ID (#1→#324)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="countbar"><span id="showing"></span><span>Independent computational audit · Not wet-lab proof · <a href="https://github.com/rpinho/claude-conjectures">GitHub Repo</a></span></div>
+  <div class="list" id="list"></div>
+  <footer>
+    <span>Built by Ricardo Pinho, PhD (@rpinho_sci) · Multi-agent raw-data audit + 71 Blue/Red Team court rulings + Opus 5.6 adversarial impact review.</span>
+    <span><a href="data.json">Download data.json</a></span>
+  </footer>
+</div>
+<script>
+const COST_ORD = {"<10k_computational":0,"10k_50k_bench":1,"50k_250k_lab":2,">250k_hard":3};
+let DATA = [];
+
+function badgeVerdict(v) {
+  if (v === "SEQUENCE_VERIFIED") return '<span class="b b-green">Sequence-Verified</span>';
+  if (v === "OVERSTATED_REVISED") return '<span class="b b-amber">Needs Revision</span>';
+  if (v === "UNCHECKABLE_DATA_MISSING") return '<span class="b b-gray">Uncheckable</span>';
+  return '<span class="b b-gray">Queued (Wave 5)</span>';
+}
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const fV = document.getElementById("fVerdict").value;
+  const fW = document.getElementById("fWhyCare").value;
+  const fC = document.getElementById("fCat").value;
+  const fT = document.getElementById("fTier").value;
+  const fCo = document.getElementById("fCost").value;
+  const fA = document.getElementById("fAnth").value;
+  const fCl = document.getElementById("fCluster").value;
+  const sort = document.getElementById("fSort").value;
+
+  let rows = DATA.filter(r => {
+    if (fV && r.verdict !== fV) return false;
+    if (fW === "survivors" && !r.survives_wc) return false;
+    if (fW === "6plus" && r.impact < 6) return false;
+    if (fC && r.category !== fC) return false;
+    if (fT && r.tier !== fT) return false;
+    if (fCo && r.cost_band !== fCo) return false;
+    if (fA && r.anth_status !== fA) return false;
+    if (fCl && r.cluster !== fCl) return false;
+    if (q) {
+      const hay = `#${r.id} c/${r.id} ${r.title} ${r.cluster} ${r.why_care} ${r.takeaway} ${r.cheapest_test}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (sort === "impact") rows.sort((a,b) => b.impact - a.impact || a.stack_rank - b.stack_rank);
+  else if (sort === "cost") rows.sort((a,b) => (COST_ORD[a.cost_band]??9) - (COST_ORD[b.cost_band]??9) || b.impact - a.impact);
+  else if (sort === "id") rows.sort((a,b) => a.id - b.id);
+  else rows.sort((a,b) => a.stack_rank - b.stack_rank);
+
+  document.getElementById("showing").textContent = `Showing ${rows.length} of ${DATA.length} conjectures`;
+  const el = document.getElementById("list");
+  el.innerHTML = rows.map(r => `
+    <div class="item">
+      <div class="item-top">
+        <div class="item-title">#${r.stack_rank} · <a href="${r.url}" target="_blank" rel="noopener">c/${r.id}: ${r.title}</a></div>
+        <span class="b b-red">Impact ${r.impact}/10</span>
+      </div>
+      <div class="badges">
+        ${badgeVerdict(r.verdict)}
+        ${r.survives_wc ? '<span class="b b-blue">Opus 5.6 Survivor</span>' : ''}
+        ${r.anth_status !== "Open Conjecture" ? `<span class="b b-blue">${r.anth_status}</span>` : ''}
+        <span class="b b-gray">${r.cluster}</span>
+        <span class="b b-gray">${r.category.replace(/_/g,' ')}</span>
+        <span class="b b-gray">Cost: ${r.cost_band.replace(/_/g,' ')}</span>
+        <span class="b b-gray">DIY: ${r.diy}</span>
+      </div>
+      <div class="grid2">
+        <div class="field"><b>Why Care? (Opus 5.6 Challenge)</b>${r.why_care || '—'}</div>
+        <div class="field"><b>Raw-Data Audit Receipt</b>${r.takeaway || '—'}</div>
+        <div class="field"><b>Cheapest Decisive Test</b>${r.cheapest_test} (${r.wet_lab})</div>
+        <div class="field"><b>Biggest Weakness / Court</b>${r.weakness ? r.weakness + ' · ' : ''}Court: ${r.court}</div>
+      </div>
+    </div>
+  `).join("");
+}
+
+fetch("data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  const audited = d.filter(x => x.verdict !== "NOT_YET_AUDITED").length;
+  const seq = d.filter(x => x.verdict === "SEQUENCE_VERIFIED").length;
+  const surv = d.filter(x => x.survives_wc).length;
+  const inlab = d.filter(x => x.anth_status !== "Open Conjecture").length;
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><div class="num">${audited} / 270</div><div class="lbl">Audited Against Raw Sequencing</div></div>
+    <div class="kpi"><div class="num" style="color:var(--green)">${seq}</div><div class="lbl">Sequence-Verified (0 Falsified)</div></div>
+    <div class="kpi"><div class="num" style="color:var(--red)">${surv} / 247</div><div class="lbl">Survive Opus 5.6 "Why Care?" (0 hit 8/10)</div></div>
+    <div class="kpi"><div class="num" style="color:var(--blue)">${inlab} / 22</div><div class="lbl">Anthropic Confirmed (4) & In-Lab (18)</div></div>
+  `;
+  const clusters = [...new Set(d.map(x => x.cluster))].sort();
+  const sel = document.getElementById("fCluster");
+  clusters.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = c; sel.appendChild(o); });
+  ["q","fVerdict","fWhyCare","fCat","fTier","fCost","fAnth","fCluster","fSort"].forEach(id => {
+    document.getElementById(id).addEventListener("input", render);
+    document.getElementById(id).addEventListener("change", render);
+  });
+  render();
+});
+</script>
+</body>
+</html>

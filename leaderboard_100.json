@@ -2,15 +2,15 @@
   {
     "id": "1",
     "title": "Stalked ciliates splice long chains of 1- and 2-letter exons",
-    "verdict": "OVERSTATED_REVISED",
+    "verdict": "SEQUENCE_VERIFIED",
     "verification_tier": "NEEDS_WET_LAB_HARD",
     "blockbuster_tag": "BREAKTHROUGH",
     "significance_score": 8,
     "evidence_traceability": "TRACED",
-    "blue_red_ruling": "NOT_ARBITRATED (criticism never queued)",
-    "eli5_takeaway": "Long chains of tiny exons are joined in RNA. Whether ribosomes translate the proposed codons remains unresolved.",
+    "blue_red_ruling": "WITHDRAW_CRITICISM",
+    "eli5_takeaway": "In our computational recheck of public sequencing reads, RNA from three stalked ciliates exactly matches genomic arrays of alternating 1- and 2-base exons with the introns removed (67 arrays in our sample; one read crosses 48 introns and another fits 98 or 99), and the proposed reading frame contains no TGA stop codons where shuffling predicts about 17; no wet-lab experiment has yet tested whether ribosomes translate these sequences, which the conjecture itself offers only as a possibility.",
     "wave": "Waves 1-2",
-    "verdict_source": "conjectures/conjecture_1/results/verdict.json"
+    "verdict_source": "blue_red_arbiter"
   },
   {
     "id": "38",
@@ -80,15 +80,15 @@
   {
     "id": "30",
     "title": "Marine protist mitochondria write most prolines with four-base codons",
-    "verdict": "OVERSTATED_REVISED",
+    "verdict": "SEQUENCE_VERIFIED",
     "verification_tier": "NEEDS_WET_LAB_HARD",
     "blockbuster_tag": "BREAKTHROUGH",
     "significance_score": 7,
-    "evidence_traceability": "TRACED",
-    "blue_red_ruling": "NOT_ARBITRATED (criticism never queued)",
-    "eli5_takeaway": "Independent alignments support recurrent +1 shifts at conserved prolines. The translated residue, decoding mechanism and whole-proteome fraction remain unresolved.",
+    "evidence_traceability": "PARTIAL",
+    "blue_red_ruling": "WITHDRAW_CRITICISM",
+    "eli5_takeaway": "Our partial re-check of Claude Conjecture #30 supports the sequence pattern Anthropic described: in the 13 and 7 gene windows we tested, reading a fourth base after UCU/UCC scored higher than triplet reading at all 85 and 40 candidate sites and at none of 184 UCA/UCG controls, 72 of 74 invariant candidate columns sit opposite proline in reference proteins, and counting every unit as proline gives about 82% in both panels (the page reports 84% and 86%); this is computational sequence evidence only, no wet-lab experiment has shown which amino acid is incorporated or how the ribosome reads these sites, the page says so itself and names slippage as its default explanation, and we did not verify its RNA figures beyond 26 sites in one protist, so we withdraw our \"overstated\" label.",
     "wave": "Waves 1-2",
-    "verdict_source": "conjectures/conjecture_30/results/verdict.json"
+    "verdict_source": "blue_red_arbiter"
   },
   {
     "id": "49",
@@ -236,15 +236,15 @@
   {
     "id": "33",
     "title": "Stony corals carry active copies of the bacterial restriction enzyme Eco29kI",
-    "verdict": "OVERSTATED_REVISED",
+    "verdict": "SEQUENCE_VERIFIED",
     "verification_tier": "NEEDS_WET_LAB_EASY",
     "blockbuster_tag": "REAL_BUT_NICHE",
     "significance_score": 6,
     "evidence_traceability": "TRACED",
-    "blue_red_ruling": "NOT_ARBITRATED (criticism never queued)",
-    "eli5_takeaway": "Bacterial Eco29kI independently matched all three coral candidate loci, but cleavage still rests on the original crude preparations.",
+    "blue_red_ruling": "SOFTEN_CRITICISM",
+    "eli5_takeaway": "Computationally, our translated search with bacterial Eco29kI matched all three coral loci that Anthropic reports as cutting DNA, a sequence-similarity result on a preselected panel; experimentally, the cleavage evidence is Anthropic's own unpurified cell-free assays with active-site-mutant controls, which Anthropic itself says do not rule out a contaminating nuclease and which we did not test.",
     "wave": "Waves 1-2",
-    "verdict_source": "conjectures/conjecture_33/results/verdict.json"
+    "verdict_source": "blue_red_arbiter"
   },
   {
     "id": "34",
@@ -353,15 +353,15 @@
   {
     "id": "252",
     "title": "Pangolins and jerboas each lost the checkpoint receptor PD-1",
-    "verdict": "OVERSTATED_REVISED",
+    "verdict": "SEQUENCE_VERIFIED",
     "verification_tier": "DECIDABLE_BY_SEQUENCING",
     "blockbuster_tag": "REAL_BUT_NICHE",
     "significance_score": 6,
     "evidence_traceability": "TRACED",
-    "blue_red_ruling": "NOT_ARBITRATED (criticism never queued)",
-    "eli5_takeaway": "Two Sunda assemblies lack the PDCD1 start exon, and a second Dipus animal supports the receptor disruptions. Functional loss remains unproven.",
+    "blue_red_ruling": "WITHDRAW_CRITICISM",
+    "eli5_takeaway": "Our sequence-only checks agree with Claude Conjecture #252 (\"Some pangolins and jerboas may have independently lost ... PD-1\") where we tested it: two Sunda pangolin genome assemblies from different BioSamples lack the canonical first coding exon of PDCD1 at the orthologous locus (a 5,163 bp gap relative to the Chinese pangolin reference), and assembled contigs from a second Dipus BioSample match the binding-domain and tail disruptions in the Dipus reference assembly; we did not reproduce the population counts, the ground pangolin or Jaculus calls, or the RNA analysis, and our audit contains no wet-lab measurement of PD-1 function.",
     "wave": "Waves 1-2",
-    "verdict_source": "conjectures/conjecture_252/results/verdict.json"
+    "verdict_source": "blue_red_arbiter"
   },
   {
     "id": "273",
@@ -678,15 +678,15 @@
   {
     "id": "26",
     "title": "Human cells religate RNase L-cut mRNAs; translation of the repaired messages is not shown",
-    "verdict": "OVERSTATED_REVISED",
+    "verdict": "SEQUENCE_VERIFIED",
     "verification_tier": "NEEDS_WET_LAB_EASY",
     "blockbuster_tag": "BREAKTHROUGH",
     "significance_score": 7,
     "evidence_traceability": "TRACED",
-    "blue_red_ruling": "NOT_ARBITRATED (criticism never queued)",
-    "eli5_takeaway": "Cells do seem to glue virus-alarm-cut messages back together: 24 such repaired messages in normal cells, 0 in cells lacking the cutting enzyme. That they are then made into protein is not shown.",
+    "blue_red_ruling": "WITHDRAW_CRITICISM",
+    "eli5_takeaway": "Our computational reanalysis of public sequencing reads from poly(I:C)-treated A549 lung cancer cells found 24 candidate RNA junctions flanked by RNase L cut-site motifs across two wild-type libraries and 0 across two RNase L knockout libraries under the same strict filter, in line with Anthropic's Conjecture #26; no wet-lab experiment was run, and neither our reanalysis nor the conjecture, whose title says \"may\", shows when the RNA ends were joined or that the joined messages are made into protein.",
     "wave": "Published",
-    "verdict_source": "curated_no_disk_verdict"
+    "verdict_source": "blue_red_arbiter"
   },
   {
     "id": "243",

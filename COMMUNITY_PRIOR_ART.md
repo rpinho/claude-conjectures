@@ -47,3 +47,5 @@
 - **#275** (*sterol synthesis U32*): https://github.com/conjecture-commons/genome-gazing-275
 - **#281** (*human sarcalumenin SRL*): https://github.com/his-slowlife/thale-srl-conjecture-281
 - **#290** (*MC38 cancer cell line*): https://github.com/Rahul-Gonal/MC38-Check
+
+- **`soleilwizman/rpl37-rnasel` (Soleil Wizman, `@soleilavawizman`):** Built directly on Conjecture `#26` (`RPL37` RNase L religation), screening 2.42B Ribo-seq + 32.4M direct-RNA + 2.05B RNA-seq reads across Karasik et al. and Liu et al. (HeLa) to identify a third RNase L-dependent deletion (`RPL37 Δ29`, 69× enriched, 0 in RNase L KO).
