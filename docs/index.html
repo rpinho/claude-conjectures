@@ -25,9 +25,16 @@
   .tab { background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer; transition: all 0.12s; }
   .tab:hover { border-color: var(--blue); color: var(--blue); }
   .tab.active { background: #1b365d; color: #fff; border-color: #1b365d; }
-  .controls { display: grid; grid-template-columns: 2fr repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 12px; margin-bottom: 14px; position: sticky; top: 8px; z-index: 10; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
+  .toolbar { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px; margin-bottom: 14px; position: sticky; top: 8px; z-index: 10; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
+  .toolbar-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .toolbar-row input { flex: 1 1 180px; padding: 7px 10px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; font-size: 13px; color: var(--ink); }
+  .toolbar-row select { flex: 0 1 190px; padding: 7px 8px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; font-size: 13px; color: var(--ink); }
+  .adv-filters { margin-top: 8px; }
+  .adv-filters > summary { list-style: none; cursor: pointer; font-size: 12px; font-weight: 700; color: var(--blue); display: inline-flex; align-items: center; gap: 5px; user-select: none; }
+  .adv-filters > summary::-webkit-details-marker { display: none; }
+  .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #ede7db; }
   .controls label { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
-  .controls input, .controls select { width: 100%; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; font-size: 13px; color: var(--ink); }
+  .controls select { width: 100%; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; font-size: 12.5px; color: var(--ink); }
   .countbar { font-size: 13px; color: var(--muted); margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
   .btn-sm { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; font-size: 12px; font-weight: 600; color: var(--ink); cursor: pointer; }
   .btn-sm:hover { border-color: var(--blue); color: var(--blue); }
@@ -81,69 +88,74 @@
     <button class="tab" data-preset="survivors">High-Signal Survivors (43)</button>
   </div>
 
-  <div class="controls">
-    <div><label>Search</label><input id="q" placeholder="hippo, RNase L, CRISPR, #111..."></div>
-    <div><label>Raw-Data Truth</label>
-      <select id="fVerdict">
-        <option value="">All verdicts</option>
-        <option value="SEQUENCE_VERIFIED">Sequence-Verified</option>
-        <option value="OVERSTATED_REVISED">Overstated / Needs Revision</option>
-        <option value="UNCHECKABLE_DATA_MISSING">Uncheckable (Data Missing)</option>
-        <option value="NOT_YET_AUDITED">Queued (Wave 5)</option>
+  <div class="toolbar">
+    <div class="toolbar-row">
+      <input id="q" placeholder="Search hippo, RNase L, CRISPR, c/111...">
+      <select id="fSort" aria-label="Sort By">
+        <option value="stack_rank">Sort: Composite Stack Rank</option>
+        <option value="impact">Sort: Impact (High→Low)</option>
+        <option value="cost">Sort: Cheapest First</option>
+        <option value="id">Sort: ID (#1→#324)</option>
       </select>
     </div>
-    <div><label>Significance Review</label>
-      <select id="fWhyCare">
-        <option value="">All (270)</option>
-        <option value="deep31">Deep-Audited Top 31 (CRO Economics)</option>
-        <option value="extended">Extended in New Public Data</option>
-        <option value="survivors">Cleared Significance Bar (43/247)</option>
-        <option value="6plus">Impact >= 6/10</option>
-      </select>
-    </div>
-    <div><label>Category</label>
-      <select id="fCat">
-        <option value="">All categories</option>
-        <option value="HUMAN_MEDICINE">Human / Medicine</option>
-        <option value="BIOTECH_TOOL">Biotech Tool</option>
-        <option value="FUNDAMENTAL_RULE">Fundamental Rule</option>
-        <option value="EVOLUTIONARY_CURIOSITY">Evolutionary Curiosity</option>
-        <option value="UNCLASSIFIED">Unclassified (29)</option>
-      </select>
-    </div>
-    <div><label>Wet Lab / DIY</label>
-      <select id="fTier">
-        <option value="">All tiers</option>
-        <option value="DECIDABLE_BY_SEQUENCING">No Wet Lab (Solo / Public Data)</option>
-        <option value="NEEDS_WET_LAB_EASY">Standard Bench Lab</option>
-        <option value="NEEDS_WET_LAB_HARD">Hard / Non-Model Lab</option>
-      </select>
-    </div>
-    <div><label>Cost Band</label>
-      <select id="fCost">
-        <option value="">All costs</option>
-        <option value="<10k_computational">&lt;$10k (Computational)</option>
-        <option value="10k_50k_bench">$10k–$50k (Standard Bench)</option>
-        <option value="50k_250k_lab">$50k–$250k (Lab Project)</option>
-        <option value=">250k_hard">&gt;$250k (Hard / Multi-Year)</option>
-      </select>
-    </div>
-    <div><label>Anthropic Lab Status</label>
-      <select id="fAnth">
-        <option value="">All statuses</option>
-        <option value="Bench-Confirmed (Anthropic)">Bench-Confirmed (4)</option>
-        <option value="Actively In Wet Lab">Actively In Wet Lab (18)</option>
-      </select>
-    </div>
-    <div><label>Cluster</label><select id="fCluster"><option value="">All clusters</option></select></div>
-    <div><label>Sort By</label>
-      <select id="fSort">
-        <option value="stack_rank">Composite Stack Rank</option>
-        <option value="impact">Breakthrough Impact (High→Low)</option>
-        <option value="cost">Cheapest to Test First</option>
-        <option value="id">Conjecture ID (#1→#324)</option>
-      </select>
-    </div>
+    <details class="adv-filters">
+      <summary>▸ More Filters (Verdict, Category, Cost, Lab Status, Cluster)</summary>
+      <div class="controls">
+        <div><label>Raw-Data Truth</label>
+          <select id="fVerdict">
+            <option value="">All verdicts</option>
+            <option value="SEQUENCE_VERIFIED">Sequence-Verified</option>
+            <option value="OVERSTATED_REVISED">Overstated / Needs Revision</option>
+            <option value="UNCHECKABLE_DATA_MISSING">Uncheckable (Data Missing)</option>
+            <option value="NOT_YET_AUDITED">Queued (Wave 5)</option>
+          </select>
+        </div>
+        <div><label>Significance Review</label>
+          <select id="fWhyCare">
+            <option value="">All (270)</option>
+            <option value="deep31">Deep-Audited Top 31 (CRO Economics)</option>
+            <option value="extended">Extended in New Public Data</option>
+            <option value="survivors">Cleared Significance Bar (43/247)</option>
+            <option value="6plus">Impact >= 6/10</option>
+          </select>
+        </div>
+        <div><label>Category</label>
+          <select id="fCat">
+            <option value="">All categories</option>
+            <option value="HUMAN_MEDICINE">Human / Medicine</option>
+            <option value="BIOTECH_TOOL">Biotech Tool</option>
+            <option value="FUNDAMENTAL_RULE">Fundamental Rule</option>
+            <option value="EVOLUTIONARY_CURIOSITY">Evolutionary Curiosity</option>
+            <option value="UNCLASSIFIED">Unclassified (29)</option>
+          </select>
+        </div>
+        <div><label>Wet Lab / DIY</label>
+          <select id="fTier">
+            <option value="">All tiers</option>
+            <option value="DECIDABLE_BY_SEQUENCING">No Wet Lab (Solo / Public Data)</option>
+            <option value="NEEDS_WET_LAB_EASY">Standard Bench Lab</option>
+            <option value="NEEDS_WET_LAB_HARD">Hard / Non-Model Lab</option>
+          </select>
+        </div>
+        <div><label>Cost Band</label>
+          <select id="fCost">
+            <option value="">All costs</option>
+            <option value="<10k_computational">&lt;$10k (Computational)</option>
+            <option value="10k_50k_bench">$10k–$50k (Standard Bench)</option>
+            <option value="50k_250k_lab">$50k–$250k (Lab Project)</option>
+            <option value=">250k_hard">&gt;$250k (Hard / Multi-Year)</option>
+          </select>
+        </div>
+        <div><label>Anthropic Lab Status</label>
+          <select id="fAnth">
+            <option value="">All statuses</option>
+            <option value="Bench-Confirmed (Anthropic)">Bench-Confirmed (4)</option>
+            <option value="Actively In Wet Lab">Actively In Wet Lab (18)</option>
+          </select>
+        </div>
+        <div><label>Cluster</label><select id="fCluster"><option value="">All clusters</option></select></div>
+      </div>
+    </details>
   </div>
 
   <div class="countbar">

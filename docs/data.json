@@ -345,8 +345,8 @@
     "full_lab_usd": 86000,
     "grant_120k_fit": "FITS_EASILY",
     "cro_roi_10": 8,
-    "ext_verdict": "DATASET_LIMITED",
-    "ext_finding": "Live searches on 2026-12-22 returned zero family-name matches in NCBI SRA, GEO DataSets, BioProject, and ENA study titles. The metadata audit identified no independent cleavage or translation evidence and assessed zero new loci.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 78,
     "null_rating": "Fresh",
     "stack_rank": 11
@@ -953,8 +953,8 @@
     "full_lab_usd": 114000,
     "grant_120k_fit": "TIGHT_FIT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Native-cell mass spectrometry detected EbgA and EbgC with 20 and 3 unique peptides and placed them in neighboring gradient fractions, apart from the LacZ peak. The intervening YgjJ protein sequence is identical across nine comparison assemblies and has sparse independent RNA and ribosome-footprint support, giving a new lead while Gal-Hyl utilization remains unreplicated.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 58,
     "null_rating": "Mixed",
     "stack_rank": 30
@@ -1529,8 +1529,8 @@
     "full_lab_usd": 220000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Independent mass spectrometry detects a short-chain dehydrogenase encoded in a 2,231-nt repeat-bounded interval in Methanocatella smithii. Two unlisted PacBio runs also support a distinct six-repeat, five-insert haplotype, while the foreign origin and insertion mechanism remain unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 62,
     "null_rating": "Mixed",
     "stack_rank": 48
@@ -1561,8 +1561,8 @@
     "full_lab_usd": 78000,
     "grant_120k_fit": "FITS_EASILY",
     "cro_roi_10": 8,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Independent coral mass spectrometry reports the protein accession corresponding to Anthropic's W04 homolog in 2 of 9 Pocillopora tissue samples. An Oculina arbuscula gene model joins an Eco29kI-family domain to a sulfotransferase domain, and an independent single-cell dataset assigns the locus 325 UMIs across 22 of 24 cell types.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": null,
     "null_rating": "",
     "stack_rank": 49
@@ -1593,8 +1593,8 @@
     "full_lab_usd": 152000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Two unmentioned Calcinea sponges carry candidate HisIE\u2013HisD fusion transcripts, extending the RNA evidence into a sister subclass of Sycon. Independent coral LC\u2013MS/MS tables support translation of four pathway enzyme families across two species.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 73,
     "null_rating": "Fresh",
     "stack_rank": 50
@@ -1657,8 +1657,8 @@
     "full_lab_usd": 185000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 6,
-    "ext_verdict": "INDEPENDENTLY_REPLICATED",
-    "ext_finding": "An unlisted colonial tunicate independently reproduces the linkage pattern: 54.4% of intron-retaining genes shared a chromosome with an outgroup-agreed neighbor, compared with 14.0% of single-exon CDS genes after complete loss of the scored introns. A dispersed GNL3-like gene with 14 outgroup-shared intron positions absent in Botryllus is supported by two RNA-seq studies and four locus-specific peptides, with its insertion mechanism unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 62,
     "null_rating": "Mixed",
     "stack_rank": 52
@@ -1881,8 +1881,8 @@
     "full_lab_usd": 270000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Unlisted WGS from two Syncephalastrum contaminatum isolates revealed 182 and 142 AT-rich contigs with terminal overlaps. Raw reads spanned the full overlap and both flanks at 99 and 8 loci, respectively, and both isolates carry homologs of giant-virus helicases.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 62,
     "null_rating": "Mixed",
     "stack_rank": 59
@@ -1945,8 +1945,8 @@
     "full_lab_usd": 115000,
     "grant_120k_fit": "TIGHT_FIT",
     "cro_roi_10": 6,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "The deposited Prosthecobacter algae type-strain genome contains a BtubA/B/C-like cluster despite the original strain description reporting that the tubulin genes were undetected, and P. gellanilyticus carries a second unmentioned cluster. The comparative loci extend the tubulin inventory while CCT-independent folding of the marine Opitutales pair remains unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 55,
     "null_rating": "Mixed",
     "stack_rank": 61
@@ -1977,8 +1977,8 @@
     "full_lab_usd": 148000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "An alpine freshwater Cyclops transcript encodes a predicted 412-residue protein with 19 exactly mirrored cysteine pairs. A separate six-pair transcript had 331 high-confidence loop-spanning spots across eight independent Illumina runs, extending the sequence evidence while disulfide connectivity remains experimentally unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 76,
     "null_rating": "Fresh",
     "stack_rank": 62
@@ -2009,8 +2009,8 @@
     "full_lab_usd": 165000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 6,
-    "ext_verdict": "DATASET_LIMITED",
-    "ext_finding": "Two independent SK36 studies contain 38 paired RNA-seq runs. The archived SK36 mass-spec searches used host protein references and yielded no Oblin-1 identification, leaving endogenous translation and promoter activity unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 58,
     "null_rating": "Mixed",
     "stack_rank": 63
@@ -2937,8 +2937,8 @@
     "full_lab_usd": 185000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "African clawed frog chromosome 2S preserves the exact predicted human 42-residue peptide upstream of a DHRSX exon remnant, while its 2L sister locus retains an intact DHRSX gene. The new locus extends the genomic evidence for ORF retention after DHRSX degeneration, while peptide production remains unverified.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 62,
     "null_rating": "Mixed",
     "stack_rank": 92
@@ -3033,8 +3033,8 @@
     "full_lab_usd": 138000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 5,
-    "ext_verdict": "INDEPENDENTLY_REPLICATED",
-    "ext_finding": "A separate common-hippo genome independently reproduced H1's CH1-deficient genomic configuration and both associated markers. Its IgG cluster also has an extra CH1-retaining copy candidate with a disrupted CH3, while H1 translation, secretion, and light-chain pairing remain open.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": null,
     "null_rating": "",
     "stack_rank": 95
@@ -3385,8 +3385,8 @@
     "full_lab_usd": 195000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Independent wild-sesame reads verify a nearby 18S insertion hotspot with a 5.95-kb Gypsy-like LTR retrotransposon in S. latifolium and related junctions in S. alatum and S. sesamoides. The focal host-mRNA copying claim remains unresolved.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 56,
     "null_rating": "Mixed",
     "stack_rank": 106
@@ -4480,6 +4480,38 @@
     "stack_rank": 140
   },
   {
+    "id": 201,
+    "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
+    "url": "https://conjectures.claude.com/c/201",
+    "cluster": "Mobile DNA & Gene Editors",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Express a tasR element's TasR protein and spliced guide RNA in E. coli, then test for cleavage or binding of the empty site versus the occupied site",
+    "why_care": "It would show that some archaeal transposons carry guide RNAs aimed at their own empty insertion sites, which is a natural-history result in obscure hot-spring archaea. It would only reach biotech if TasR turned out to be a programmable, cleaving nuclease, and the evidence so far does not show a guide RNA or any cleavage.",
+    "weakness": "",
+    "takeaway": "Two distinct archaeal inserts each carry two short sequences that exactly match opposite DNA strands at the corresponding empty insertion site.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 141
+  },
+  {
     "id": 304,
     "title": "RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
     "url": "https://conjectures.claude.com/c/304",
@@ -4509,7 +4541,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 141
+    "stack_rank": 142
   },
   {
     "id": 57,
@@ -4541,7 +4573,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 142
+    "stack_rank": 143
   },
   {
     "id": 140,
@@ -4573,7 +4605,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 143
+    "stack_rank": 144
   },
   {
     "id": 177,
@@ -4605,7 +4637,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 144
+    "stack_rank": 145
   },
   {
     "id": 287,
@@ -4637,7 +4669,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 145
+    "stack_rank": 146
   },
   {
     "id": 295,
@@ -4665,11 +4697,11 @@
     "full_lab_usd": 142000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 6,
-    "ext_verdict": "DATASET_LIMITED",
-    "ext_finding": "A freshwater Elusimicrobiota assembly labels one frameshifted SecY locus as two overlapping fragments in its alternative annotation, while independent native mass spectrometry detects SecY and a YidC-family insertase in all three BRE15M extracts. No dataset paired expression of a donor membrane protein with host SRP perturbation and an insertion readout.",
+    "ext_verdict": "",
+    "ext_finding": "",
     "null_score": 55,
     "null_rating": "Mixed",
-    "stack_rank": 146
+    "stack_rank": 147
   },
   {
     "id": 98,
@@ -4701,7 +4733,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 147
+    "stack_rank": 148
   },
   {
     "id": 206,
@@ -4733,7 +4765,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 148
+    "stack_rank": 149
   },
   {
     "id": 216,
@@ -4765,7 +4797,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 149
+    "stack_rank": 150
   },
   {
     "id": 228,
@@ -4797,7 +4829,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 150
+    "stack_rank": 151
   },
   {
     "id": 237,
@@ -4829,7 +4861,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 151
+    "stack_rank": 152
   },
   {
     "id": 242,
@@ -4861,7 +4893,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 152
+    "stack_rank": 153
   },
   {
     "id": 254,
@@ -4893,7 +4925,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 153
+    "stack_rank": 154
   },
   {
     "id": 270,
@@ -4925,7 +4957,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 154
+    "stack_rank": 155
   },
   {
     "id": 277,
@@ -4957,7 +4989,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 155
+    "stack_rank": 156
   },
   {
     "id": 279,
@@ -4989,7 +5021,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 156
+    "stack_rank": 157
   },
   {
     "id": 312,
@@ -5021,7 +5053,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 157
+    "stack_rank": 158
   },
   {
     "id": 204,
@@ -5053,7 +5085,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 158
+    "stack_rank": 159
   },
   {
     "id": 219,
@@ -5085,7 +5117,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 159
+    "stack_rank": 160
   },
   {
     "id": 222,
@@ -5117,7 +5149,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 160
+    "stack_rank": 161
   },
   {
     "id": 256,
@@ -5149,7 +5181,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 161
+    "stack_rank": 162
   },
   {
     "id": 261,
@@ -5181,7 +5213,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 162
+    "stack_rank": 163
   },
   {
     "id": 262,
@@ -5213,7 +5245,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 163
+    "stack_rank": 164
   },
   {
     "id": 15,
@@ -5245,7 +5277,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 164
+    "stack_rank": 165
   },
   {
     "id": 46,
@@ -5277,7 +5309,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 165
+    "stack_rank": 166
   },
   {
     "id": 63,
@@ -5309,7 +5341,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 166
+    "stack_rank": 167
   },
   {
     "id": 70,
@@ -5341,7 +5373,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 167
+    "stack_rank": 168
   },
   {
     "id": 76,
@@ -5373,7 +5405,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 168
+    "stack_rank": 169
   },
   {
     "id": 77,
@@ -5405,7 +5437,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 169
+    "stack_rank": 170
   },
   {
     "id": 87,
@@ -5437,7 +5469,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 170
+    "stack_rank": 171
   },
   {
     "id": 94,
@@ -5469,7 +5501,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 171
+    "stack_rank": 172
   },
   {
     "id": 120,
@@ -5501,7 +5533,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 172
+    "stack_rank": 173
   },
   {
     "id": 133,
@@ -5533,7 +5565,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 173
+    "stack_rank": 174
   },
   {
     "id": 134,
@@ -5554,38 +5586,6 @@
     "why_care": "It's a natural-history finding about a mobile element in one obscure green alga, and the evidence is weak: only 38 of 193 insertions (strict held-out test) sit beside the predicted motif, the exon is confounded with subterminal sequence, copies lacking the exon match the motif at least as often, and no assay shows the exon domain binds DNA or directs insertion. If it holds up, it would only add a modular-targeting example to a field that already has Tn7 and homing-endonuclease precedents, and there is no editing tool or medical angle without an unidentified enzyme.",
     "weakness": "",
     "takeaway": "Missing exon assignments and motif predictions prevent an independent check of the reported pattern across 193 AAM2 insertions.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 174
-  },
-  {
-    "id": 201,
-    "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
-    "url": "https://conjectures.claude.com/c/201",
-    "cluster": "Mobile DNA & Gene Editors",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Express a tasR element's TasR protein and spliced guide RNA in E. coli, then test for cleavage or binding of the empty site versus the occupied site",
-    "why_care": "It would show that some archaeal transposons carry guide RNAs aimed at their own empty insertion sites, which is a natural-history result in obscure hot-spring archaea. It would only reach biotech if TasR turned out to be a programmable, cleaving nuclease, and the evidence so far does not show a guide RNA or any cleavage.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: At 33 of 53 loci, a small element encoding the RNA-guided protein TasR carries a two-part copy of the host sequence that it interrupts.",
     "rank_score": 4.5,
     "pre_reg_bucket": null,
     "deep_audited": false,
