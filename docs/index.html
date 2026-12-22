@@ -51,7 +51,8 @@
   .rank { font-size: 12px; font-weight: 800; color: var(--muted); flex-shrink: 0; }
   .cid { font-size: 12px; font-weight: 800; color: var(--blue); flex-shrink: 0; }
   .item-title { font-size: 15px; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
-  .hook { font-size: 13.5px; color: #2f2b26; margin: 2px 0 2px 18px; padding-left: 10px; border-left: 2.5px solid #c9beaa; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; line-height: 1.4; }
+  .hook { font-size: 13.5px; color: #2f2b26; margin: 2px 0 2px 18px; padding-left: 10px; border-left: 2.5px solid #c9beaa; line-height: 1.4; }
+  details.item[open] .hook { display: none; }
   .hook strong { color: var(--green); font-weight: 700; }
   .sum-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .badges { display: flex; flex-wrap: wrap; gap: 5px; padding-left: 18px; }
@@ -216,8 +217,9 @@ function render() {
   document.getElementById("showing").textContent = `Showing ${rows.length} of ${DATA.length} conjectures`;
   const el = document.getElementById("list");
   el.innerHTML = rows.map(r => {
+    const firstSent = s => { const m = (s || "").match(/^.*?[.!?](?:\s|$)/); return m ? m[0].trim() : (s || "").trim(); };
     const hookLabel = r.ext_finding ? '<strong>New Data:</strong> ' : '';
-    const hookText = r.ext_finding || (r.takeaway && !r.takeaway.startsWith('Queued') ? r.takeaway : '') || r.why_care || r.takeaway || '';
+    const hookText = r.ext_finding ? firstSent(r.ext_finding) : firstSent(r.hook || r.why_care || r.takeaway);
     return `
     <details class="item">
       <summary>

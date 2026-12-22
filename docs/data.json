@@ -2,6 +2,7 @@
   {
     "id": 104,
     "title": "Sea anemones may somatically assemble and diversify a split SRCR receptor gene using silent exon copies",
+    "hook": "The gene is inherited in two distant halves, yet rare DNA molecules carry it in one piece, with dozens of substitutions in its variable exons.",
     "url": "https://conjectures.claude.com/c/104",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -25,8 +26,8 @@
     "full_lab_usd": 190000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "",
-    "ext_finding": "",
+    "ext_verdict": "DATASET_LIMITED",
+    "ext_finding": "Independent nanopore data verified four neighboring SRCR exon-like copies in Anthopleura elegantissima, and RNA reads verified a splice in a separate SRCR paralog nested inside a 74-kb intron in Actinia tenebrosa. The DNA screens and independent mass spectra yielded no molecule or peptide diagnostic of the proposed somatic join and rewrite.",
     "null_score": null,
     "null_rating": "",
     "stack_rank": 1
@@ -34,6 +35,7 @@
   {
     "id": 297,
     "title": "Spiders and horseshoe crabs may assemble BTB\u2013zinc-finger mRNAs by trans-splicing exons from different chromosomes",
+    "hook": "In RNA from one horseshoe crab, exons encoding a BTB protein-interaction domain were joined to 120 alternative zinc-finger exons spread over several chromosomes.",
     "url": "https://conjectures.claude.com/c/297",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -66,6 +68,7 @@
   {
     "id": 158,
     "title": "The mitochondria of some truffles and morels may have acquired capsid genes from tailed bacteriophages",
+    "hook": "Long reads place phage capsid genes inside two fungal mitochondrial genomes, and related genes occur in *Moeniiplasma*, a bacterium that lives within other fungi.",
     "url": "https://conjectures.claude.com/c/158",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -98,6 +101,7 @@
   {
     "id": 22,
     "title": "Most olfactory receptors in sharks may belong to a largely overlooked GPR139-like family",
+    "hook": "In samples containing nose tissue from five shark species, relatives of the brain receptor GPR139 account for more transcripts than all classical olfactory receptors combined.",
     "url": "https://conjectures.claude.com/c/22",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -130,6 +134,7 @@
   {
     "id": 38,
     "title": "Hummingbirds may have lost both MHC class I antigen presentation and CD8 T cells",
+    "hook": "Hummingbirds would be the first land vertebrates known to naturally lack a major defense against pathogens and abnormal cells.",
     "url": "https://conjectures.claude.com/c/38",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -162,6 +167,7 @@
   {
     "id": 175,
     "title": "Some spliceosomal introns in fungi and protists may contain the RNA that catalyzes their own splicing",
+    "hook": "An element in some fungal and protist introns weakly resembles U6, the spliceosome\u2019s catalytic RNA, and coevolves with the splice site that U6 normally binds.",
     "url": "https://conjectures.claude.com/c/175",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -194,6 +200,7 @@
   {
     "id": 86,
     "title": "*Amoebophrya*-like protists may read some UAG stop codons as alanine and skip the next nucleotide",
+    "hook": "In seawater DNA and RNA, some protist genes appear disrupted by UAG, yet they continue to match known proteins once the next nucleotide is skipped.",
     "url": "https://conjectures.claude.com/c/86",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -226,6 +233,7 @@
   {
     "id": 122,
     "title": "Corals, some early-diverging fungi and social amoebae may use a third spliceosome to remove rare introns",
+    "hook": "An extra counterpart of the spliceosome\u2019s catalytic U6 RNA has coevolved with unusual introns that number only 1\u201316 per genome.",
     "url": "https://conjectures.claude.com/c/122",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -258,6 +266,7 @@
   {
     "id": 83,
     "title": "A prophage group I ribozyme lacking a 5\u2032 exon may naturally circularize its downstream RNA",
+    "hook": "RNA from chicken and mouse feces contains the junction that would close a roughly 200-nucleotide circle, whereas fecal DNA does not.",
     "url": "https://conjectures.claude.com/c/83",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -290,6 +299,7 @@
   {
     "id": 161,
     "title": "X11, an uncultured lineage from coastal mud, may branch between Asgard archaea and eukaryotes",
+    "hook": "The ribosomal RNAs of X11 are archaeal in structure, yet in most analyses their sequences narrowly place the lineage as sister to all eukaryotes.",
     "url": "https://conjectures.claude.com/c/161",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -322,6 +332,7 @@
   {
     "id": 31,
     "title": "A family of phage nucleases may use short RNA guides to cut DNA at 8-bp sites",
+    "hook": "Repeats beside many of the nuclease genes contain two candidate guides, and the same genomes largely lack the sites predicted from these guides.",
     "url": "https://conjectures.claude.com/c/31",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -354,6 +365,7 @@
   {
     "id": 55,
     "title": "Gar cells may switch expression between two CD2-family genes by somatic DNA inversion",
+    "hook": "Long DNA reads from gar blood show a 4-kb segment in both orientations, and RNA-seq shows its signal-peptide exon spliced to either gene.",
     "url": "https://conjectures.claude.com/c/55",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -386,6 +398,7 @@
   {
     "id": 73,
     "title": "Several tarsonemid mites may restore reading frames by excising short transposon-like elements from somatic DNA",
+    "hook": "In DNA from pooled mites, hundreds of loci occur both with and without a short element, and many of these elements interrupt protein-coding sequence.",
     "url": "https://conjectures.claude.com/c/73",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -418,6 +431,7 @@
   {
     "id": 89,
     "title": "Normally synonymous codons UGU and UGC may encode cysteine and tryptophan, respectively, in pygmy woodlouse mitochondria",
+    "hook": "One tRNA normally reads both codons as cysteine, but in 12 species its anticodon has changed, and UGC aligns mainly with conserved tryptophans.",
     "url": "https://conjectures.claude.com/c/89",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -450,6 +464,7 @@
   {
     "id": 14,
     "title": "Unlike other mammals, some jerboas may lack gamma-delta T cells through loss of their receptor genes",
+    "hook": "Genes needed to build the gamma-delta T-cell receptor occur across mammals but were not found in four species of these hopping desert rodents.",
     "url": "https://conjectures.claude.com/c/14",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -482,6 +497,7 @@
   {
     "id": 19,
     "title": "A freshwater myxobacterium may restore dozens of interrupted kinase genes by precisely excising DNA elements",
+    "hook": "Biofilm sequencing suggests that many kinase genes exist in two forms, interrupted in about half of the chromosome copies and restored in the rest.",
     "url": "https://conjectures.claude.com/c/19",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -514,6 +530,7 @@
   {
     "id": 24,
     "title": "A marine kinetoplastid may build some mitochondrial mRNAs from overlapping guide RNA templates rather than from genes",
+    "hook": "Seawater DNA from this trypanosome relative yielded no ordinary *cox1* gene, yet it encodes guide RNAs that together cover 522 of the gene\u2019s codons.",
     "url": "https://conjectures.claude.com/c/24",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -546,6 +563,7 @@
   {
     "id": 79,
     "title": "Some deep-sea bristlemouth fishes may inherit just one heavy-chain and one light-chain antibody gene, both preassembled",
+    "hook": "Pooled DNA reads from ten of these deep-sea fish revealed unjoined gene segments for T-cell receptors but not for antibodies.",
     "url": "https://conjectures.claude.com/c/79",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -578,6 +596,7 @@
   {
     "id": 152,
     "title": "De novo 3\u20134-bp duplications in human genomic hotspots may be predominantly maternal, unlike most germline mutations",
+    "hook": "Most new human mutations are paternal, yet of 78 new 3\u20134-bp duplications in hotspots, 41 were traced to mothers and at most 4 to fathers.",
     "url": "https://conjectures.claude.com/c/152",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -610,6 +629,7 @@
   {
     "id": 74,
     "title": "Ribosomes of Symbiodiniaceae algae may translate some retrotransposons by stepping back one base at stop codons",
+    "hook": "One *Breviolum* retrotransposon gene has 105 internal stop codons, yet computationally stepping back at each stop yields a polymerase with all predicted domains intact.",
     "url": "https://conjectures.claude.com/c/74",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -642,6 +662,7 @@
   {
     "id": 187,
     "title": "A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites",
+    "hook": "Some RNA-seq reads from a predicted surface-protein gene continue into an exon that, in related strains, lies over a megabase from the gene.",
     "url": "https://conjectures.claude.com/c/187",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -674,6 +695,7 @@
   {
     "id": 192,
     "title": "A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements",
+    "hook": "Two short DNA elements each encode half of the enzyme and show signs of having inserted separately into the germline genome.",
     "url": "https://conjectures.claude.com/c/192",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -706,6 +728,7 @@
   {
     "id": 193,
     "title": "A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine",
+    "hook": "In these bacteria, genes with many in-frame UGA codons often lie beside the gene for a predicted glycine tRNA that could read those codons.",
     "url": "https://conjectures.claude.com/c/193",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -738,6 +761,7 @@
   {
     "id": 50,
     "title": "Sea cucumbers may expand their genome\u2019s coding capacity by assembling diverse receptors through somatic transposition",
+    "hook": "In one species, mobile gene segments often insert downstream of immunoglobulin exons, which could yield more kinds of receptor than there are inherited receptor genes.",
     "url": "https://conjectures.claude.com/c/50",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -770,6 +794,7 @@
   {
     "id": 113,
     "title": "The parasitic worm *Neoechinorhynchus agilis* may remove hairpin-forming introns from its mRNAs without the spliceosome",
+    "hook": "In rare mRNA reads, an unrelated RNA exactly replaces a hairpin intron, suggesting that both intron ends can be cleaved before the exons are ligated.",
     "url": "https://conjectures.claude.com/c/113",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -802,6 +827,7 @@
   {
     "id": 121,
     "title": "The mitochondria of some parasitoid wasps may read CU as a two-base codon for threonine",
+    "hook": "The mitochondrial genes of these wasps appear broken by one-nucleotide deletions, yet hardly any frameshifts remain when CU is read as a complete codon.",
     "url": "https://conjectures.claude.com/c/121",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -834,6 +860,7 @@
   {
     "id": 157,
     "title": "A deaminase secreted by some *Colletotrichum* fungi may edit the mRNA of walnut and other hosts",
+    "hook": "In infected walnut fruit, about a tenth of host mRNA molecules acquire clustered C-to-U changes within 72 hours, whereas plastid and fungal RNA are spared.",
     "url": "https://conjectures.claude.com/c/157",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -866,6 +893,7 @@
   {
     "id": 166,
     "title": "Most mosses and some hornworts may have an inflammasome-like module in which an NLR-fused caspase cleaves gasdermin",
+    "hook": "Neighboring caspase and gasdermin genes may give most mosses an inflammasome-like module for a cell death pathway thought to be absent from plants.",
     "url": "https://conjectures.claude.com/c/166",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -898,6 +926,7 @@
   {
     "id": 26,
     "title": "Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L",
+    "hook": "Reanalyzed RNA-seq reads and ribosome footprints from human A549 cells span RNase L-dependent mRNA deletions bounded by the enzyme\u2019s UU or UA cleavage motifs.",
     "url": "https://conjectures.claude.com/c/26",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -930,6 +959,7 @@
   {
     "id": 32,
     "title": "The natural substrate of *Escherichia coli*\u2019s second \u03b2-galactosidase, Ebg, may be galactosyl-hydroxylysine from collagen",
+    "hook": "Gene context and predicted structures point to a three-step pathway in which YgjK removes glucose, YgjI imports the remaining compound, and Ebg releases galactose.",
     "url": "https://conjectures.claude.com/c/32",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -962,6 +992,7 @@
   {
     "id": 290,
     "title": "Public samples of the mouse cancer line MC38 may derive from at least four unrelated tumors",
+    "hook": "Many mouse studies of colon cancer could have used tumors of uncertain origin.",
     "url": "https://conjectures.claude.com/c/290",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "OVERSTATED_REVISED",
@@ -994,6 +1025,7 @@
   {
     "id": 17,
     "title": "Paddle worms may trans-splice signal-peptide-like exons onto RNAs from genes on other chromosomes",
+    "hook": "In RNA-seq reads, two such exons are joined to a total of 45 exons of other genes, 40 of them on other chromosomes.",
     "url": "https://conjectures.claude.com/c/17",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1026,6 +1058,7 @@
   {
     "id": 60,
     "title": "Bdelloid rotifers may precisely excise hundreds of DNA segments from the genome in most of their cells",
+    "hook": "In *Adineta vaga*, about 1,450 segments with transposon-like ends are present in some DNA molecules but missing from most others, even within a single clone.",
     "url": "https://conjectures.claude.com/c/60",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -1058,6 +1091,7 @@
   {
     "id": 291,
     "title": "Some gut Clostridia may have lost release factor 1 and reassigned stop codon UAG to glutamate",
+    "hook": "As an unreviewed report also describes, these bacteria each have dozens to hundreds of UAG codons inside conserved genes, and the four Clostridia among them may read UAG as glutamate.",
     "url": "https://conjectures.claude.com/c/291",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1090,6 +1124,7 @@
   {
     "id": 1,
     "title": "Some stalked ciliates may assemble codons by splicing arrays of tens to hundreds of 1- and 2-nucleotide exons",
+    "hook": "The spliced exons are depleted of the stop codon TGA in one reading frame but not the other two, hinting that they encode protein.",
     "url": "https://conjectures.claude.com/c/1",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1122,6 +1157,7 @@
   {
     "id": 30,
     "title": "Mitochondria of two marine protists may encode most prolines with four-base codons",
+    "hook": "In these mitochondria, the serine codons UCU and UCC are nearly always followed by an extra base, mostly at positions where related proteins have proline.",
     "url": "https://conjectures.claude.com/c/30",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1154,6 +1190,7 @@
   {
     "id": 66,
     "title": "A fungal mitochondrial code may split normally synonymous codons AGU and AGC between serine and arginine",
+    "hook": "One tRNA normally reads both codons as serine, but its gene is missing from this mitochondrial genome, where AGC aligns mainly with conserved arginines.",
     "url": "https://conjectures.claude.com/c/66",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1186,6 +1223,7 @@
   {
     "id": 146,
     "title": "The sole DNA polymerase \u03b4 gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA",
+    "hook": "In two genome assemblies, *POL3* and 80 other intron-free cellular genes were detected only on multi-copy DNA that also carries genes from virus-like plasmids.",
     "url": "https://conjectures.claude.com/c/146",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1218,6 +1256,7 @@
   {
     "id": 10,
     "title": "Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites",
+    "hook": "Cells would have a previously unknown way to change the protein that a gene encodes.",
     "url": "https://conjectures.claude.com/c/10",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -1250,6 +1289,7 @@
   {
     "id": 40,
     "title": "RNA editing of a green-algal endosymbiont\u2019s mRNA may turn many stop-codon-rich transcripts into protein-coding mRNAs within marine plankton",
+    "hook": "In seawater RNA, transcripts full of stop codons share the purine/pyrimidine pattern of protein-coding mRNAs and may be their unedited precursors.",
     "url": "https://conjectures.claude.com/c/40",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -1282,6 +1322,7 @@
   {
     "id": 232,
     "title": "Genomic imprinting may silence the maternal allele of dozens of genes in adult peanut leaves",
+    "hook": "About 180 peanut genes are methylated on roughly half their DNA molecules, and dozens of them are paternally expressed in leaves of one wild-species hybrid.",
     "url": "https://conjectures.claude.com/c/232",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -1314,6 +1355,7 @@
   {
     "id": 235,
     "title": "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase \u03b5",
+    "hook": "Nearly all eukaryotes have this leading-strand polymerase, but no endogenous *POLE1* was found in any of 96 genomes from dust mites and their acariform relatives.",
     "url": "https://conjectures.claude.com/c/235",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -1346,6 +1388,7 @@
   {
     "id": 34,
     "title": "Animal genomes contain inteins that may move between DNA polymerase genes of Polinton transposons",
+    "hook": "Proteins that splice themselves could occur naturally in animals.",
     "url": "https://conjectures.claude.com/c/34",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1378,6 +1421,7 @@
   {
     "id": 136,
     "title": "Some bacteria may iodinate specific tryptophan and phenylalanine residues in their proteins",
+    "hook": "In mass spectra from six cultures of the marine bacterium *Cellulophaga*, one tryptophan always carried iodine, whereas 1,552 other tryptophans, read in three of the cultures, never did.",
     "url": "https://conjectures.claude.com/c/136",
     "cluster": "Genetic Code & Translation",
     "verdict": "OVERSTATED_REVISED",
@@ -1410,6 +1454,7 @@
   {
     "id": 156,
     "title": "The small noncoding RNA Arisong may form a ribonucleoprotein with a ubiquitin-conjugating enzyme homolog",
+    "hook": "Demosponges have repeatedly lost this protein and the noncoding RNA Arisong together, and sponge genomes rarely encode one without the other.",
     "url": "https://conjectures.claude.com/c/156",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -1442,6 +1487,7 @@
   {
     "id": 20,
     "title": "Ribosomes in amphipod testes may insert glutamine at several stop codons along certain mRNAs",
+    "hook": "In *Gammarus fossarum* testes, peptides from 18 genes span internal TAA or TAG stops, although the same codons end ordinary proteins.",
     "url": "https://conjectures.claude.com/c/20",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -1474,6 +1520,7 @@
   {
     "id": 92,
     "title": "Tandem arrays of one-codon exons may encode a variable segment in fungal proteins with the HET cell-death domain",
+    "hook": "Arrays of up to 93 predicted exons precede the HET cell-death domain in dozens of genera, and exon number can change even within a clone.",
     "url": "https://conjectures.claude.com/c/92",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1506,6 +1553,7 @@
   {
     "id": 7,
     "title": "CRISPR-like arrays in diverse microbes may capture whole foreign genes",
+    "hook": "The array contains five DNA segments long enough to carry whole genes, and one segment is identical to part of another bacterium\u2019s mobile element.",
     "url": "https://conjectures.claude.com/c/7",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1538,6 +1586,7 @@
   {
     "id": 33,
     "title": "Some stony corals may encode catalytically active homologs of the bacterial restriction enzyme Eco29kI",
+    "hook": "Genome searches found the genes in about half of the coral species surveyed, and most of the encoded proteins retain all six predicted catalytic residues.",
     "url": "https://conjectures.claude.com/c/33",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1570,6 +1619,7 @@
   {
     "id": 35,
     "title": "The common ancestor of sponges and cnidarians may have retained the histidine biosynthesis pathway",
+    "hook": "Animals are thought to have lost histidine synthesis at their origin, yet all seven genes of the pathway occur in some sponges, corals, and jellyfish.",
     "url": "https://conjectures.claude.com/c/35",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1602,6 +1652,7 @@
   {
     "id": 115,
     "title": "Ectocarpales brown seaweeds may shuffle receptor exons into new, heritable combinations at an intronic palindrome",
+    "hook": "In 12 genome assemblies, the breakpoints of apparent exon swaps are about 16 times denser at the palindrome\u2019s center than in nearby DNA.",
     "url": "https://conjectures.claude.com/c/115",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1634,6 +1685,7 @@
   {
     "id": 296,
     "title": "Widespread retrotransposition may have scattered conserved genes from ancestral linkage groups in several invertebrate lineages",
+    "hook": "Across about 100 animal genomes, orthologs lacking ancient introns are dispersed nearly at random in five lineages, whereas those retaining them often remain syntenic.",
     "url": "https://conjectures.claude.com/c/296",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1666,6 +1718,7 @@
   {
     "id": 75,
     "title": "Megabase chromosome segments may be ordered differently in haploid and somatic cells of the placozoan *Trichoplax*",
+    "hook": "In haploid cells of one *Trichoplax* clone, some sequences that lie megabases apart in somatic DNA segregate together as though they were neighbors.",
     "url": "https://conjectures.claude.com/c/75",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -1698,6 +1751,7 @@
   {
     "id": 250,
     "title": "Collodarian radiolarians may use the reading frame to target inherited premature stop codons for RNA editing",
+    "hook": "In ocean plankton samples, genes of radiolarians and their relatives contain premature stop codons at positions where most of the RNA encodes tryptophan.",
     "url": "https://conjectures.claude.com/c/250",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -1730,6 +1784,7 @@
   {
     "id": 264,
     "title": "Phages may encode solitary restriction enzymes that target sites missing from their own genomes",
+    "hook": "Phage sequences link five PD-(D/E)xK nuclease families to the near-total loss of one short palindromic DNA motif each.",
     "url": "https://conjectures.claude.com/c/264",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -1762,6 +1817,7 @@
   {
     "id": 302,
     "title": "The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria",
+    "hook": "In this clade, UUA lies where relatives have a stop codon, both at the ends of some genes and in tmRNA, which rescues stalled ribosomes.",
     "url": "https://conjectures.claude.com/c/302",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -1794,6 +1850,7 @@
   {
     "id": 321,
     "title": "Telomerase protein and RNA genes may travel together on mobile elements and help build host telomeres",
+    "hook": "Telomeres of some farmed morels and one red seaweed plant contain variant sequences that match the predicted telomerase RNA of a mobile element.",
     "url": "https://conjectures.claude.com/c/321",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -1826,6 +1883,7 @@
   {
     "id": 49,
     "title": "Moth and butterfly chromosomes may be partly built by joining short fragments of other chromosomes",
+    "hook": "In the dingy footman moth, about half of a putative supernumerary chromosome traces to some 54,000 fragments drawn from all 30 other chromosomes.",
     "url": "https://conjectures.claude.com/c/49",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1858,6 +1916,7 @@
   {
     "id": 39,
     "title": "Some Mucorales molds may inherit a giant-virus-derived genome split into hundreds of small extrachromosomal DNAs",
+    "hook": "Swarms of small DNAs in about a fifth of surveyed strains collectively carry giant-virus genes for replication and transcription but lack a recognizable capsid gene.",
     "url": "https://conjectures.claude.com/c/39",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1890,6 +1949,7 @@
   {
     "id": 168,
     "title": "Restriction-like nucleases may cut DNA at short palindromes in sponge, sea anemone, and catshark samples",
+    "hook": "Sequencing reads start within these degenerate palindromes up to 322 times as often as expected, at positions that imply restriction-like sticky ends.",
     "url": "https://conjectures.claude.com/c/168",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1922,6 +1982,7 @@
   {
     "id": 293,
     "title": "Eukaryote-like tubulins of a marine bacterium may fold without the chaperonin CCT",
+    "hook": "The predicted \u03b2-tubulin is 91% identical to an animal homolog, yet genes for the eukaryotic tubulin-folding machinery were not found in the bacterium\u2019s draft genome.",
     "url": "https://conjectures.claude.com/c/293",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1954,6 +2015,7 @@
   {
     "id": 294,
     "title": "Copepod proteins with mirrored cysteine spacing may fold into exceptionally long \u03b2-hairpins held by disulfide ladders",
+    "hook": "A simple symmetry in a protein's sequence could specify its overall fold.",
     "url": "https://conjectures.claude.com/c/294",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -1986,6 +2048,7 @@
   {
     "id": 298,
     "title": "Many obelisks, viroid-like RNAs of bacteria, may have a stem-loop promoter within their Oblin-1 gene",
+    "hook": "In *Streptococcus sanguinis* SK36, most long, linear minus-strand copies of the circular obelisk RNA begin and end at one site, beside the predicted stem-loop.",
     "url": "https://conjectures.claude.com/c/298",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2018,6 +2081,7 @@
   {
     "id": 114,
     "title": "A ciliate long noncoding RNA may donate a spliced leader and select some targets by base-pairing",
+    "hook": "In one culture, about half of the target genes have an upstream sequence complementary to the noncoding RNA, suggesting that base-pairing helps guide the leader.",
     "url": "https://conjectures.claude.com/c/114",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -2050,6 +2114,7 @@
   {
     "id": 125,
     "title": "A marine ciliate may produce seasonal protein variants by shifting the boundaries of programmed DNA deletions",
+    "hook": "One allele can store both winter and summer forms of a codon, and the exact position of a DNA deletion may determine which form remains.",
     "url": "https://conjectures.claude.com/c/125",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -2082,6 +2147,7 @@
   {
     "id": 233,
     "title": "Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves",
+    "hook": "Ordinary MRI scans could pick up electrical activity in the sleeping brain directly, rather than through blood flow.",
     "url": "https://conjectures.claude.com/c/233",
     "cluster": "Human & Vertebrate Biology",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -2114,6 +2180,7 @@
   {
     "id": 103,
     "title": "Some algae, protists, ferns, and conifers may have two additional SMC families that form a complex",
+    "hook": "SMC7 and SMC8, relatives of the ATPases that organize chromosomes, usually occur together, and a kleisin-like protein could close the pair into a ring.",
     "url": "https://conjectures.claude.com/c/103",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2146,6 +2213,7 @@
   {
     "id": 224,
     "title": "Mitochondrial ribosomes of foraminifer-like protists may bypass up to about 50 unspliced inserts in one gene",
+    "hook": "The inserts remain in the RNA, and most lie between matching codons, where a ribosome could leave one coding piece and resume at the next.",
     "url": "https://conjectures.claude.com/c/224",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -2178,6 +2246,7 @@
   {
     "id": 323,
     "title": "Some mobile elements of Desulfobulbales bacteria may be inserted by CRISPR-guided tyrosine recombinases",
+    "hook": "Natural CRISPR-guided DNA insertion would extend beyond transposases to an unrelated family of enzymes.",
     "url": "https://conjectures.claude.com/c/323",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -2210,6 +2279,7 @@
   {
     "id": 2,
     "title": "Frameshifted chloroplast genes in some *Cladophora* algae may yield in-frame mRNAs that lack the inserted nucleotides",
+    "hook": "In *Cladophora glomerata*, short insertions interrupt photosynthesis genes, yet 95.5% of RNA reads covering the insertion sites lack the extra nucleotides.",
     "url": "https://conjectures.claude.com/c/2",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2242,6 +2312,7 @@
   {
     "id": 9,
     "title": "A mouse gut bacterium may vary a surface protein by accurately copying dozens of stored templates",
+    "hook": "A single culture contained about 80 versions of one gene segment, each a near-exact copy of a different template stored elsewhere in the genome.",
     "url": "https://conjectures.claude.com/c/9",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2274,6 +2345,7 @@
   {
     "id": 43,
     "title": "A natural glycine tRNA may read four-base codons in an order of gut bacteria",
+    "hook": "Thousands of genes in these bacteria have an extra cytosine before a glycine codon, and reading all four bases together would keep translation in frame.",
     "url": "https://conjectures.claude.com/c/43",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2306,6 +2378,7 @@
   {
     "id": 80,
     "title": "A brook lamprey may somatically rebuild incomplete immunoglobulin V-type genes from donor segments",
+    "hook": "Lampreys inherit several antibody-like genes with a gap in the coding sequence, but a few long DNA reads from one animal show this gap filled.",
     "url": "https://conjectures.claude.com/c/80",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2338,6 +2411,7 @@
   {
     "id": 88,
     "title": "A caddisfly may trans-splice noncoding RNAs onto mRNAs from many Z-linked genes, almost exclusively in males",
+    "hook": "Both sexes express the two RNAs, yet chimeric mRNAs in which either RNA replaces the normal 5\u2032 exons are detected almost exclusively in males.",
     "url": "https://conjectures.claude.com/c/88",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2370,6 +2444,7 @@
   {
     "id": 95,
     "title": "A diversity-generating retroelement in equid gut bacteria may rewrite entire peptide cores behind a conserved leader",
+    "hook": "In gut metagenomes, diverse predicted peptides share a double-glycine-type export leader, and hundreds of their coding sequences carry the adenine substitutions typical of diversity-generating retroelements.",
     "url": "https://conjectures.claude.com/c/95",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2402,6 +2477,7 @@
   {
     "id": 101,
     "title": "The parasite *Toxoplasma gondii* may lower its minimum intron length for splicing in early oocysts",
+    "hook": "About 200 genes, including several meiosis genes, contain introns of only 50\u201370 nucleotides, which are spliced in oocysts and sporozoites but almost never in replicating asexual stages.",
     "url": "https://conjectures.claude.com/c/101",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2434,6 +2510,7 @@
   {
     "id": 112,
     "title": "Horse gut bacteria may use distinct DNA sequences to encode near-exact fragments of host antibodies",
+    "hook": "The predicted fragments match horse proteins exactly or nearly so, yet their genes mostly use different codons, which argues against contamination with horse DNA.",
     "url": "https://conjectures.claude.com/c/112",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2466,6 +2543,7 @@
   {
     "id": 119,
     "title": "DNA methylation in *Naegleria* amoebae may target gapped palindromes that span about one helical turn",
+    "hook": "In methylated regions of *Naegleria gruberi*, most 5-methylcytosines have a guanine 9 or 10 bases upstream, an arrangement that reads the same on both strands.",
     "url": "https://conjectures.claude.com/c/119",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2498,6 +2576,7 @@
   {
     "id": 143,
     "title": "Many Asgard archaea encode a permuted 5S rRNA that may be circularized after transcription",
+    "hook": "The gene\u2019s halves are swapped, and some RNA-seq reads from two cultures run through the 5S sequence more than once, as expected of a circle.",
     "url": "https://conjectures.claude.com/c/143",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2530,6 +2609,7 @@
   {
     "id": 148,
     "title": "In some termite guts, a flagellate\u2019s mRNAs may be edited mainly at adenosines followed by uridine",
+    "hook": "In rare copies of the flagellate\u2019s mRNAs from one termite colony, most AU dinucleotides appear as GU, a change that would erase AUG start codons.",
     "url": "https://conjectures.claude.com/c/148",
     "cluster": "Organelles & Deep Eukaryotes",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2562,6 +2642,7 @@
   {
     "id": 153,
     "title": "Hypermutation of untranscribed DNA may have depleted TA dinucleotides across two-fifths of a diatom genome",
+    "hook": "Repeat copies in the Psammoneis japonica assembly indicate TA-to-TG or TA-to-CA mutation, and TA-depleted sequences are nearly absent from one culture's RNA-seq reads.",
     "url": "https://conjectures.claude.com/c/153",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2594,6 +2675,7 @@
   {
     "id": 155,
     "title": "The nuclear genomes of dinoflagellates may encode a native family of prokaryotic-type Argonautes",
+    "hook": "Most phylogenetic tests place the family beside cyanobacterial and other prokaryotic Argonautes, yet 11 of 13 gene models examined contain introns, which argues against bacterial contamination.",
     "url": "https://conjectures.claude.com/c/155",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2626,6 +2708,7 @@
   {
     "id": 198,
     "title": "Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases",
+    "hook": "Two homologs of *rec-2*, a gene that controls recombination hot spots, lie within the approximate map intervals of the uncloned genes *rec-1* and *rec-3*.",
     "url": "https://conjectures.claude.com/c/198",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2658,6 +2741,7 @@
   {
     "id": 200,
     "title": "Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin",
+    "hook": "When the true anticodon is UAU, the extra hairpin usually carries GAU, a proposed signal for the host\u2019s synthetase to attach isoleucine.",
     "url": "https://conjectures.claude.com/c/200",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2690,6 +2774,7 @@
   {
     "id": 208,
     "title": "Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",
+    "hook": "In profile\u2013profile searches against Pfam, Orai and an uncharacterized bacterial membrane protein family are reciprocal best matches, with partial support from residue covariation.",
     "url": "https://conjectures.claude.com/c/208",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2722,6 +2807,7 @@
   {
     "id": 220,
     "title": "The translated ORF cXnorep39 may be an extra retroviral gene retained by monkeys and possibly apes",
+    "hook": "An 89-codon reading frame in an X-linked provirus remains open in 158 of 160 monkey and ape species and is translated by human ribosomes.",
     "url": "https://conjectures.claude.com/c/220",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2754,6 +2840,7 @@
   {
     "id": 252,
     "title": "Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1",
+    "hook": "Loss of *PD-1* can cause fatal autoimmunity in mice, yet the gene is disrupted in all 124 genotyped Sunda pangolins and in three jerboa species.",
     "url": "https://conjectures.claude.com/c/252",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2786,6 +2873,7 @@
   {
     "id": 273,
     "title": "Five inner-ear hair-cell genes that humans lack may have been lost together repeatedly in other mammals",
+    "hook": "Mice retain all five inner-ear hair-cell genes, whereas New World porcupines, quolls and two distantly related bats have each lost at least three.",
     "url": "https://conjectures.claude.com/c/273",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2818,6 +2906,7 @@
   {
     "id": 54,
     "title": "Naidid worms may precisely excise DNA between direct repeats in nerve cells",
+    "hook": "Recurrent deletions affect only a minority of genome copies in whole worms, yet in the naidid *Pristina* they predominate in the RNA of nerve cells.",
     "url": "https://conjectures.claude.com/c/54",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -2850,6 +2939,7 @@
   {
     "id": 164,
     "title": "Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells",
+    "hook": "In plankton DNA, the same copepod genes occur with and without transposon-like inserts, and the insert-free copies vary as if produced by separate excisions.",
     "url": "https://conjectures.claude.com/c/164",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -2882,6 +2972,7 @@
   {
     "id": 11,
     "title": "Some *Bacteroides* with a predicted defense cassette may bear an unidentified DNA modification at RGATCY sites",
+    "hook": "Guanine could join adenine and cytosine among the DNA bases methylated by bacteria.",
     "url": "https://conjectures.claude.com/c/11",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2914,6 +3005,7 @@
   {
     "id": 25,
     "title": "The human noncoding RNA *LINC03112* may encode a peptide conserved across jawed vertebrates",
+    "hook": "The predicted 42-residue peptide is identical in humans, zebrafish and hundreds of other vertebrate species, although the DNA that specifies it has diverged.",
     "url": "https://conjectures.claude.com/c/25",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2937,8 +3029,8 @@
     "full_lab_usd": 185000,
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
-    "ext_verdict": "",
-    "ext_finding": "",
+    "ext_verdict": "EXTENDED_NEW_DISCOVERY",
+    "ext_finding": "African clawed frog chromosome 2S preserves the exact predicted human 42-residue peptide upstream of a DHRSX exon remnant, while its 2L sister locus retains an intact DHRSX gene. The new locus extends the genomic evidence for ORF retention after DHRSX degeneration, while peptide production remains unverified.",
     "null_score": 62,
     "null_rating": "Mixed",
     "stack_rank": 92
@@ -2946,6 +3038,7 @@
   {
     "id": 52,
     "title": "Sharks and their relatives may delete CD3 genes in somatic cells by excising a piggyBac transposon",
+    "hook": "In one sevengill shark, the same chromosome copy carries two T-cell receptor signaling genes in some DNA molecules but has lost them in others.",
     "url": "https://conjectures.claude.com/c/52",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -2978,6 +3071,7 @@
   {
     "id": 105,
     "title": "A cyanobacterial CRISPR system may acquire spacers from foreign mRNA cleaved on translating ribosomes",
+    "hook": "In one *Microcystis* CRISPR array, spacers that match predicted genes of other bacteria often start five nucleotides after an in-frame codon ending in adenine.",
     "url": "https://conjectures.claude.com/c/105",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3010,6 +3104,7 @@
   {
     "id": 111,
     "title": "Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids",
+    "hook": "In one common hippo, about a quarter of IgG transcripts came from a gene that has lost CH1, a domain that normally binds light chains.",
     "url": "https://conjectures.claude.com/c/111",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3042,6 +3137,7 @@
   {
     "id": 135,
     "title": "Some insect Helitron transposases may recognize their transposon\u2019s 5\u2032 end through a modular code",
+    "hook": "A transposase may read DNA by a simple rule that could influence which transposons jump.",
     "url": "https://conjectures.claude.com/c/135",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3074,6 +3170,7 @@
   {
     "id": 144,
     "title": "Intronless human HSP70 mRNAs may be trans-spliced onto transcripts of hundreds of distant genes",
+    "hook": "In some stressed cell lines, HSP70 mRNA is found joined to other transcripts at its 601st codon, and the junctions bear the hallmarks of splicing.",
     "url": "https://conjectures.claude.com/c/144",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3106,6 +3203,7 @@
   {
     "id": 281,
     "title": "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin",
+    "hook": "About a quarter of people in the gnomAD database carry two frameshifted alleles, which yield less mRNA for the long form of this calcium-binding protein.",
     "url": "https://conjectures.claude.com/c/281",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3138,6 +3236,7 @@
   {
     "id": 292,
     "title": "Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan",
+    "hook": "A human enzyme could be the source of a blood metabolite linked to kidney disease progression.",
     "url": "https://conjectures.claude.com/c/292",
     "cluster": "Human & Vertebrate Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3170,6 +3269,7 @@
   {
     "id": 69,
     "title": "The tRNA-splicing enzymes EndA and RtcB may also splice many mRNAs in Asgard archaea",
+    "hook": "Segments of about 30 nucleotides, predicted to fold like tRNA introns, interrupt protein-coding genes but are often missing from the matching RNA reads.",
     "url": "https://conjectures.claude.com/c/69",
     "cluster": "Genetic Code & Translation",
     "verdict": "OVERSTATED_REVISED",
@@ -3202,6 +3302,7 @@
   {
     "id": 229,
     "title": "Spadefoots and mustache toads may have lost *BRCA1*, a DNA repair gene essential in mice",
+    "hook": "Frogs that lack the *BRCA1* gene could reveal backup pathways for repairing broken DNA.",
     "url": "https://conjectures.claude.com/c/229",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -3234,6 +3335,7 @@
   {
     "id": 266,
     "title": "Spacing between divergently transcribed bacterial genes may evolve preferentially by whole turns of the DNA helix",
+    "hook": "In sister species, one-turn differences in the spacing of divergently transcribed genes are 22% more frequent than expected, a preference nearly absent between convergent genes.",
     "url": "https://conjectures.claude.com/c/266",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -3266,6 +3368,7 @@
   {
     "id": 5,
     "title": "Genes of the alga *Emiliania huxleyi* may carry a modified base mainly on their sense strand",
+    "hook": "Long insertion errors in PacBio reads suggest that the sequencing polymerase stalls at sense-strand C-T sites in native *Emiliania* DNA, but rarely in cDNA copies.",
     "url": "https://conjectures.claude.com/c/5",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3298,6 +3401,7 @@
   {
     "id": 8,
     "title": "Lamprey antibody-producing cells may routinely lose heterozygosity from the antibody gene *VLRB* to the telomere",
+    "hook": "In three sea lampreys, about 40\u201360% of antibody-producing cells expressed only one parent\u2019s copy of this region, yet its RNA output was not reduced.",
     "url": "https://conjectures.claude.com/c/8",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3330,6 +3434,7 @@
   {
     "id": 13,
     "title": "Some bacteria may import the di-iron cofactor of their [FeFe]-hydrogenase instead of building it",
+    "hook": "Microbes could share a cofactor for hydrogen metabolism, much like vitamin B\u2081\u2082.",
     "url": "https://conjectures.claude.com/c/13",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3362,6 +3467,7 @@
   {
     "id": 18,
     "title": "A sesame L1 retrotransposon may copy many host mRNAs into ribosomal DNA",
+    "hook": "Across sesame genomes, copies of 149 host genes lie at the retrotransposon\u2019s target site, whose exact sequence also occurs in the human 18S rRNA gene.",
     "url": "https://conjectures.claude.com/c/18",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -3394,6 +3500,7 @@
   {
     "id": 28,
     "title": "A landfill virus, and perhaps its clade, may replace most DNA adenine with an unidentified modified adenine",
+    "hook": "Nanopore reads of native viral DNA show 37% error at adenine but 13% at thymine, and 7-deazaguanine genes with an altered purA suggest 7-deazaadenine.",
     "url": "https://conjectures.claude.com/c/28",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3426,6 +3533,7 @@
   {
     "id": 29,
     "title": "Viral tRNAs with two anticodon-like loops may read 8\u201316 nucleotides as a single codon",
+    "hook": "In one viral capsid gene, a single codon is replaced by a 15-nucleotide sequence whose ends are complementary to two loops of a predicted tRNA.",
     "url": "https://conjectures.claude.com/c/29",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3458,6 +3566,7 @@
   {
     "id": 36,
     "title": "Some bdelloid rotifers may make chorismate through a complete shikimate pathway encoded in their own genomes",
+    "hook": "Animals are not thought to make chorismate, the precursor of aromatic amino acids, yet sequencing reads link the necessary genes to flanking rotifer DNA.",
     "url": "https://conjectures.claude.com/c/36",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3490,6 +3599,7 @@
   {
     "id": 42,
     "title": "Some large phages may read the quadruplet CGGN as a single codon for leucine or glutamate",
+    "hook": "An extra nucleotide after CGG makes dozens of phage genes look broken, but reading all four nucleotides as one codon would yield full-length proteins.",
     "url": "https://conjectures.claude.com/c/42",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3522,6 +3632,7 @@
   {
     "id": 48,
     "title": "SR1 bacteria with a variant genetic code may carry genes that their bacterial hosts translate",
+    "hook": "A single bacterial chromosome could encode proteins for two species with different genetic codes.",
     "url": "https://conjectures.claude.com/c/48",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3554,6 +3665,7 @@
   {
     "id": 65,
     "title": "Repeated RSE\u03a6R motifs may mark linkers or protease cleavage sites in large proteins of *Omnitrophales* bacteria",
+    "hook": "In predicted proteomes, the five-residue motif recurs far beyond chance, with 33 copies in one protein, and is depleted inside domains identified by homology.",
     "url": "https://conjectures.claude.com/c/65",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3586,6 +3698,7 @@
   {
     "id": 78,
     "title": "Some giant phages may diversify a protein by copying stored DNA cassettes into its gene",
+    "hook": "Five complete phage genomes each carry about 110\u2013130 cassettes, and the variable region of one large gene usually matches a stored cassette almost exactly.",
     "url": "https://conjectures.claude.com/c/78",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3618,6 +3731,7 @@
   {
     "id": 81,
     "title": "A divergent aspartyl-tRNA synthetase may enable bacteria to translate a gene with 11\u201320 stop codons",
+    "hook": "Genomes and metagenomes reveal a recurring cassette pairing an atypical synthetase with a UAG-matching tRNA, usually near a small gene with largely conserved in-frame UAGs.",
     "url": "https://conjectures.claude.com/c/81",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3650,6 +3764,7 @@
   {
     "id": 82,
     "title": "Some phage and bacterial TIGR-Tas guides may recognize overlapping half-sites, and others may target protein-coding DNA",
+    "hook": "In some systems, a guide RNA\u2019s two targeting segments end in complementary bases unusually often, as expected if both recognize the same DNA base pair.",
     "url": "https://conjectures.claude.com/c/82",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3682,6 +3797,7 @@
   {
     "id": 85,
     "title": "RNA of some toti-like viruses may enter the nucleus and acquire host exons by trans-splicing",
+    "hook": "Double-stranded RNA viruses are thought to transcribe in the cytoplasm, yet RNA-seq of eight such viruses shows host exons joined to a viral splice acceptor.",
     "url": "https://conjectures.claude.com/c/85",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3714,6 +3830,7 @@
   {
     "id": 90,
     "title": "Some gut phages may use codon choice to space chemical marks along one DNA strand",
+    "hook": "Codon choice keeps GG evenly spaced along the coding strand, which usually gives few nanopore reads, with errors peaking at GG.",
     "url": "https://conjectures.claude.com/c/90",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3746,6 +3863,7 @@
   {
     "id": 99,
     "title": "Nascent proteins of some dinoflagellates may influence which guanines are modified in their own mRNAs",
+    "hook": "In three dinoflagellates, RNA-seq reads occasionally skip certain guanines, a possible sign of modification, especially when upstream codons specify arginine and aromatic residues.",
     "url": "https://conjectures.claude.com/c/99",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3778,6 +3896,7 @@
   {
     "id": 100,
     "title": "Some double-stranded RNA viruses of plants may have introns that the host spliceosome removes",
+    "hook": "Although dsRNA viruses are thought to replicate in the cytoplasm, away from the spliceosome, most polyadenylated RNA from three of them is spliced.",
     "url": "https://conjectures.claude.com/c/100",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3810,6 +3929,7 @@
   {
     "id": 109,
     "title": "Foraminifera may sense shortages of individual charged tRNAs through ribosomal frameshifts that produce dedicated zinc-finger proteins",
+    "hook": "Some eukaryotes could control their tRNA genes one by one rather than all together, inducing their expression when the tRNA itself is scarce.",
     "url": "https://conjectures.claude.com/c/109",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3842,6 +3962,7 @@
   {
     "id": 117,
     "title": "Fungal helicases encoded near chromosome ends may also contain the fold of tyrosine recombinases",
+    "hook": "Some DNA repeats at the ends of fungal chromosomes could move themselves to new places in the genome.",
     "url": "https://conjectures.claude.com/c/117",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3874,6 +3995,7 @@
   {
     "id": 127,
     "title": "The lysine codons AAA and AAG may specify different forms of lysine in some soil bacteria",
+    "hook": "Trypsin normally cuts after lysine, but in proteins from one genus of peat bacteria it cuts after AAA-encoded lysines less often than expected.",
     "url": "https://conjectures.claude.com/c/127",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3906,6 +4028,7 @@
   {
     "id": 129,
     "title": "The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site",
+    "hook": "In IncP-1 plasmids encoding Upf31, the 15th base from the center of its proposed binding site, whether adenine or cytosine, is often modified.",
     "url": "https://conjectures.claude.com/c/129",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3938,6 +4061,7 @@
   {
     "id": 132,
     "title": "Some giant DNA elements of lake bacteria may read the isoleucine codon AUA mostly as leucine",
+    "hook": "A DNA element from Lake Mendota uses AUA mostly where homologous proteins have leucine, and it encodes a matching tRNA with features of leucine tRNAs.",
     "url": "https://conjectures.claude.com/c/132",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -3970,6 +4094,7 @@
   {
     "id": 138,
     "title": "A group I intron may persist solely as RNA by reverse splicing into a hypovirus genome",
+    "hook": "ORFan3 was not found in mushroom DNA but is joined to viral RNA at 141 different sites, two-thirds of which follow its predicted target sequence.",
     "url": "https://conjectures.claude.com/c/138",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4002,6 +4127,7 @@
   {
     "id": 139,
     "title": "Xylose-extended O-glucosylation of EGF repeats, described only in animals, may also occur in acidobacteria",
+    "hook": "A sugar chain on Notch has been described only in animals, yet some bacteria carry candidate genes for all three enzymes that build it.",
     "url": "https://conjectures.claude.com/c/139",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4034,6 +4160,7 @@
   {
     "id": 141,
     "title": "Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription",
+    "hook": "In one *Halteria* clone, the element\u2019s copies appear to be free, telomere-capped DNA molecules rather than insertions, and some carry sequences matching host chromosome ends.",
     "url": "https://conjectures.claude.com/c/141",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4066,6 +4193,7 @@
   {
     "id": 145,
     "title": "Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea",
+    "hook": "Metagenomes encode predicted cyclases fused to repeats like those that plant proteins use to read RNA base by base.",
     "url": "https://conjectures.claude.com/c/145",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4098,6 +4226,7 @@
   {
     "id": 151,
     "title": "Some Patescibacteria may replicate their chromosomes with a family A DNA polymerase instead of DnaE",
+    "hook": "Most genomes from two uncultured bacterial lineages lack a detectable gene for the standard replicative polymerase and carry a repair-type polymerase gene in its place.",
     "url": "https://conjectures.claude.com/c/151",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4130,6 +4259,7 @@
   {
     "id": 163,
     "title": "Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes",
+    "hook": "Bacterial genomes often encode YgiC/YjfC-type ligases beside proteins with a Gly-Gly-aromatic-Gly C-terminal tail, and public mass spectra show unidentified added mass on some tails.",
     "url": "https://conjectures.claude.com/c/163",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4162,6 +4292,7 @@
   {
     "id": 165,
     "title": "Some soil bacteria may encode antisense RNAs that silence their own mistranslating tRNAs",
+    "hook": "At 1,458 loci, the DNA just downstream of a tRNA-like gene is predicted to encode a small RNA complementary to that gene\u2019s anticodon arm.",
     "url": "https://conjectures.claude.com/c/165",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4194,6 +4325,7 @@
   {
     "id": 169,
     "title": "A herpesvirus of bichir fish may donate one exon to hundreds of host mRNAs by trans-splicing",
+    "hook": "RNA-seq links one exon to about 1,100 host splice acceptors across 18 chromosomes, and its donor RNA co-occurs with putative alloherpesvirus transcripts in fin nuclei.",
     "url": "https://conjectures.claude.com/c/169",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4226,6 +4358,7 @@
   {
     "id": 170,
     "title": "A naturally split jelly-roll domain may enable one protein to bind dozens of exported bacterial proteins",
+    "hook": "Hundreds of bacterial genomes encode a protein predicted to lack a \u03b2-strand, along with dozens of proteins that end in a motif resembling that strand.",
     "url": "https://conjectures.claude.com/c/170",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4258,6 +4391,7 @@
   {
     "id": 171,
     "title": "A deaminase from the fungal pathogen *Beauveria* may edit fat-body mRNAs in infected fruit flies",
+    "hook": "Within a day of *Beauveria* infection, C-to-U changes appear in the fly\u2019s fat-body mRNAs and cluster on single molecules.",
     "url": "https://conjectures.claude.com/c/171",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4290,6 +4424,7 @@
   {
     "id": 180,
     "title": "The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria",
+    "hook": "These bacteria were predicted to read ACA as aspartate, but mass spectra from one bog show the mass of cysteate at one ACA-encoded position.",
     "url": "https://conjectures.claude.com/c/180",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4322,6 +4457,7 @@
   {
     "id": 182,
     "title": "A freshwater giant virus may use two genetic codes with mutually exclusive stop codons",
+    "hook": "The stop codon UAA ends the virus\u2019s capsid and packaging genes but apparently encodes glutamine in most replication genes, suggesting a code switch during infection.",
     "url": "https://conjectures.claude.com/c/182",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4354,6 +4490,7 @@
   {
     "id": 184,
     "title": "The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons",
+    "hook": "Clustered A-to-G changes, familiar from RNA editing, occur in the DNA of some swamp guppy SINEs, mostly on the strand that can pair with their transcripts.",
     "url": "https://conjectures.claude.com/c/184",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4386,6 +4523,7 @@
   {
     "id": 186,
     "title": "Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments",
+    "hook": "RNA-seq of four molds shows hundreds of circular RNA junctions at one bond of the motif AUACGUU, but almost none at nearby control sites.",
     "url": "https://conjectures.claude.com/c/186",
     "cluster": "RNA Splicing & Processing",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4418,6 +4556,7 @@
   {
     "id": 188,
     "title": "Peptide repeats in a *Bifidobacterium* protein family may pair by a one-to-one code, like DNA bases",
+    "hook": "In one bacterial protein family, predicted \u03b2-hairpin arms built from irregularly ordered repeats resemble reverse complements, so nearly every repeat faces its partner type.",
     "url": "https://conjectures.claude.com/c/188",
     "cluster": "Genome Rearrangement",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4450,6 +4589,7 @@
   {
     "id": 199,
     "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
+    "hook": "In these small-genome archaea, CAG favors sites where homologous proteins conserve glutamate, whereas its usual synonym, CAA, favors sites where they conserve glutamine.",
     "url": "https://conjectures.claude.com/c/199",
     "cluster": "Genetic Code & Translation",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4482,6 +4622,7 @@
   {
     "id": 201,
     "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
+    "hook": "At 33 of 53 loci, a small element encoding the RNA-guided protein TasR carries a two-part copy of the host sequence that it interrupts.",
     "url": "https://conjectures.claude.com/c/201",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4514,6 +4655,7 @@
   {
     "id": 304,
     "title": "RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies",
+    "hook": "In some DNA copies of human mRNAs, A-to-G changes cluster where the mRNA folds into an Alu hairpin, a target of ADAR editing.",
     "url": "https://conjectures.claude.com/c/304",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "SEQUENCE_VERIFIED",
@@ -4546,6 +4688,7 @@
   {
     "id": 57,
     "title": "An uncultured kinetoplastid may insert guanosine or inosine, not just uridine, into its mitochondrial mRNAs",
+    "hook": "Several mRNAs of this trypanosome relative contain hundreds of apparent guanosines that their genes lack, and the number added per site is nearly always even.",
     "url": "https://conjectures.claude.com/c/57",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -4578,6 +4721,7 @@
   {
     "id": 140,
     "title": "Rare reverse transcriptase\u2013Cas1 fusions lacking neighboring CRISPR arrays may insert whole genes between *dif*-like sites",
+    "hook": "In metagenomes, this module lacks nearby CRISPR effector genes but sometimes lies beside repeats that flank a single gene rather than a short spacer.",
     "url": "https://conjectures.claude.com/c/140",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -4610,6 +4754,7 @@
   {
     "id": 177,
     "title": "Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium",
+    "hook": "Skew usually switches where replication starts and ends, but in this gut bacterium it also rises abruptly at about half of the 22-bp repeat arrays.",
     "url": "https://conjectures.claude.com/c/177",
     "cluster": "Genome Rearrangement",
     "verdict": "OVERSTATED_REVISED",
@@ -4642,6 +4787,7 @@
   {
     "id": 287,
     "title": "Unusually long CRISPR repeats in some bacteria may have a built-in tracrRNA for guiding Cas9",
+    "hook": "Cas9 guides usually require a separately encoded RNA, the tracrRNA, but two CRISPR lineages found in metagenomes appear to carry a tracrRNA homolog inside their repeats.",
     "url": "https://conjectures.claude.com/c/287",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -4674,6 +4820,7 @@
   {
     "id": 295,
     "title": "Membrane proteins from bacteria lacking the signal recognition particle may still need it when heterologously expressed",
+    "hook": "A membrane protein's need for help reaching the membrane would depend partly on the cell around it.",
     "url": "https://conjectures.claude.com/c/295",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -4706,6 +4853,7 @@
   {
     "id": 98,
     "title": "Some phages and mobile elements may use host CRISPR guides to chemically modify their own DNA",
+    "hook": "RNA-guided DNA modification would occur in bacteria as well as in plants and animals.",
     "url": "https://conjectures.claude.com/c/98",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -4738,6 +4886,7 @@
   {
     "id": 206,
     "title": "A single mobile element may use separate integrases to insert into bacterial and DPANN archaeal chromosomes",
+    "hook": "Sequencing reads from one groundwater sample show a 62-kb element joined to tRNA genes of both a Desulfobacterota bacterium and a Pacearchaeales archaeon.",
     "url": "https://conjectures.claude.com/c/206",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -4770,6 +4919,7 @@
   {
     "id": 216,
     "title": "Two lineages of sediment RNA viruses may infect Asgard archaea, previously linked only to DNA viruses",
+    "hook": "Only DNA viruses are known in Asgard archaea, yet one Asgard family has CRISPR spacers that match RNA viruses.",
     "url": "https://conjectures.claude.com/c/216",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -4802,6 +4952,7 @@
   {
     "id": 228,
     "title": "A GIY-YIG nuclease with a sigma-54-like domain may promote length changes in bacterial simple sequence repeats",
+    "hook": "Almost all AAG and AAGC repeats near its gene begin beside a possible binding site that resembles half of a sigma-54 promoter.",
     "url": "https://conjectures.claude.com/c/228",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -4834,6 +4985,7 @@
   {
     "id": 237,
     "title": "Weak selection or gene conversion may maintain a two-turn DNA sequence periodicity in some *Bacteroidales*",
+    "hook": "In hundreds of bacterial genomes, base composition oscillates roughly once every two turns of the DNA helix and stays in phase over about a kilobase.",
     "url": "https://conjectures.claude.com/c/237",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -4866,6 +5018,7 @@
   {
     "id": 242,
     "title": "*Patescibacteriota* may harbor small, overlooked genetic elements that stack in tandem without encoding a recombinase",
+    "hook": "A search across this phylum found about 7,000 short DNA segments that end in a shared 23-nucleotide motif and typically carry one or two genes.",
     "url": "https://conjectures.claude.com/c/242",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -4898,6 +5051,7 @@
   {
     "id": 254,
     "title": "*Mortierellaceae* soil fungi may inherit and transcribe the needle genes of a bacterial contractile injection system",
+    "hook": "Unlike their bacterial counterparts, the fungal copies lie apart from the injection system\u2019s other genes, and their transcripts are spliced at fungal introns.",
     "url": "https://conjectures.claude.com/c/254",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -4930,6 +5084,7 @@
   {
     "id": 270,
     "title": "A deep-sea bacterium may load its contractile injection system with a histone H2A fusion protein",
+    "hook": "One predicted cargo protein of a bacterial injection system has a C-terminal domain that is more than half identical to frog histone H2A.",
     "url": "https://conjectures.claude.com/c/270",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -4962,6 +5117,7 @@
   {
     "id": 277,
     "title": "Small DNA viruses in soil and peat may divide their genomes into hundreds of circular segments",
+    "hook": "Across public metagenomes, hundreds of small DNA circles rise and fall together in abundance, as the segments of one genome would.",
     "url": "https://conjectures.claude.com/c/277",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -4994,6 +5150,7 @@
   {
     "id": 279,
     "title": "The immunity-related GTPases of animals may descend from a protein family found in diverse bacteria",
+    "hook": "Genomes from 15 bacterial phyla encode at least 317 proteins whose sequences match a GTPase family that mice use against intracellular pathogens.",
     "url": "https://conjectures.claude.com/c/279",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -5026,6 +5183,7 @@
   {
     "id": 312,
     "title": "Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known",
+    "hook": "In one Arctic sample, the combined length of these RNAs is about ten times that of the largest known RNA genome.",
     "url": "https://conjectures.claude.com/c/312",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -5058,6 +5216,7 @@
   {
     "id": 204,
     "title": "Fruit flies may transcribe DNA from their resident *Wolbachia* bacteria and splice the resulting RNA",
+    "hook": "Although bacteria lack spliceosomes, some infected fly embryos contain *Wolbachia* RNA that has been spliced like a fly mRNA.",
     "url": "https://conjectures.claude.com/c/204",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -5090,6 +5249,7 @@
   {
     "id": 219,
     "title": "The nitroplast, a nitrogen-fixing organelle, may import an algal methyltransferase to modify its ribosomal RNA",
+    "hook": "The organelle\u2019s rRNA appears modified at the site that RlmH methylates, yet the *rlmH* gene was not found in any of 47 organelle genomes.",
     "url": "https://conjectures.claude.com/c/219",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -5122,6 +5282,7 @@
   {
     "id": 222,
     "title": "Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria",
+    "hook": "The inserts break the reading frames of nine genes, including the gene for translation initiation factor IF-1, yet mostly remain unspliced in sampled mRNAs.",
     "url": "https://conjectures.claude.com/c/222",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -5154,6 +5315,7 @@
   {
     "id": 256,
     "title": "A family of nuclear-encoded repeat proteins may help mealybug mitochondrial ribosomes translate across frameshift mutations",
+    "hook": "Mealybug species with more mitochondrial frameshift mutations generally have more *T3ef* genes, which encode repeats like those of algal RNA-binding proteins.",
     "url": "https://conjectures.claude.com/c/256",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -5186,6 +5348,7 @@
   {
     "id": 261,
     "title": "Hypervariable box C/D snoRNA-like guides may target mRNAs of strain-variable genes in two marine algae",
+    "hook": "Two marine algae without detectable Argonaute carry hundreds of copies of one snoRNA-like gene, whose hypervariable guides match certain mRNAs more often than chance predicts.",
     "url": "https://conjectures.claude.com/c/261",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5218,6 +5381,7 @@
   {
     "id": 262,
     "title": "A single histone octamer may bridge the ends of Sola1 transposons through a split nucleosome-positioning sequence",
+    "hook": "In most animal Sola1 families, the two transposon ends carry different conserved sequences that lie kilobases apart but may together form one nucleosome-positioning sequence.",
     "url": "https://conjectures.claude.com/c/262",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5250,6 +5414,7 @@
   {
     "id": 15,
     "title": "Some genes in the marine alga *Storeatula* may evolve by shuffling exons only one codon long",
+    "hook": "One *Storeatula* genome contains about 4,100 one-codon exons, and DNA reads from a close relative show some of them in a different order.",
     "url": "https://conjectures.claude.com/c/15",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5282,6 +5447,7 @@
   {
     "id": 46,
     "title": "Trans-splicing may provide hundreds of unrelated proteins with signal peptides in acantharians or their symbionts",
+    "hook": "Unrelated mRNAs from marine plankton begin with variants of the same coding sequence, yet this sequence is rarely found just upstream of their genes.",
     "url": "https://conjectures.claude.com/c/46",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5314,6 +5480,7 @@
   {
     "id": 63,
     "title": "Bacterial tRNAs with D loops exceeding 100 nucleotides may form a family encoded near extra synthetases",
+    "hook": "Transfer RNA, a molecule common to all life, would have a previously unrecognized form in some bacteria.",
     "url": "https://conjectures.claude.com/c/63",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5346,6 +5513,7 @@
   {
     "id": 70,
     "title": "A sea-floor euglenid may edit cytidine to uridine at about 90 conserved positions in nuclear rRNA",
+    "hook": "In microbial mats from Bonaire, this uncultured protist\u2019s DNA mostly has C at these positions, yet its ribosomal RNA almost always shows U.",
     "url": "https://conjectures.claude.com/c/70",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5378,6 +5546,7 @@
   {
     "id": 76,
     "title": "Some receptors of soil bacteria may recognize individual peptide residues through pockets that coevolve with them",
+    "hook": "Across 5,055 pairs of adjacent receptor and peptide genes, small sets of receptor residues predict much of the peptide\u2019s five-residue core.",
     "url": "https://conjectures.claude.com/c/76",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5410,6 +5579,7 @@
   {
     "id": 77,
     "title": "Polintons, DNA viruses of a tunicate, may store antisense gene fragments in CRISPR-like arrays",
+    "hook": "These inherited viruses make up about 1% of the tunicate\u2019s genome but contain a third to two-thirds of its long repeat-spacer arrays.",
     "url": "https://conjectures.claude.com/c/77",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5442,6 +5612,7 @@
   {
     "id": 87,
     "title": "An RNA-editing enzyme may have directed heritable mitochondrial DNA mutations in abaca and related bananas",
+    "hook": "Genes in a plant's nucleus could influence the location of mutations in its mitochondrial genome.",
     "url": "https://conjectures.claude.com/c/87",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5474,6 +5645,7 @@
   {
     "id": 94,
     "title": "Incomplete genes in a pencil urchin may yield CUB domains with a variable, aromatic-rich face",
+    "hook": "A CUB gene breaks off in mid-exon, yet its transcripts continue past the break in dozens of different forms, more than alleles can explain.",
     "url": "https://conjectures.claude.com/c/94",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5506,6 +5678,7 @@
   {
     "id": 120,
     "title": "Some uncultured DNA viruses may organize long stretches of their genomes in 7-bp steps",
+    "hook": "Apparent DNA breaks modestly favor every seventh base in four viruses, and most short gene cassettes in their marine relatives have lengths divisible by seven.",
     "url": "https://conjectures.claude.com/c/120",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5538,6 +5711,7 @@
   {
     "id": 133,
     "title": "Some mobile genes in marine plankton may partly encode their own insertion sites in TAL-like repeats",
+    "hook": "Each protein repeat predicts one DNA base, and overall these predictions match a gene copy\u2019s own insertion site better than the sites of other copies.",
     "url": "https://conjectures.claude.com/c/133",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5570,6 +5744,7 @@
   {
     "id": 134,
     "title": "A green algal mobile element may target different DNA motifs depending on its last exon",
+    "hook": "Copies of the element that carry certain last-exon variants lie beside characteristic short motifs in host DNA more often than expected by chance.",
     "url": "https://conjectures.claude.com/c/134",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5602,6 +5777,7 @@
   {
     "id": 212,
     "title": "Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC",
+    "hook": "Mavericks in the Atlantic hagfish carry thousands of intact genes for the enzyme and have largely lost its predicted recognition site, which host DNA retains.",
     "url": "https://conjectures.claude.com/c/212",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5634,6 +5810,7 @@
   {
     "id": 213,
     "title": "Hammerhead ribozymes from viruses or satellite RNAs may cleave the spliced leader of *Euglena* mRNAs",
+    "hook": "RNA-seq reads from a mine creek show *Euglena* mRNAs beginning with viral RNA, joined at the bond that a hammerhead ribozyme is predicted to cleave.",
     "url": "https://conjectures.claude.com/c/213",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -5666,6 +5843,7 @@
   {
     "id": 223,
     "title": "A deaminase of oomycetes and diatoms may contain a relative of the prokaryotic CRISPR sensor CARF",
+    "hook": "A piece of the CRISPR immune system could live on in organisms without CRISPR.",
     "url": "https://conjectures.claude.com/c/223",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -5698,6 +5876,7 @@
   {
     "id": 225,
     "title": "Resolvases, known for separating fused DNA circles, may also assemble gene cassette arrays in flavobacteria",
+    "hook": "A short repeat separates the cassettes and resembles half of the DNA site that two clades of small serine recombinases are predicted to cut.",
     "url": "https://conjectures.claude.com/c/225",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5730,6 +5909,7 @@
   {
     "id": 226,
     "title": "Some unlinked genes in a calcareous sponge may share 3\u2032 coding exons by trans-splicing",
+    "hook": "Dozens of different exons are joined to each of two shared 3\u2032 regions, one with a predicted membrane anchor and one without.",
     "url": "https://conjectures.claude.com/c/226",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -5762,6 +5942,7 @@
   {
     "id": 234,
     "title": "Some nucleases of gut bacteria may use two zinc-finger arrays to recognize conserved phage genes",
+    "hook": "Two arms of zinc fingers flank the nuclease domain and, in a minority of these proteins, would bind capsid, terminase, or other viral genes.",
     "url": "https://conjectures.claude.com/c/234",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5794,6 +5975,7 @@
   {
     "id": 239,
     "title": "Some root bacteria may use T-DNAs tipped with telomere repeats to transform fungi in nature",
+    "hook": "Thirty bacterial strains carry T-DNAs tipped with the telomere repeat TTAGGG, and some fungal genomes contain related T-DNA genes.",
     "url": "https://conjectures.claude.com/c/239",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5826,6 +6008,7 @@
   {
     "id": 247,
     "title": "Some cyanobacteria may harbor small hairpin-ended DNAs encoding both a DNA polymerase and a telomere resolvase",
+    "hook": "In three cyanobacterial cultures, most nanopore reads reaching the ends of these DNAs fold back along the opposite strand, as if passing around a hairpin.",
     "url": "https://conjectures.claude.com/c/247",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -5858,6 +6041,7 @@
   {
     "id": 257,
     "title": "Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers",
+    "hook": "In thousands of copies, the site where tRNA primers normally bind is instead complementary to the element\u2019s own RNA, usually across a predicted splice junction.",
     "url": "https://conjectures.claude.com/c/257",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -5890,6 +6074,7 @@
   {
     "id": 260,
     "title": "Some group II introns of Loki-type Asgard archaea may self-splice after a noncanonical 3\u2032-terminal guanosine",
+    "hook": "Group II introns usually end in C or U, yet DNA reads show that 17 inserted copies of one intron clade end in G.",
     "url": "https://conjectures.claude.com/c/260",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -5922,6 +6107,7 @@
   {
     "id": 265,
     "title": "Some gut phages may encode an initiator tRNA that starts translation at the arginine codon AGG",
+    "hook": "Among cataloged human gut phages with three or more predicted AGG start codons, nearly all encode an initiator-like tRNA(CCU), and most have *Lachnospiraceae* hosts.",
     "url": "https://conjectures.claude.com/c/265",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -5954,6 +6140,7 @@
   {
     "id": 269,
     "title": "A protein encoded beside a sigma factor in diverse bacteria may be a miniature RNA polymerase",
+    "hook": "A pared-down fusion of the two largest RNA polymerase subunits occurs in about 240 bacterial species and may make short or largely untemplated RNAs.",
     "url": "https://conjectures.claude.com/c/269",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -5986,6 +6173,7 @@
   {
     "id": 278,
     "title": "Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA",
+    "hook": "Animal cells use the Z\u03b1 domain to detect left-handed DNA, a sign of viral infection, and similar domains in some proteins of the bacterial antiphage system Zorya may sense phage DNA in the same way.",
     "url": "https://conjectures.claude.com/c/278",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6018,6 +6206,7 @@
   {
     "id": 280,
     "title": "Some bacteria may use a homolog of phage PurZ to make 2-aminoadenine nucleotides for antiphage defense",
+    "hook": "PurZ starts 2-aminoadenine synthesis in phages, yet bacteria from at least 11 phyla encode a related ligase, usually between exonuclease and membrane protein genes.",
     "url": "https://conjectures.claude.com/c/280",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6050,6 +6239,7 @@
   {
     "id": 282,
     "title": "Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain",
+    "hook": "In all 33 full-length fusion proteins, the usual Cas12 nuclease domain (RuvC) lacks its first catalytic aspartate, whereas the GIY-YIG domain retains its active-site motif.",
     "url": "https://conjectures.claude.com/c/282",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6082,6 +6272,7 @@
   {
     "id": 284,
     "title": "Some archaeal relatives of the RNA-guided DNA nuclease TnpB may instead cleave their host\u2019s tRNAs",
+    "hook": "These proteins lack TnpB\u2019s DNA-recognition lobe and may act as toxins, held in check by an antisense RNA that blocks their guide RNA.",
     "url": "https://conjectures.claude.com/c/284",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -6114,6 +6305,7 @@
   {
     "id": 286,
     "title": "Horizontal transfer may have repeatedly moved multi-kilobase DNA segments between families of corals and anemones",
+    "hook": "A 65-kb DNA segment in a mushroom anemone closely matches the genome of a stony coral, although the two animals belong to different orders.",
     "url": "https://conjectures.claude.com/c/286",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6146,6 +6338,7 @@
   {
     "id": 289,
     "title": "Lanternfishes and three other fish lineages may lack luteinizing hormone, the usual trigger of ovulation",
+    "hook": "Luteinizing hormone (LH) normally triggers ovulation, yet the gene for its beta subunit was not detected in lanternfishes and is disrupted in moray cods.",
     "url": "https://conjectures.claude.com/c/289",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "NOT_YET_AUDITED",
@@ -6178,6 +6371,7 @@
   {
     "id": 301,
     "title": "Bacterial DUF6261 proteins of unknown function may bind the tandem DNA repeats beside their genes",
+    "hook": "Three-quarters of the DUF6261 gene lineages tested have a repeat array just upstream, and bases in the repeat covary weakly with residues in the protein.",
     "url": "https://conjectures.claude.com/c/301",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6210,6 +6404,7 @@
   {
     "id": 303,
     "title": "Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site",
+    "hook": "Within a single genome, identical copies of an IS117 relative sometimes occupy dissimilar sites, each matching a different predicted loop.",
     "url": "https://conjectures.claude.com/c/303",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6242,6 +6437,7 @@
   {
     "id": 305,
     "title": "A retrocopy in paternally cloned ants may derive from maternal mRNA of another species",
+    "hook": "Queens of one ant species clone males of another, and one clonal line carries an intron-free gene copy with nucleotides typical of the queens\u2019 species.",
     "url": "https://conjectures.claude.com/c/305",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6274,6 +6470,7 @@
   {
     "id": 306,
     "title": "Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues",
+    "hook": "N-terminal intein fragments usually have about 100 residues, but one predicted in phage KARL-1 has only 12, fewer than any reported in nature.",
     "url": "https://conjectures.claude.com/c/306",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -6306,6 +6503,7 @@
   {
     "id": 307,
     "title": "Rep fused to a family A DNA polymerase may initiate rolling-circle replication of mobile elements",
+    "hook": "Ten related genes from metagenomes encode a DNA polymerase fused to a predicted Rep, the enzyme that nicks DNA to start rolling-circle replication.",
     "url": "https://conjectures.claude.com/c/307",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6338,6 +6536,7 @@
   {
     "id": 308,
     "title": "Some microbial RNAs from marine sediment may be densely deaminated at both cytidines and adenosines",
+    "hook": "Sequencing data from three laboratories contain ribosomal RNA fragments in which most cytidines read as U and 29\u201346% of adenosines read as G.",
     "url": "https://conjectures.claude.com/c/308",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -6370,6 +6569,7 @@
   {
     "id": 310,
     "title": "A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate *Pyrosoma atlanticum*",
+    "hook": "A marker gene from the bacterium\u2019s 563-kb genome was detected in all ten pyrosome colonies surveyed but was scarce in seawater.",
     "url": "https://conjectures.claude.com/c/310",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6402,6 +6602,7 @@
   {
     "id": 315,
     "title": "Some bacteria may encode a homolog of p52, the TFIIH subunit that anchors XPB in eukaryotes",
+    "hook": "The partnership between two core proteins of eukaryotic transcription could be older than eukaryotes themselves.",
     "url": "https://conjectures.claude.com/c/315",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6434,6 +6635,7 @@
   {
     "id": 316,
     "title": "A circularly permuted group II ribozyme may trans-splice itself onto RNAs of its *Thermus* host",
+    "hook": "Chimeric RNA-seq reads link the ribozyme to host RNAs at hundreds of sites, mostly just after GAGG, a motif complementary to its guide loop.",
     "url": "https://conjectures.claude.com/c/316",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -6466,6 +6668,7 @@
   {
     "id": 317,
     "title": "Some Thoeris antiphage systems may cleave NAD+ with a homolog of the fungal cell-death domain HET",
+    "hook": "One large clade of bacterial HET domains is often encoded near Thoeris antiphage genes and retains the glutamate that TIR enzymes use to cleave NAD+.",
     "url": "https://conjectures.claude.com/c/317",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6498,6 +6701,7 @@
   {
     "id": 318,
     "title": "A marine alga may naturally fuse a DNA deaminase and uracil-DNA glycosylase to zinc fingers",
+    "hook": "A single mRNA encodes a predicted deaminase, a uracil-DNA glycosylase and zinc fingers that may direct both enzymes to specific DNA sequences.",
     "url": "https://conjectures.claude.com/c/318",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -6530,6 +6734,7 @@
   {
     "id": 319,
     "title": "Some animal transposases may use a single \u03b1-helix to read both DNA turns of a nucleosome",
+    "hook": "Across 5,408 transposon families, residues at opposite ends of the helix covary with bases 80 bp apart, the length of one turn around a nucleosome.",
     "url": "https://conjectures.claude.com/c/319",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6562,6 +6767,7 @@
   {
     "id": 320,
     "title": "A small protein and its guide RNA may replace primase in some Bacteroidota mobile elements",
+    "hook": "The guide RNA matches sites at the likely replication origins of some plasmids and could serve as a primer for DNA synthesis.",
     "url": "https://conjectures.claude.com/c/320",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6594,6 +6800,7 @@
   {
     "id": 322,
     "title": "The cytokinesis protein MITD1 may promote motif-specific mRNA excision events in human cells",
+    "hook": "These rare deletions decreased after *MITD1* knockdown in one experiment, and they are also less frequent in cattle and hens that carry certain *MITD1* variants.",
     "url": "https://conjectures.claude.com/c/322",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -6626,6 +6833,7 @@
   {
     "id": 324,
     "title": "*Tetraneura* aphids carry chromosomal cassettes whose RNA may enter the root cells of foxtail millet",
+    "hook": "In some millet roots, nearly all of the aphid RNA comes from cassettes, short DNA segments that share a border sequence.",
     "url": "https://conjectures.claude.com/c/324",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -6658,6 +6866,7 @@
   {
     "id": 97,
     "title": "Nicks or labile bases in template-strand DNA may mark RNA editing sites in *Filamoeba* mitochondria",
+    "hook": "In extracted DNA, fragments of the template strand end precisely at many of the 427 sites where *Filamoeba* mitochondrial RNA gains or loses nucleotides.",
     "url": "https://conjectures.claude.com/c/97",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -6690,6 +6899,7 @@
   {
     "id": 6,
     "title": "Short protein repeats may specify the DNA targets of some Dam-related methyltransferases in tailed phages",
+    "hook": "Four residues of one repeat predict a four-base motif that shows signs of modification in native phage DNA but not in PCR-amplified DNA.",
     "url": "https://conjectures.claude.com/c/6",
     "cluster": "Genome Rearrangement",
     "verdict": "OVERSTATED_REVISED",
@@ -6722,6 +6932,7 @@
   {
     "id": 12,
     "title": "A gut phage recombinase may shuffle nonidentical repeats within a gene",
+    "hook": "In one mouse-gut sample, copies of a prophage gene carried the same five repeats in nearly every possible order (115 of 120), all in frame.",
     "url": "https://conjectures.claude.com/c/12",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -6754,6 +6965,7 @@
   {
     "id": 23,
     "title": "Some repeat proteins of *Wolbachia* and insects may recognize insect rRNA genes one base per repeat",
+    "hook": "Some insects would have modular DNA-reading proteins of a kind known mainly from bacteria.",
     "url": "https://conjectures.claude.com/c/23",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -6786,6 +6998,7 @@
   {
     "id": 37,
     "title": "*Wolbachia* TALE-like proteins may cause targeted, heritable mutations in insect rRNA genes",
+    "hook": "*Wolbachia*-infected insect species with the same type of TALE-like gene tend to have C-to-T changes at the same rRNA gene site.",
     "url": "https://conjectures.claude.com/c/37",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -6818,6 +7031,7 @@
   {
     "id": 44,
     "title": "Long zinc-finger arrays in some giant viruses may direct fused nucleases to specific DNA sequences",
+    "hook": "At least 247 natural genes, some from giant viruses, fuse zinc fingers to a predicted nuclease, matching the domain layout of early gene-editing enzymes.",
     "url": "https://conjectures.claude.com/c/44",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -6850,6 +7064,7 @@
   {
     "id": 45,
     "title": "Two proteins of some aquatic phages may pair residue by residue as long antiparallel strands",
+    "hook": "Aligning the two proteins in opposite directions typically brings most of their aromatic residues face to face with lysine, arginine, histidine or glutamine.",
     "url": "https://conjectures.claude.com/c/45",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -6882,6 +7097,7 @@
   {
     "id": 58,
     "title": "Some archaea may splice Cas12f tracrRNA to crRNA much as they join tRNA exons",
+    "hook": "At six Cas12f loci, mostly of one repeat family, groundwater and hot-spring metatranscriptomes show the normally separate tracrRNA and crRNA joined at the nucleotide predicted from DNA.",
     "url": "https://conjectures.claude.com/c/58",
     "cluster": "Genetic Code & Translation",
     "verdict": "OVERSTATED_REVISED",
@@ -6914,6 +7130,7 @@
   {
     "id": 108,
     "title": "Some lake phages may encode part of a protein in CRISPR-like spacers copied from host chromosomes",
+    "hook": "A lake-phage gene often runs in frame through an array of repeats and spacers, and about one spacer in five matches a Bacteroidota chromosome.",
     "url": "https://conjectures.claude.com/c/108",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -6946,6 +7163,7 @@
   {
     "id": 131,
     "title": "Some mucosal bacteria may acquire CRISPR spacers even from the chromosomes of their animal hosts",
+    "hook": "Most CRISPR spacers are attributed to viruses, yet in cat mouth and nose samples, hundreds match cat chromosomes exactly.",
     "url": "https://conjectures.claude.com/c/131",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -6978,6 +7196,7 @@
   {
     "id": 137,
     "title": "Repeat proteins of some Asgard archaea may recognize short peptides encoded by neighboring genes",
+    "hook": "Across 89 gene pairs, mostly from one genus, particular positions in the peptide and the protein change together, as expected of binding partners.",
     "url": "https://conjectures.claude.com/c/137",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7010,6 +7229,7 @@
   {
     "id": 174,
     "title": "Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae",
+    "hook": "RNA-seq reads from two near-identical Cladocopium lines link disruptions in different helical-repeat fusion genes to the reciprocal loss of G-to-C edits in psbA and petB.",
     "url": "https://conjectures.claude.com/c/174",
     "cluster": "Genome Rearrangement",
     "verdict": "OVERSTATED_REVISED",
@@ -7042,6 +7262,7 @@
   {
     "id": 176,
     "title": "Some archaeal Fic proteins may bind their own promoters through a small \u03b2-sheet domain",
+    "hook": "Archaeal Fic genes that encode the domain are preceded by two matching 10-bp motifs about twice as often as Fic genes without it.",
     "url": "https://conjectures.claude.com/c/176",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7074,6 +7295,7 @@
   {
     "id": 183,
     "title": "CRISPR-associated transposons in *Azospirillum*, *Endozoicomonas* and a cyanobacterium may replace host DNA between two guide targets",
+    "hook": "An *Azospirillum* transposon lies in place of 7 kb of phage genes, and its guides partly match sites near both edges of the missing DNA.",
     "url": "https://conjectures.claude.com/c/183",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -7106,6 +7328,7 @@
   {
     "id": 218,
     "title": "Some Bacillota prophages may direct host type III CRISPR systems against lytic transcripts of related phages",
+    "hook": "The prophages encode CRISPR arrays without *cas* genes, and some spacers that match related phages also match the prophage that carries them.",
     "url": "https://conjectures.claude.com/c/218",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -7138,6 +7361,7 @@
   {
     "id": 238,
     "title": "Some CRISPR-Cas13a systems may use an inherited guide to detect Phycocordibacterales bacteria by their ribosomal RNA",
+    "hook": "CRISPR spacers usually differ between loci, but six recur nearly unchanged in one Cas13a family, and all six are antisense to Phycocordibacterales rRNA.",
     "url": "https://conjectures.claude.com/c/238",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7170,6 +7394,7 @@
   {
     "id": 243,
     "title": "Natural CRISPR arrays may acquire spacers from DNA made by the antiphage reverse transcriptase DRT2",
+    "hook": "Some spacers match the tandem-repeat DNA made by the antiphage enzyme DRT2, and others suggest what two uncharacterized reverse transcriptases make.",
     "url": "https://conjectures.claude.com/c/243",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -7202,6 +7427,7 @@
   {
     "id": 272,
     "title": "Some array-less mycobacterial CRISPR systems may encode a guide RNA that targets their own plasmids",
+    "hook": "The guide would come not from a CRISPR array but from a predicted RNA gene, whose sequence tends to co-vary with candidate intergenic targets.",
     "url": "https://conjectures.claude.com/c/272",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -7234,6 +7460,7 @@
   {
     "id": 283,
     "title": "Nature has fused some Fanzors to nucleic acid-modifying enzymes, as labs do with Cas9",
+    "hook": "Five Fanzor transcripts, reassembled from raw RNA-seq data, each encode a methyltransferase or nucleotidyltransferase domain in the same reading frame as the nuclease.",
     "url": "https://conjectures.claude.com/c/283",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7266,6 +7493,7 @@
   {
     "id": 300,
     "title": "The retrotransposon LINE-1 may copy mature egg piRNAs into the genomes of primates and guinea pigs",
+    "hook": "The mouse lemur genome contains thousands of piRNA-sized inserts with LINE-1 hallmarks, and many match loci that produce egg piRNAs in other mammals.",
     "url": "https://conjectures.claude.com/c/300",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "OVERSTATED_REVISED",
@@ -7298,6 +7526,7 @@
   {
     "id": 207,
     "title": "An extra V-D-J locus in some sharks may encode a fifth T-cell receptor-like chain",
+    "hook": "Eleven shark species carry the complete locus, whose predicted chain combines an antibody-like constant domain with a T-cell receptor-like membrane anchor.",
     "url": "https://conjectures.claude.com/c/207",
     "cluster": "Immunity & Cancer Biology",
     "verdict": "NOT_YET_AUDITED",
@@ -7330,6 +7559,7 @@
   {
     "id": 217,
     "title": "Some land-plant proteins induced by microbes may be related to bacterial SLATT anti-phage proteins",
+    "hook": "SLATT proteins are thought to kill virus-infected bacteria, and some of their proposed relatives in *Arabidopsis* and a liverwort are induced by microbes.",
     "url": "https://conjectures.claude.com/c/217",
     "cluster": "Cellular Complexity",
     "verdict": "NOT_YET_AUDITED",
@@ -7362,6 +7592,7 @@
   {
     "id": 221,
     "title": "Bacterial mobile elements with one nearly guanine-free strand may acquire a modified guanine from phages",
+    "hook": "In the most extreme elements, a polymerase-like gene entirely lacks cytosine, guanine\u2019s pairing partner, and so encodes only 15 of the 20 amino acids.",
     "url": "https://conjectures.claude.com/c/221",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -7394,6 +7625,7 @@
   {
     "id": 230,
     "title": "Some IS1380 transposons may use their own RNA to guide a DDE transposase to tRNA genes",
+    "hook": "These transposons often lie within 1 kb downstream of a tRNA gene, and RNA from their tRNA-complementary tail may guide them there without Cas proteins.",
     "url": "https://conjectures.claude.com/c/230",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -7426,6 +7658,7 @@
   {
     "id": 231,
     "title": "A Y1 transposase may diversify cyanobacterial GUN4 sensor genes by triggering replacement of their 3\u2032 ends",
+    "hook": "In closely related cyanobacterial genomes, the same sensor gene can end in unrelated sequences, especially when an intact transposase gene lies beside it.",
     "url": "https://conjectures.claude.com/c/231",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -7458,6 +7691,7 @@
   {
     "id": 245,
     "title": "Bacteria of many phyla may use an inherited phage terminase to transfer chromosomal fragments between cells",
+    "hook": "In one town\u2019s sewage, many bacterial genera that inherit these DNA-packaging motors release chromosomal fragments of fixed length, as expected if the fragments fill capsids.",
     "url": "https://conjectures.claude.com/c/245",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7490,6 +7724,7 @@
   {
     "id": 246,
     "title": "An archaeal selenoprotein mRNA may obtain its selenocysteine insertion hairpin by pairing with a separate RNA",
+    "hook": "In *M. indicus*, *fwuB* lacks a detectable hairpin for recoding UGA, but RNA from an element 41 kb away may supply one by base pairing.",
     "url": "https://conjectures.claude.com/c/246",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -7522,6 +7757,7 @@
   {
     "id": 255,
     "title": "Several branches of gut Gubaphages may carry a dense cytosine modification that largely spares GCA",
+    "hook": "Nanopore sequencing can misread over a third of the cytosines in several branches of these uncultured phages, and the cause is probably not 5-methylcytosine.",
     "url": "https://conjectures.claude.com/c/255",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7554,6 +7790,7 @@
   {
     "id": 258,
     "title": "Some algal RNA viruses may encode RNases that cut at trinucleotides their own genomes nearly lack",
+    "hook": "One virus of giant-clam algae nearly lacks UAU and UAA, and algal mRNA fragments joined to its RNA mostly begin at these same trinucleotides.",
     "url": "https://conjectures.claude.com/c/258",
     "cluster": "RNA Splicing & Processing",
     "verdict": "NOT_YET_AUDITED",
@@ -7586,6 +7823,7 @@
   {
     "id": 271,
     "title": "Cnidarian relatives of excitatory ionotropic glutamate receptors may be ligand-gated potassium channels",
+    "hook": "Ten cnidarian genomes each contain dozens of glutamate-receptor-like genes, most of which encode the complete filter motif that potassium channels use to exclude sodium.",
     "url": "https://conjectures.claude.com/c/271",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7618,6 +7856,7 @@
   {
     "id": 274,
     "title": "*Eremothecium* fungi may have domesticated the mobile-element nuclease Fanzor2 together with its guide RNA",
+    "hook": "Fanzor2 genes normally belong to mobile elements, but six *Eremothecium* genomes each carry one copy at the same locus, beside a candidate guide RNA.",
     "url": "https://conjectures.claude.com/c/274",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -7650,6 +7889,7 @@
   {
     "id": 275,
     "title": "Some bacteria may use a U32 protein to bypass an O\u2082-requiring step of sterol synthesis",
+    "hook": "In bacteria without a known squalene epoxidase, the oxidosqualene cyclase gene often lies near a gene of the U32 family, which includes O\u2082-independent hydroxylases.",
     "url": "https://conjectures.claude.com/c/275",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7682,6 +7922,7 @@
   {
     "id": 276,
     "title": "A third variable nucleotide may let some VIPR guide RNAs pair with DNA without gaps",
+    "hook": "VIPR guides normally pair with two of every three DNA bases, but an additional variable nucleotide per repeat may let some pair with all three.",
     "url": "https://conjectures.claude.com/c/276",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "NOT_YET_AUDITED",
@@ -7714,6 +7955,7 @@
   {
     "id": 288,
     "title": "The tyrosine tRNA intron of some archaea may guide pseudouridylation of its own tRNA precursor",
+    "hook": "In 101 archaeal genera, the intron is predicted to form a guide-like hairpin and can pair with the tRNA beside the anticodon\u2019s central uridine.",
     "url": "https://conjectures.claude.com/c/288",
     "cluster": "Genetic Code & Translation",
     "verdict": "NOT_YET_AUDITED",
@@ -7746,6 +7988,7 @@
   {
     "id": 311,
     "title": "Contractile injection systems of some bacteria may carry an RNA polymerase as cargo",
+    "hook": "The predicted polymerase is encoded among genes for these molecular syringes and resembles neighboring cargo proteins at the N terminus, where known loading sequences lie.",
     "url": "https://conjectures.claude.com/c/311",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7778,6 +8021,7 @@
   {
     "id": 313,
     "title": "Thousands of protein families in some large T4-like phages may carry N-terminal head-targeting signals",
+    "hook": "In metagenomes, otherwise unrelated phage proteins share short leaders, the best-defined of which end in the motif cleaved by the head protease of T4.",
     "url": "https://conjectures.claude.com/c/313",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7810,6 +8054,7 @@
   {
     "id": 314,
     "title": "Some bacteria may coat segments of their own chromosomes with homologs of archaeal rod-virus capsid proteins",
+    "hook": "In lake sediment and peat, some DNA assigned to these bacteria breaks preferentially every 12 or 22 bp, matching the capsid proteins\u2019 known or inferred spacings.",
     "url": "https://conjectures.claude.com/c/314",
     "cluster": "Genome Rearrangement",
     "verdict": "NOT_YET_AUDITED",
@@ -7842,6 +8087,7 @@
   {
     "id": 4,
     "title": "Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid",
+    "hook": "GAA and GAG normally both specify glutamate, but in *Solirubrobacterales* proteins from farm soil, a heavier residue appears at GAA and only rarely at GAG.",
     "url": "https://conjectures.claude.com/c/4",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7874,6 +8120,7 @@
   {
     "id": 21,
     "title": "Treble-clef zinc fingers of some bacterial genomic islands may read insertion sites segment by segment",
+    "hook": "In one clade of islands, up to four residues in each zinc finger partly predict the sequence of a nine-base-pair segment of flanking DNA.",
     "url": "https://conjectures.claude.com/c/21",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7906,6 +8153,7 @@
   {
     "id": 27,
     "title": "A wastewater phage may replace both adenine and thymine in its DNA with modified bases",
+    "hook": "Tn5 transposase cuts the phage\u2019s DNA as though both modified bases were present, and a single operon encodes enzymes that could make them.",
     "url": "https://conjectures.claude.com/c/27",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7938,6 +8186,7 @@
   {
     "id": 51,
     "title": "Some phage GIY-YIG nucleases may recognize DNA through a code of two bases per protein repeat",
+    "hook": "Bacterial viruses could aim DNA-cutting enzymes at particular sequences using protein repeats instead of a guide RNA.",
     "url": "https://conjectures.claude.com/c/51",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -7970,6 +8219,7 @@
   {
     "id": 53,
     "title": "In some brown algae, an EsV-1-7 repeat protein may direct meiotic crossovers to specific DNA sequences",
+    "hook": "Mammals and brown algae could have independently evolved proteins for setting where chromosomes swap DNA.",
     "url": "https://conjectures.claude.com/c/53",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8002,6 +8252,7 @@
   {
     "id": 56,
     "title": "Some bacterial proteins may recognize phage genes using tandem repeats that each match three codons",
+    "hook": "Bacterial immune systems could target specific viral genes without the guide RNAs used by CRISPR.",
     "url": "https://conjectures.claude.com/c/56",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8034,6 +8285,7 @@
   {
     "id": 59,
     "title": "Phage nuclease-like proteins may use tandem DUF7487 repeats to recognize a neighboring gene codon by codon",
+    "hook": "The codon could be a unit for recognizing genes as well as for translating them into proteins.",
     "url": "https://conjectures.claude.com/c/59",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8066,6 +8318,7 @@
   {
     "id": 67,
     "title": "Valine tRNAs may routinely skip stop codons to continue translation in some fungal mitochondria",
+    "hook": "Hundreds of stop codons interrupt the genes of three mitochondrial genomes, and at these sites ribosomes would translate five nucleotides as a single valine.",
     "url": "https://conjectures.claude.com/c/67",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8098,6 +8351,7 @@
   {
     "id": 68,
     "title": "Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes",
+    "hook": "Four closed phage genomes from Sweden and Texas each carry a complete 16S rRNA gene, which is normally regarded as a hallmark of cells.",
     "url": "https://conjectures.claude.com/c/68",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8130,6 +8384,7 @@
   {
     "id": 72,
     "title": "A natural tRNA encoded by soil viruses may decode five bases as one amino acid",
+    "hook": "In soil viruses that encode such a tRNA, capsid genes that appear frameshifted stay in frame if the sequence UUACC specifies a single amino acid.",
     "url": "https://conjectures.claude.com/c/72",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8162,6 +8417,7 @@
   {
     "id": 84,
     "title": "Hundreds of helical-repeat proteins may each specify one T-to-G change in a peat protist\u2019s mitochondrial RNA",
+    "hook": "A peat protist\u2019s mitochondrial RNA shows G at 636 sites where the DNA has T, and its nuclear genome encodes roughly as many helical-repeat proteins.",
     "url": "https://conjectures.claude.com/c/84",
     "cluster": "Organelles & Deep Eukaryotes",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8194,6 +8450,7 @@
   {
     "id": 93,
     "title": "Helical-repeat proteins of some testate amoebae may mark sites where editing adds adenosines to mitochondrial RNA",
+    "hook": "A minority of these proteins are predicted to target the sequence 16\u201318 nucleotides upstream of sites where mitochondrial RNA gains an extra adenosine.",
     "url": "https://conjectures.claude.com/c/93",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8226,6 +8483,7 @@
   {
     "id": 110,
     "title": "Some gut Clostridia may acquire genes from other bacteria by reverse transcribing whole mRNAs",
+    "hook": "Of ten gene copies fully traced to their source in ruminant gut metagenomes, three span a whole predicted mRNA, from transcription start to terminator.",
     "url": "https://conjectures.claude.com/c/110",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8258,6 +8516,7 @@
   {
     "id": 118,
     "title": "Some soil virus tRNAs may read the stop codon UAG as part of a four-nucleotide codon",
+    "hook": "Within one family, viruses whose capsid gene is interrupted by the stop codon UAG usually encode a UAG-pairing tRNA upstream, whereas their relatives rarely do.",
     "url": "https://conjectures.claude.com/c/118",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8290,6 +8549,7 @@
   {
     "id": 123,
     "title": "Pigeon lice may excise giant Crypton transposons from somatic DNA but retain them in sperm",
+    "hook": "Two-ended giant Cryptons, estimated to be 30\u2013100 kb long, leave their insertion sites almost without scars, whereas a 7-kb relative stays in place.",
     "url": "https://conjectures.claude.com/c/123",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8322,6 +8582,7 @@
   {
     "id": 126,
     "title": "Some tailed phages may modify specific DNA motifs using a radical SAM enzyme",
+    "hook": "Related wastewater phages that encode different variants of the enzyme show signs of DNA modification at different motifs (CTT, GAA, or GTC).",
     "url": "https://conjectures.claude.com/c/126",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8354,6 +8615,7 @@
   {
     "id": 128,
     "title": "A reverse transcriptase in gut *Alistipes* bacteria may mutate surface-protein genes by recopying their 3\u2032 ends",
+    "hook": "In one mouse cohort, four surface-protein genes had hypervariable ends, yet genome searches did not find a separate template that could be copied into them.",
     "url": "https://conjectures.claude.com/c/128",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8386,6 +8648,7 @@
   {
     "id": 142,
     "title": "A parasitic dinoflagellate may use the plant PPR code to select adenosines for mitochondrial RNA editing",
+    "hook": "Under the RNA recognition code known from plants, the repeats of a few fusion proteins match the bases just upstream of edited adenosines.",
     "url": "https://conjectures.claude.com/c/142",
     "cluster": "Organelles & Deep Eukaryotes",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8418,6 +8681,7 @@
   {
     "id": 150,
     "title": "Group I intron-like elements may splice themselves onto fungal and protist RNAs and spread via retrotransposons",
+    "hook": "RNA-seq reads from one fungal study show such an element joined to other RNAs at 1,388 sites, preferentially where the two can base-pair.",
     "url": "https://conjectures.claude.com/c/150",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8450,6 +8714,7 @@
   {
     "id": 172,
     "title": "A permuted group II ribozyme and its partner protein may nick plasmid DNA to initiate conjugation",
+    "hook": "Some plasmids encode a ribozyme where relatives encode the usual nickase, yet their extracted DNA sometimes appears nicked at a site complementary to this RNA.",
     "url": "https://conjectures.claude.com/c/172",
     "cluster": "RNA Splicing & Processing",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8482,6 +8747,7 @@
   {
     "id": 178,
     "title": "Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences",
+    "hook": "Most RhuM, ORF6N and YhcG genes contain such a palindrome, and some of its bases change together with protein residues that may contact them.",
     "url": "https://conjectures.claude.com/c/178",
     "cluster": "Genome Rearrangement",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8514,6 +8780,7 @@
   {
     "id": 181,
     "title": "A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence",
+    "hook": "One N-terminal sequence marks hundreds of the ciliate\u2019s predicted proteins, including a DNA ligase and seven tRNA synthetases that the bacterium lacks.",
     "url": "https://conjectures.claude.com/c/181",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8546,6 +8813,7 @@
   {
     "id": 189,
     "title": "CRISPR-like arrays inside phage TnpB/Cas12f-like genes may be translated as part of the protein",
+    "hook": "None of 355 spacers inside these genes contains an in-frame stop codon, whereas stops are common in the other two forward frames.",
     "url": "https://conjectures.claude.com/c/189",
     "cluster": "Mobile DNA & Gene Editors",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8578,6 +8846,7 @@
   {
     "id": 191,
     "title": "Some inovirus-like phages may use their own tRNA to read a serine codon as glycine",
+    "hook": "A virus and its bacterial host could translate the same codon into different amino acids.",
     "url": "https://conjectures.claude.com/c/191",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
@@ -8610,6 +8879,7 @@
   {
     "id": 202,
     "title": "Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme",
+    "hook": "Protein-based tRNA splicing could extend beyond archaea and eukaryotes to the viruses of bacteria.",
     "url": "https://conjectures.claude.com/c/202",
     "cluster": "Genetic Code & Translation",
     "verdict": "UNCHECKABLE_DATA_MISSING",
