@@ -46,7 +46,7 @@
     "tier": "DECIDABLE_BY_SEQUENCING",
     "wet_lab": "No (Sequencing / Public Data)",
     "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Commission [Novogene Beijing](https://nanoporetech.com/es/about/partners/sequencing-service-providers/novogene-co-ltd) to perform matched native nanopore RNA sequencing and approximately 30\u00d7 long-read genomic sequencing on one laboratory-reared Parasteatoda tepidariorum specimen from an expression-positive stage, contingent on sufficient tissue and a local colony collaborator. Prespecify recurrent, uniquely assignable BTB\u2013zinc-finger junctions and resolve their genomic neighborhoods against the chromosome-scale reference. Include conventional cis-spliced transcripts and synthetic joined RNA as positives, separately synthesized unjoined RNAs and paralog-matched unrelated junctions as negatives. Stop if resolved local genomic copies explain the candidate joins or adequately powered native RNA sequencing fails to reproduce them. Ambiguous genomic assembly or insufficient expression is inconclusive. This is a budget estimate, not a vendor quotation.",
+    "cheapest_test": "Commission Novogene Beijing to perform matched native nanopore RNA sequencing and approximately 30\u00d7 long-read genomic sequencing on one laboratory-reared Parasteatoda tepidariorum specimen from an expression-positive stage, contingent on sufficient tissue and a local colony collaborator. Prespecify recurrent, uniquely assignable BTB\u2013zinc-finger junctions and resolve their genomic neighborhoods against the chromosome-scale reference. Include conventional cis-spliced transcripts and synthetic joined RNA as positives, separately synthesized unjoined RNAs and paralog-matched unrelated junctions as negatives. Stop if resolved local genomic copies explain the candidate joins or adequately powered native RNA sequencing fails to reproduce them. Ambiguous genomic assembly or insufficient expression is inconclusive. This is a budget estimate, not a vendor quotation.",
     "why_care": "It survives as solid specialty biology because several independent kinds of public data suggest two animal lineages routinely build a conserved gene family from RNAs made on different chromosomes, which would be a striking exception to how animal genes are normally laid out, but the therapeutic trans-splicing payoff is Pass A's own stretch, appears nowhere in the conjecture, and should be dropped.",
     "weakness": "No joined protein has been observed, and sparse long DNA reads leave open that an unassembled BTB locus or already-joined DNA makes ordinary local splicing look interchromosomal.",
     "takeaway": "A horseshoe crab gene piece gets pasted onto 23 different partner genes sitting on 6 other chromosomes.",
@@ -640,6 +640,102 @@
     "stack_rank": 20
   },
   {
+    "id": 187,
+    "title": "A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites",
+    "url": "https://conjectures.claude.com/c/187",
+    "cluster": "RNA Splicing & Processing",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 8,
+    "survives_wc": false,
+    "category": "UNCLASSIFIED",
+    "cost_band": "50k_250k_lab",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Targeted sequencing or bench validation",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
+    "weakness": "",
+    "takeaway": "RNA sequencing repeatedly detected an in-frame junction between exons whose counterparts lie over a million bases apart in six of eight related strains.",
+    "rank_score": 11.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 21
+  },
+  {
+    "id": 192,
+    "title": "A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements",
+    "url": "https://conjectures.claude.com/c/192",
+    "cluster": "Mobile DNA & Gene Editors",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 8,
+    "survives_wc": false,
+    "category": "UNCLASSIFIED",
+    "cost_band": "50k_250k_lab",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Targeted sequencing or bench validation",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
+    "weakness": "",
+    "takeaway": "In Oxytricha, DNA elements with a shared tail carry complementary parts of a LINE reverse transcriptase gene and show signs of separate insertion.",
+    "rank_score": 11.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 22
+  },
+  {
+    "id": 193,
+    "title": "A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine",
+    "url": "https://conjectures.claude.com/c/193",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 8,
+    "survives_wc": false,
+    "category": "UNCLASSIFIED",
+    "cost_band": "50k_250k_lab",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Targeted sequencing or bench validation",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
+    "weakness": "",
+    "takeaway": "In two related Prevotella sequences near a predicted glycine tRNA gene, UGA matched a glycine codon at 6 of 8 differing in-frame sites versus 1 of 23 out of frame.",
+    "rank_score": 11.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 23
+  },
+  {
     "id": 50,
     "title": "Sea cucumbers may expand their genome\u2019s coding capacity by assembling diverse receptors through somatic transposition",
     "url": "https://conjectures.claude.com/c/50",
@@ -669,7 +765,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 21
+    "stack_rank": 24
   },
   {
     "id": 113,
@@ -701,7 +797,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 22
+    "stack_rank": 25
   },
   {
     "id": 121,
@@ -733,7 +829,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 23
+    "stack_rank": 26
   },
   {
     "id": 157,
@@ -765,7 +861,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 24
+    "stack_rank": 27
   },
   {
     "id": 166,
@@ -797,7 +893,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 25
+    "stack_rank": 28
   },
   {
     "id": 26,
@@ -829,7 +925,7 @@
     "ext_finding": "",
     "null_score": 59,
     "null_rating": "Mixed",
-    "stack_rank": 26
+    "stack_rank": 29
   },
   {
     "id": 32,
@@ -846,7 +942,7 @@
     "tier": "NEEDS_WET_LAB_EASY",
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
-    "cheapest_test": "Commission a China-based recombinant-protein CRO such as [GenScript](https://www.genscript.com/en-US/services/recombinant-protein/bacterial-protein-customized) with an analytical LC-MS partner to independently produce purified wild-type EbgAC and E512Q EbgAC. Measure Gal-Hyl disappearance and stoichiometric galactose and hydroxylysine formation across 0.05\u201310 mM substrate using three independent preparations, time-zero samples and early time points. Include authentic product standards, an established chromogenic galactosidase substrate as an enzyme-competence control, and mutant, no-enzyme and LacZ comparisons. Investigate the reported conversion plateau and verify substrate stereochemistry. Stop if active wild-type enzyme fails to reproduce specific hydrolysis or activity is negligible below millimolar concentrations. [Commercial Gal-Hyl](https://www.glpbio.com/sp/galactosylhydroxylysine-hydrochloride.html) costs approximately $1,008 per 5 mg. Budget is an estimate, not a vendor quotation.",
+    "cheapest_test": "Commission a China-based recombinant-protein CRO such as GenScript with an analytical LC-MS partner to independently produce purified wild-type EbgAC and E512Q EbgAC. Measure Gal-Hyl disappearance and stoichiometric galactose and hydroxylysine formation across 0.05\u201310 mM substrate using three independent preparations, time-zero samples and early time points. Include authentic product standards, an established chromogenic galactosidase substrate as an enzyme-competence control, and mutant, no-enzyme and LacZ comparisons. Investigate the reported conversion plateau and verify substrate stereochemistry. Stop if active wild-type enzyme fails to reproduce specific hydrolysis or activity is negligible below millimolar concentrations. Commercial Gal-Hyl costs approximately $1,008 per 5 mg. Budget is an estimate, not a vendor quotation.",
     "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "More than 50 years after Ebg was first reported, Anthropic's Conjecture #32 has one unreplicated experiment showing purified Ebg cleaving Gal-Hyl at 10 mM, a limit Anthropic's own page states, so whether E. coli uses this collagen sugar in nature remains open.",
@@ -861,7 +957,7 @@
     "ext_finding": "Native-cell mass spectrometry detected EbgA and EbgC with 20 and 3 unique peptides and placed them in neighboring gradient fractions, apart from the LacZ peak. The intervening YgjJ protein sequence is identical across nine comparison assemblies and has sparse independent RNA and ribosome-footprint support, giving a new lead while Gal-Hyl utilization remains unreplicated.",
     "null_score": 58,
     "null_rating": "Mixed",
-    "stack_rank": 27
+    "stack_rank": 30
   },
   {
     "id": 290,
@@ -893,7 +989,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 28
+    "stack_rank": 31
   },
   {
     "id": 17,
@@ -925,7 +1021,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 29
+    "stack_rank": 32
   },
   {
     "id": 60,
@@ -957,7 +1053,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 30
+    "stack_rank": 33
   },
   {
     "id": 291,
@@ -989,7 +1085,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 31
+    "stack_rank": 34
   },
   {
     "id": 1,
@@ -1021,7 +1117,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 32
+    "stack_rank": 35
   },
   {
     "id": 30,
@@ -1053,7 +1149,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 33
+    "stack_rank": 36
   },
   {
     "id": 66,
@@ -1085,7 +1181,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 34
+    "stack_rank": 37
   },
   {
     "id": 146,
@@ -1117,7 +1213,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 35
+    "stack_rank": 38
   },
   {
     "id": 10,
@@ -1149,7 +1245,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 36
+    "stack_rank": 39
   },
   {
     "id": 40,
@@ -1181,7 +1277,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 37
+    "stack_rank": 40
   },
   {
     "id": 232,
@@ -1213,7 +1309,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 38
+    "stack_rank": 41
   },
   {
     "id": 235,
@@ -1245,7 +1341,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 39
+    "stack_rank": 42
   },
   {
     "id": 34,
@@ -1277,7 +1373,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 40
+    "stack_rank": 43
   },
   {
     "id": 136,
@@ -1309,7 +1405,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 41
+    "stack_rank": 44
   },
   {
     "id": 156,
@@ -1341,7 +1437,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 42
+    "stack_rank": 45
   },
   {
     "id": 20,
@@ -1373,7 +1469,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 43
+    "stack_rank": 46
   },
   {
     "id": 92,
@@ -1405,7 +1501,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 44
+    "stack_rank": 47
   },
   {
     "id": 7,
@@ -1437,7 +1533,7 @@
     "ext_finding": "Independent mass spectrometry detects a short-chain dehydrogenase encoded in a 2,231-nt repeat-bounded interval in Methanocatella smithii. Two unlisted PacBio runs also support a distinct six-repeat, five-insert haplotype, while the foreign origin and insertion mechanism remain unresolved.",
     "null_score": 62,
     "null_rating": "Mixed",
-    "stack_rank": 45
+    "stack_rank": 48
   },
   {
     "id": 33,
@@ -1469,7 +1565,7 @@
     "ext_finding": "Independent coral mass spectrometry reports the protein accession corresponding to Anthropic's W04 homolog in 2 of 9 Pocillopora tissue samples. An Oculina arbuscula gene model joins an Eco29kI-family domain to a sulfotransferase domain, and an independent single-cell dataset assigns the locus 325 UMIs across 22 of 24 cell types.",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 46
+    "stack_rank": 49
   },
   {
     "id": 35,
@@ -1501,7 +1597,7 @@
     "ext_finding": "Two unmentioned Calcinea sponges carry candidate HisIE\u2013HisD fusion transcripts, extending the RNA evidence into a sister subclass of Sycon. Independent coral LC\u2013MS/MS tables support translation of four pathway enzyme families across two species.",
     "null_score": 73,
     "null_rating": "Fresh",
-    "stack_rank": 47
+    "stack_rank": 50
   },
   {
     "id": 115,
@@ -1533,7 +1629,7 @@
     "ext_finding": "",
     "null_score": 52,
     "null_rating": "Mixed",
-    "stack_rank": 48
+    "stack_rank": 51
   },
   {
     "id": 296,
@@ -1565,7 +1661,7 @@
     "ext_finding": "An unlisted colonial tunicate independently reproduces the linkage pattern: 54.4% of intron-retaining genes shared a chromosome with an outgroup-agreed neighbor, compared with 14.0% of single-exon CDS genes after complete loss of the scored introns. A dispersed GNL3-like gene with 14 outgroup-shared intron positions absent in Botryllus is supported by two RNA-seq studies and four locus-specific peptides, with its insertion mechanism unresolved.",
     "null_score": 62,
     "null_rating": "Mixed",
-    "stack_rank": 49
+    "stack_rank": 52
   },
   {
     "id": 75,
@@ -1597,7 +1693,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 50
+    "stack_rank": 53
   },
   {
     "id": 250,
@@ -1629,7 +1725,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 51
+    "stack_rank": 54
   },
   {
     "id": 264,
@@ -1661,7 +1757,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 52
+    "stack_rank": 55
   },
   {
     "id": 302,
@@ -1693,7 +1789,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 53
+    "stack_rank": 56
   },
   {
     "id": 321,
@@ -1725,7 +1821,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 54
+    "stack_rank": 57
   },
   {
     "id": 49,
@@ -1757,7 +1853,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 55
+    "stack_rank": 58
   },
   {
     "id": 39,
@@ -1774,7 +1870,7 @@
     "tier": "NEEDS_WET_LAB_EASY",
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
-    "cheapest_test": "Commission a Chinese molecular diagnostics CRO such as [Zoonbio](https://www.zoonbio.com/molecular-biology-service-index-Southern.html) to perform independent Southern blot topology analysis on archived, noninfectious DNA from a previously identified carrier, with a known circular DNA positive control, linear chromosomal DNA control and swarm-negative fungal DNA. Require evidence of discrete extrachromosomal molecules across representative swarm sequences. This tests the physical architecture only. Pricing is an estimate contingent on suitable archived material.",
+    "cheapest_test": "Commission a Chinese molecular diagnostics CRO such as Zoonbio to perform independent Southern blot topology analysis on archived, noninfectious DNA from a previously identified carrier, with a known circular DNA positive control, linear chromosomal DNA control and swarm-negative fungal DNA. Require evidence of discrete extrachromosomal molecules across representative swarm sequences. This tests the physical architecture only. Pricing is an estimate contingent on suitable archived material.",
     "why_care": "Even if true, it shows that some obscure bread-mold fungi carry a giant-virus-derived genome fragmented into hundreds of small circles. That is a striking evolutionary oddity, but it has no demonstrated link to human disease, no reusable tool, and no general rule that applies beyond Mucorales. The one possible reach is that Mucorales cause mucormycosis, and a swarm could matter there, but nothing in the evidence connects the two.",
     "weakness": "",
     "takeaway": "In one Rhizopus pedigree we detected sequence from all 316 candidate small DNAs we tested (of Anthropic's 521) in each of 21 descendant assemblies and in 0 of 316 in the control strain under the unique-word test; a stricter read-level test passed 295 at both the early and round-10 samples, and we did not test whether they are extrachromosomal.",
@@ -1789,7 +1885,7 @@
     "ext_finding": "Unlisted WGS from two Syncephalastrum contaminatum isolates revealed 182 and 142 AT-rich contigs with terminal overlaps. Raw reads spanned the full overlap and both flanks at 99 and 8 loci, respectively, and both isolates carry homologs of giant-virus helicases.",
     "null_score": 62,
     "null_rating": "Mixed",
-    "stack_rank": 56
+    "stack_rank": 59
   },
   {
     "id": 168,
@@ -1821,7 +1917,7 @@
     "ext_finding": "",
     "null_score": 79,
     "null_rating": "Fresh",
-    "stack_rank": 57
+    "stack_rank": 60
   },
   {
     "id": 293,
@@ -1853,7 +1949,7 @@
     "ext_finding": "The deposited Prosthecobacter algae type-strain genome contains a BtubA/B/C-like cluster despite the original strain description reporting that the tubulin genes were undetected, and P. gellanilyticus carries a second unmentioned cluster. The comparative loci extend the tubulin inventory while CCT-independent folding of the marine Opitutales pair remains unresolved.",
     "null_score": 55,
     "null_rating": "Mixed",
-    "stack_rank": 58
+    "stack_rank": 61
   },
   {
     "id": 294,
@@ -1870,7 +1966,7 @@
     "tier": "NEEDS_WET_LAB_EASY",
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
-    "cheapest_test": "Commission [WuXi Biologics](https://www.wuxibiologics.com/protein-engineering-production-services/mammalian-transient-stable-expression/) to synthesize and express the mature A0A553NCY7 sequence by secreted HEK293 expression, purify the product, determine oligomeric state by SEC-MALS and perform [nonreducing LC-MS/MS disulfide mapping](https://www.wuxibiologics.com/cro-services/lc-ms-services/) with complementary proteases and free-thiol blocking. Include RNase A as a known-connectivity positive control and reduced/alkylated target as a negative control. Advance if the predominant intact monomer exhibits all nine predicted linkages. Reproducible alternative connectivity or covalent oligomerization undermines the recombinant hairpin hypothesis. Failed expression or incomplete mapping is inconclusive. Budget is an estimate pending quotation.",
+    "cheapest_test": "Commission WuXi Biologics to synthesize and express the mature A0A553NCY7 sequence by secreted HEK293 expression, purify the product, determine oligomeric state by SEC-MALS and perform nonreducing LC-MS/MS disulfide mapping with complementary proteases and free-thiol blocking. Include RNase A as a known-connectivity positive control and reduced/alkylated target as a negative control. Advance if the predominant intact monomer exhibits all nine predicted linkages. Reproducible alternative connectivity or covalent oligomerization undermines the recombinant hairpin hypothesis. Failed expression or incomplete mapping is inconclusive. Budget is an estimate pending quotation.",
     "why_care": "Even if true, this is a structural oddity of one crustacean lineage (a disulfide-ladder \u03b2-hairpin fold) with no shown link to human disease, a usable tool, or a rule beyond its own clade; the possible tool angle, designing hairpins from cysteine-symmetry sequences, is speculative and unsupported here (the evidence is entirely predicted structures, with weak evolutionary co-variation and no measured disulfides).",
     "weakness": "",
     "takeaway": "Anthropic's Conjecture #294 says copepod proteins with mirrored cysteines may fold into long hairpins held by disulfide ladders and says the bonds are predicted, not measured; in one solved bacterial protein with the same kind of symmetry (1OUV), pairing cysteines by mirror spacing alone matched 1 of its 7 real disulfides while the AlphaFold model of that protein placed all 7, so spacing alone does not settle the fold and the copepod structure is still unmeasured.",
@@ -1885,7 +1981,7 @@
     "ext_finding": "An alpine freshwater Cyclops transcript encodes a predicted 412-residue protein with 19 exactly mirrored cysteine pairs. A separate six-pair transcript had 331 high-confidence loop-spanning spots across eight independent Illumina runs, extending the sequence evidence while disulfide connectivity remains experimentally unresolved.",
     "null_score": 76,
     "null_rating": "Fresh",
-    "stack_rank": 59
+    "stack_rank": 62
   },
   {
     "id": 298,
@@ -1917,7 +2013,7 @@
     "ext_finding": "Two independent SK36 studies contain 38 paired RNA-seq runs. The archived SK36 mass-spec searches used host protein references and yielded no Oblin-1 identification, leaving endogenous translation and promoter activity unresolved.",
     "null_score": 58,
     "null_rating": "Mixed",
-    "stack_rank": 60
+    "stack_rank": 63
   },
   {
     "id": 114,
@@ -1949,7 +2045,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 61
+    "stack_rank": 64
   },
   {
     "id": 125,
@@ -1981,7 +2077,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 62
+    "stack_rank": 65
   },
   {
     "id": 233,
@@ -2013,7 +2109,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 63
+    "stack_rank": 66
   },
   {
     "id": 103,
@@ -2045,7 +2141,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 64
+    "stack_rank": 67
   },
   {
     "id": 224,
@@ -2077,7 +2173,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 65
+    "stack_rank": 68
   },
   {
     "id": 323,
@@ -2109,7 +2205,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 66
+    "stack_rank": 69
   },
   {
     "id": 2,
@@ -2141,7 +2237,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 67
+    "stack_rank": 70
   },
   {
     "id": 9,
@@ -2173,7 +2269,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 68
+    "stack_rank": 71
   },
   {
     "id": 43,
@@ -2205,7 +2301,7 @@
     "ext_finding": "",
     "null_score": 61,
     "null_rating": "Mixed",
-    "stack_rank": 69
+    "stack_rank": 72
   },
   {
     "id": 80,
@@ -2237,7 +2333,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 70
+    "stack_rank": 73
   },
   {
     "id": 88,
@@ -2269,7 +2365,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 71
+    "stack_rank": 74
   },
   {
     "id": 95,
@@ -2301,7 +2397,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 72
+    "stack_rank": 75
   },
   {
     "id": 101,
@@ -2333,7 +2429,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 73
+    "stack_rank": 76
   },
   {
     "id": 112,
@@ -2365,7 +2461,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 74
+    "stack_rank": 77
   },
   {
     "id": 119,
@@ -2397,7 +2493,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 75
+    "stack_rank": 78
   },
   {
     "id": 143,
@@ -2429,7 +2525,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 76
+    "stack_rank": 79
   },
   {
     "id": 148,
@@ -2461,7 +2557,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 77
+    "stack_rank": 80
   },
   {
     "id": 153,
@@ -2493,7 +2589,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 78
+    "stack_rank": 81
   },
   {
     "id": 155,
@@ -2525,7 +2621,39 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 79
+    "stack_rank": 82
+  },
+  {
+    "id": 198,
+    "title": "Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases",
+    "url": "https://conjectures.claude.com/c/198",
+    "cluster": "Mobile DNA & Gene Editors",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "DECIDABLE_BY_SEQUENCING",
+    "wet_lab": "No (Sequencing / Public Data)",
+    "diy": "Yes \u2014 Solo / Public Data",
+    "cheapest_test": "Purified REC-2 (or candidate) in vitro DNA cleavage assay on a known hot-spot sequence, plus catalytic-residue mutants",
+    "why_care": "Even if true, it explains how three recombination-hotspot genes in one fungus work (a homing-endonuclease-like protein that both picks and cuts a site), which is a niche natural-history result with no clear human, medical or reusable-tool payoff. The only general hook is a rule that selfish-gene relatives steer recombination, and that rests on map-interval coincidence, predicted GIY-YIG folds and an unproven cutting activity.",
+    "weakness": "",
+    "takeaway": "Structure-guided comparisons show that REC-2 and the rec-1 and rec-3 candidate sequences each match at least four of the five active-site residues of the homing endonuclease I-TevI.",
+    "rank_score": 7.5,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 83
   },
   {
     "id": 208,
@@ -2557,7 +2685,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 80
+    "stack_rank": 84
   },
   {
     "id": 220,
@@ -2589,7 +2717,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 81
+    "stack_rank": 85
   },
   {
     "id": 252,
@@ -2621,7 +2749,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 82
+    "stack_rank": 86
   },
   {
     "id": 273,
@@ -2653,7 +2781,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 83
+    "stack_rank": 87
   },
   {
     "id": 54,
@@ -2685,7 +2813,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 84
+    "stack_rank": 88
   },
   {
     "id": 164,
@@ -2717,7 +2845,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 85
+    "stack_rank": 89
   },
   {
     "id": 11,
@@ -2749,7 +2877,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 86
+    "stack_rank": 90
   },
   {
     "id": 25,
@@ -2781,7 +2909,7 @@
     "ext_finding": "African clawed frog chromosome 2S preserves the exact predicted human 42-residue peptide upstream of a DHRSX exon remnant, while its 2L sister locus retains an intact DHRSX gene. The new locus extends the genomic evidence for ORF retention after DHRSX degeneration, while peptide production remains unverified.",
     "null_score": 62,
     "null_rating": "Mixed",
-    "stack_rank": 87
+    "stack_rank": 91
   },
   {
     "id": 52,
@@ -2813,7 +2941,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 88
+    "stack_rank": 92
   },
   {
     "id": 105,
@@ -2845,7 +2973,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 89
+    "stack_rank": 93
   },
   {
     "id": 111,
@@ -2877,7 +3005,7 @@
     "ext_finding": "A separate common-hippo genome independently reproduced H1's CH1-deficient genomic configuration and both associated markers. Its IgG cluster also has an extra CH1-retaining copy candidate with a disrupted CH3, while H1 translation, secretion, and light-chain pairing remain open.",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 90
+    "stack_rank": 94
   },
   {
     "id": 135,
@@ -2909,7 +3037,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 91
+    "stack_rank": 95
   },
   {
     "id": 144,
@@ -2941,7 +3069,7 @@
     "ext_finding": "",
     "null_score": 78,
     "null_rating": "Fresh",
-    "stack_rank": 92
+    "stack_rank": 96
   },
   {
     "id": 281,
@@ -2973,7 +3101,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 93
+    "stack_rank": 97
   },
   {
     "id": 292,
@@ -3005,7 +3133,7 @@
     "ext_finding": "",
     "null_score": 60,
     "null_rating": "Mixed",
-    "stack_rank": 94
+    "stack_rank": 98
   },
   {
     "id": 69,
@@ -3037,7 +3165,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 95
+    "stack_rank": 99
   },
   {
     "id": 229,
@@ -3069,7 +3197,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 96
+    "stack_rank": 100
   },
   {
     "id": 266,
@@ -3101,7 +3229,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 97
+    "stack_rank": 101
   },
   {
     "id": 5,
@@ -3133,7 +3261,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 98
+    "stack_rank": 102
   },
   {
     "id": 8,
@@ -3165,7 +3293,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 99
+    "stack_rank": 103
   },
   {
     "id": 13,
@@ -3197,7 +3325,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 100
+    "stack_rank": 104
   },
   {
     "id": 18,
@@ -3229,7 +3357,7 @@
     "ext_finding": "Independent wild-sesame reads verify a nearby 18S insertion hotspot with a 5.95-kb Gypsy-like LTR retrotransposon in S. latifolium and related junctions in S. alatum and S. sesamoides. The focal host-mRNA copying claim remains unresolved.",
     "null_score": 56,
     "null_rating": "Mixed",
-    "stack_rank": 101
+    "stack_rank": 105
   },
   {
     "id": 28,
@@ -3261,7 +3389,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 102
+    "stack_rank": 106
   },
   {
     "id": 29,
@@ -3293,7 +3421,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 103
+    "stack_rank": 107
   },
   {
     "id": 36,
@@ -3325,7 +3453,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 104
+    "stack_rank": 108
   },
   {
     "id": 42,
@@ -3357,7 +3485,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 105
+    "stack_rank": 109
   },
   {
     "id": 48,
@@ -3389,7 +3517,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 106
+    "stack_rank": 110
   },
   {
     "id": 65,
@@ -3421,7 +3549,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 107
+    "stack_rank": 111
   },
   {
     "id": 78,
@@ -3453,7 +3581,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 108
+    "stack_rank": 112
   },
   {
     "id": 81,
@@ -3485,7 +3613,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 109
+    "stack_rank": 113
   },
   {
     "id": 82,
@@ -3517,7 +3645,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 110
+    "stack_rank": 114
   },
   {
     "id": 85,
@@ -3549,7 +3677,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 111
+    "stack_rank": 115
   },
   {
     "id": 90,
@@ -3581,7 +3709,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 112
+    "stack_rank": 116
   },
   {
     "id": 99,
@@ -3613,7 +3741,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 113
+    "stack_rank": 117
   },
   {
     "id": 100,
@@ -3645,7 +3773,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 114
+    "stack_rank": 118
   },
   {
     "id": 109,
@@ -3677,7 +3805,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 115
+    "stack_rank": 119
   },
   {
     "id": 117,
@@ -3709,7 +3837,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 116
+    "stack_rank": 120
   },
   {
     "id": 127,
@@ -3741,7 +3869,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 117
+    "stack_rank": 121
   },
   {
     "id": 129,
@@ -3773,7 +3901,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 118
+    "stack_rank": 122
   },
   {
     "id": 132,
@@ -3805,7 +3933,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 119
+    "stack_rank": 123
   },
   {
     "id": 138,
@@ -3837,7 +3965,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 120
+    "stack_rank": 124
   },
   {
     "id": 139,
@@ -3869,7 +3997,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 121
+    "stack_rank": 125
   },
   {
     "id": 141,
@@ -3901,7 +4029,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 122
+    "stack_rank": 126
   },
   {
     "id": 145,
@@ -3933,7 +4061,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 123
+    "stack_rank": 127
   },
   {
     "id": 151,
@@ -3965,7 +4093,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 124
+    "stack_rank": 128
   },
   {
     "id": 163,
@@ -3997,7 +4125,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 125
+    "stack_rank": 129
   },
   {
     "id": 165,
@@ -4029,7 +4157,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 126
+    "stack_rank": 130
   },
   {
     "id": 169,
@@ -4061,7 +4189,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 127
+    "stack_rank": 131
   },
   {
     "id": 170,
@@ -4093,7 +4221,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 128
+    "stack_rank": 132
   },
   {
     "id": 171,
@@ -4125,7 +4253,199 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 129
+    "stack_rank": 133
+  },
+  {
+    "id": 180,
+    "title": "The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria",
+    "url": "https://conjectures.claude.com/c/180",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Re-search public spectra with oxidized cysteine/cysteic acid controls, then synthesize the peptide and compare MS/MS fragmentation",
+    "why_care": "It would be a striking new genetic-code variant (a third noncanonical amino acid, and a common one) in uncultured peat bacteria, but the evidence is one ambiguous mass match (oxidized cysteine is isobaric), and even if true it is a natural-history finding that does not obviously give a reusable tool, a general rule, or human/medical relevance.",
+    "weakness": "",
+    "takeaway": "In one RAAP-2 lineage, ACA often occurs where relatives use aspartate and is enriched in protein regions predicted to face outside the cell.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 134
+  },
+  {
+    "id": 182,
+    "title": "A freshwater giant virus may use two genetic codes with mutually exclusive stop codons",
+    "url": "https://conjectures.claude.com/c/182",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "<10k_computational",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Check for the proposed code-switching machinery (tRNAs, release factors) and for stop-codon read-through in existing virus-rich RNA and ribosome-profiling data",
+    "why_care": "If true, it shows a eukaryotic virus switching genetic codes mid-infection, which is a striking natural-history finding. But it is a single metagenome-assembled giant virus with no known host, and it is inferred from sequence alone. It gives no general biological rule, no usable tool and no medical relevance, so it is trivia unless a codon-switch mechanism turns up that can be engineered.",
+    "weakness": "",
+    "takeaway": "One group of predicted viral genes in lake DNA tends to end at UGA and contain UAA, while the other shows the reverse.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 135
+  },
+  {
+    "id": 184,
+    "title": "The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons",
+    "url": "https://conjectures.claude.com/c/184",
+    "cluster": "Mobile DNA & Gene Editors",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "<10k_computational",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Re-analyze existing long-read and pedigree data for de novo tract formation in parent-offspring trios, controlling for gene conversion and transcription damage",
+    "why_care": "Even if true, it is an odd germline A-to-G mutation process confined to SINE copies in a guppy, fire corals and a few other animals. The enzyme is unidentified, the effect is neutral or mutational noise in junk DNA, and the evidence is statistical only. It has no clear route to a programmable editing tool, a disease mechanism or a general rule, so it is a natural-history curiosity.",
+    "weakness": "",
+    "takeaway": "Long DNA reads confirm clusters consistent with template-strand A-to-G changes in 69 copies of a swamp guppy SINE.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 136
+  },
+  {
+    "id": 186,
+    "title": "Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments",
+    "url": "https://conjectures.claude.com/c/186",
+    "cluster": "RNA Splicing & Processing",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Knock out DUF6590 in Fusarium and test by RT-PCR or RNase R-treated RNA-seq whether AU|ACGUU circle junctions disappear",
+    "why_care": "It would be a new RNA-cleavage motif and a possible MazF-like nuclease in a few filamentous molds, with circular RNAs as the by-product. It is a niche fungal finding. Nothing in it points to a general rule, a reusable tool, or human disease, and the evidence is mostly junction reads that could be sample-handling artifacts.",
+    "weakness": "",
+    "takeaway": "RNA reads in Fusarium and Neurospora disproportionately jump back upstream at AU|ACGUU, where RNA fragments in Clonostachys frequently begin.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 137
+  },
+  {
+    "id": 188,
+    "title": "Peptide repeats in a *Bifidobacterium* protein family may pair by a one-to-one code, like DNA bases",
+    "url": "https://conjectures.claude.com/c/188",
+    "cluster": "Genome Rearrangement",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "<10k_computational",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Test whether a tandem-duplication null with length alignment reproduces the pairing, then compare structure predictions of type-matched and type-mismatched designs",
+    "why_care": "It is a speculative pattern in a gut-bacterium protein family, and the paper's own controls (tandem duplication, repeat length, and a commonest-type baseline) explain most of the matches, so it offers no demonstrated general rule, usable tool, or medical link.",
+    "weakness": "",
+    "takeaway": "In the B. stellenboschense protein, the two arrays mirror each other by broad repeat type at all 23 aligned positions.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 138
+  },
+  {
+    "id": 199,
+    "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
+    "url": "https://conjectures.claude.com/c/199",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": ">250k_hard",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Mass-spec or ribosome-profiling proteomics of a Sukunaarchaeum-lineage sample, or an in vitro translation check of the G1:C72 tRNA(CUG), to see whether CAG gives Glu",
+    "why_care": "A possible CAG-to-glutamate reassignment in an uncultured, ultra-reduced archaeal lineage is natural-history trivia unless confirmed. Even then it is one more odd code variant, with no clear human, medical or tool payoff. The hint that skipping one tRNA-modification step can change the code is mildly interesting, but it has no practical use yet.",
+    "weakness": "",
+    "takeaway": "At conserved protein sites in Sukunaarchaeum, CAG aligns far more often with glutamate than with glutamine, while CAA shows the opposite pattern.",
+    "rank_score": 6.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 139
   },
   {
     "id": 304,
@@ -4157,7 +4477,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 130
+    "stack_rank": 140
   },
   {
     "id": 57,
@@ -4189,7 +4509,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 131
+    "stack_rank": 141
   },
   {
     "id": 140,
@@ -4221,7 +4541,39 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 132
+    "stack_rank": 142
+  },
+  {
+    "id": 177,
+    "title": "Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium",
+    "url": "https://conjectures.claude.com/c/177",
+    "cluster": "Genome Rearrangement",
+    "verdict": "OVERSTATED_REVISED",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "<10k_computational",
+    "tier": "DECIDABLE_BY_SEQUENCING",
+    "wet_lab": "No (Sequencing / Public Data)",
+    "diy": "Yes \u2014 Solo / Public Data",
+    "cheapest_test": "Closed long-read genome, then re-test skew steps at arrays and breaks",
+    "why_care": "It is trivia for now: a weak, confounded strand-composition pattern in one uncultured gut bacterium, with no excess at arrays in its most complete strain assembly and no clear recurrence in related species, and it offers no mechanism, tool or medical link beyond a general caution (already known) that not every GC-skew step marks a replication origin.",
+    "weakness": "",
+    "takeaway": "In the focal Spyradenecus draft genome, large rises in GC skew occurred within 3 kb of repeat arrays about three times as often as expected by chance.",
+    "rank_score": 5.5,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 143
   },
   {
     "id": 287,
@@ -4253,7 +4605,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 133
+    "stack_rank": 144
   },
   {
     "id": 295,
@@ -4285,7 +4637,7 @@
     "ext_finding": "A freshwater Elusimicrobiota assembly labels one frameshifted SecY locus as two overlapping fragments in its alternative annotation, while independent native mass spectrometry detects SecY and a YidC-family insertase in all three BRE15M extracts. No dataset paired expression of a donor membrane protein with host SRP perturbation and an insertion readout.",
     "null_score": 55,
     "null_rating": "Mixed",
-    "stack_rank": 134
+    "stack_rank": 145
   },
   {
     "id": 98,
@@ -4317,167 +4669,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 135
-  },
-  {
-    "id": 177,
-    "title": "Beyond replication origins, GC skew may mark repeat arrays and alignment breaks in a gut bacterium",
-    "url": "https://conjectures.claude.com/c/177",
-    "cluster": "Genome Rearrangement",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "<10k_computational",
-    "tier": "DECIDABLE_BY_SEQUENCING",
-    "wet_lab": "No (Sequencing / Public Data)",
-    "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Closed long-read genome, then re-test skew steps at arrays and breaks",
-    "why_care": "It is trivia for now: a weak, confounded strand-composition pattern in one uncultured gut bacterium, with no excess at arrays in its most complete strain assembly and no clear recurrence in related species, and it offers no mechanism, tool or medical link beyond a general caution (already known) that not every GC-skew step marks a replication origin.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Skew usually switches where replication starts and ends, but in this gut bacterium it also rises abruptly at about half of the 22-bp repeat arrays.",
-    "rank_score": 5.0,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 136
-  },
-  {
-    "id": 181,
-    "title": "A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence",
-    "url": "https://conjectures.claude.com/c/181",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "<10k_computational",
-    "tier": "DECIDABLE_BY_SEQUENCING",
-    "wet_lab": "No (Sequencing / Public Data)",
-    "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Reanalyze the existing metagenomes and metatranscriptomes for the tag's targeting (mitochondrial vs bacterial) and for host-symbiont physical linkage, such as Hi-C or single-cell data from ciliate-enriched samples",
-    "why_care": "If real, it would be a second, recent case of a host turning a bacterium into an organelle through a protein-targeting tag, which is a neat evolutionary snapshot. But the evidence is only co-occurrence in metagenomes (the bacterium was never seen inside the ciliate, and the tag may target mitochondria instead). It is one uncultured ciliate and one unnamed bacterium, with no general rule and no usable tool or medical angle for a non-specialist.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: One N-terminal sequence marks hundreds of the ciliate\u2019s predicted proteins, including a DNA ligase and seven tRNA synthetases that the bacterium lacks.",
-    "rank_score": 5.0,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 137
-  },
-  {
-    "id": 182,
-    "title": "A freshwater giant virus may use two genetic codes with mutually exclusive stop codons",
-    "url": "https://conjectures.claude.com/c/182",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "<10k_computational",
-    "tier": "DECIDABLE_BY_SEQUENCING",
-    "wet_lab": "No (Sequencing / Public Data)",
-    "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Check for the proposed code-switching machinery (tRNAs, release factors) and for stop-codon read-through in existing virus-rich RNA and ribosome-profiling data",
-    "why_care": "If true, it shows a eukaryotic virus switching genetic codes mid-infection, which is a striking natural-history finding. But it is a single metagenome-assembled giant virus with no known host, and it is inferred from sequence alone. It gives no general biological rule, no usable tool and no medical relevance, so it is trivia unless a codon-switch mechanism turns up that can be engineered.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: The stop codon UAA ends the virus\u2019s capsid and packaging genes but apparently encodes glutamine in most replication genes, suggesting a code switch during infection.",
-    "rank_score": 5.0,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 138
-  },
-  {
-    "id": 184,
-    "title": "The swamp guppy may make heritable A-to-G edits in the DNA of its SINE retrotransposons",
-    "url": "https://conjectures.claude.com/c/184",
-    "cluster": "Mobile DNA & Gene Editors",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "<10k_computational",
-    "tier": "DECIDABLE_BY_SEQUENCING",
-    "wet_lab": "No (Sequencing / Public Data)",
-    "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Re-analyze existing long-read and pedigree data for de novo tract formation in parent-offspring trios, controlling for gene conversion and transcription damage",
-    "why_care": "Even if true, it is an odd germline A-to-G mutation process confined to SINE copies in a guppy, fire corals and a few other animals. The enzyme is unidentified, the effect is neutral or mutational noise in junk DNA, and the evidence is statistical only. It has no clear route to a programmable editing tool, a disease mechanism or a general rule, so it is a natural-history curiosity.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Clustered A-to-G changes, familiar from RNA editing, occur in the DNA of some swamp guppy SINEs, mostly on the strand that can pair with their transcripts.",
-    "rank_score": 5.0,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 139
-  },
-  {
-    "id": 188,
-    "title": "Peptide repeats in a *Bifidobacterium* protein family may pair by a one-to-one code, like DNA bases",
-    "url": "https://conjectures.claude.com/c/188",
-    "cluster": "Genome Rearrangement",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "<10k_computational",
-    "tier": "DECIDABLE_BY_SEQUENCING",
-    "wet_lab": "No (Sequencing / Public Data)",
-    "diy": "Yes \u2014 Solo / Public Data",
-    "cheapest_test": "Test whether a tandem-duplication null with length alignment reproduces the pairing, then compare structure predictions of type-matched and type-mismatched designs",
-    "why_care": "It is a speculative pattern in a gut-bacterium protein family, and the paper's own controls (tandem duplication, repeat length, and a commonest-type baseline) explain most of the matches, so it offers no demonstrated general rule, usable tool, or medical link.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In one bacterial protein family, predicted \u03b2-hairpin arms built from irregularly ordered repeats resemble reverse complements, so nearly every repeat faces its partner type.",
-    "rank_score": 5.0,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 140
+    "stack_rank": 146
   },
   {
     "id": 206,
@@ -4509,7 +4701,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 141
+    "stack_rank": 147
   },
   {
     "id": 216,
@@ -4541,7 +4733,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 142
+    "stack_rank": 148
   },
   {
     "id": 228,
@@ -4573,7 +4765,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 143
+    "stack_rank": 149
   },
   {
     "id": 237,
@@ -4605,7 +4797,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 144
+    "stack_rank": 150
   },
   {
     "id": 242,
@@ -4637,7 +4829,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 145
+    "stack_rank": 151
   },
   {
     "id": 254,
@@ -4669,7 +4861,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 146
+    "stack_rank": 152
   },
   {
     "id": 270,
@@ -4701,7 +4893,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 147
+    "stack_rank": 153
   },
   {
     "id": 277,
@@ -4733,7 +4925,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 148
+    "stack_rank": 154
   },
   {
     "id": 279,
@@ -4765,7 +4957,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 149
+    "stack_rank": 155
   },
   {
     "id": 312,
@@ -4797,103 +4989,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 150
-  },
-  {
-    "id": 187,
-    "title": "A bacterial group II intron may join surface-protein exons transcribed from distant chromosomal sites",
-    "url": "https://conjectures.claude.com/c/187",
-    "cluster": "RNA Splicing & Processing",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 4,
-    "survives_wc": false,
-    "category": "UNCLASSIFIED",
-    "cost_band": "50k_250k_lab",
-    "tier": "NEEDS_WET_LAB_HARD",
-    "wet_lab": "Yes (Hard / Non-Model)",
-    "diy": "Specialized Lab Only",
-    "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Some RNA-seq reads from a predicted surface-protein gene continue into an exon that, in related strains, lies over a megabase from the gene.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 151
-  },
-  {
-    "id": 192,
-    "title": "A ciliate LINE reverse transcriptase may assemble from two protein halves encoded by separately inserting elements",
-    "url": "https://conjectures.claude.com/c/192",
-    "cluster": "Mobile DNA & Gene Editors",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 4,
-    "survives_wc": false,
-    "category": "UNCLASSIFIED",
-    "cost_band": "50k_250k_lab",
-    "tier": "NEEDS_WET_LAB_HARD",
-    "wet_lab": "Yes (Hard / Non-Model)",
-    "diy": "Specialized Lab Only",
-    "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Two short DNA elements each encode half of the enzyme and show signs of having inserted separately into the germline genome.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 152
-  },
-  {
-    "id": 193,
-    "title": "A few genes in some *Bacteroidota* may use the stop codon UGA to encode glycine",
-    "url": "https://conjectures.claude.com/c/193",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 4,
-    "survives_wc": false,
-    "category": "UNCLASSIFIED",
-    "cost_band": "50k_250k_lab",
-    "tier": "NEEDS_WET_LAB_HARD",
-    "wet_lab": "Yes (Hard / Non-Model)",
-    "diy": "Specialized Lab Only",
-    "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In these bacteria, genes with many in-frame UGA codons often lie beside the gene for a predicted glycine tRNA that could read those codons.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 153
+    "stack_rank": 156
   },
   {
     "id": 204,
@@ -4925,7 +5021,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 154
+    "stack_rank": 157
   },
   {
     "id": 219,
@@ -4957,7 +5053,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 155
+    "stack_rank": 158
   },
   {
     "id": 222,
@@ -4989,7 +5085,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 156
+    "stack_rank": 159
   },
   {
     "id": 256,
@@ -5021,7 +5117,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 157
+    "stack_rank": 160
   },
   {
     "id": 261,
@@ -5053,7 +5149,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 158
+    "stack_rank": 161
   },
   {
     "id": 262,
@@ -5085,7 +5181,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 159
+    "stack_rank": 162
   },
   {
     "id": 15,
@@ -5117,7 +5213,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 160
+    "stack_rank": 163
   },
   {
     "id": 46,
@@ -5149,7 +5245,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 161
+    "stack_rank": 164
   },
   {
     "id": 63,
@@ -5181,7 +5277,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 162
+    "stack_rank": 165
   },
   {
     "id": 70,
@@ -5213,7 +5309,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 163
+    "stack_rank": 166
   },
   {
     "id": 76,
@@ -5245,7 +5341,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 164
+    "stack_rank": 167
   },
   {
     "id": 77,
@@ -5277,7 +5373,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 165
+    "stack_rank": 168
   },
   {
     "id": 87,
@@ -5309,7 +5405,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 166
+    "stack_rank": 169
   },
   {
     "id": 94,
@@ -5341,7 +5437,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 167
+    "stack_rank": 170
   },
   {
     "id": 120,
@@ -5373,7 +5469,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 168
+    "stack_rank": 171
   },
   {
     "id": 133,
@@ -5405,7 +5501,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 169
+    "stack_rank": 172
   },
   {
     "id": 134,
@@ -5437,167 +5533,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 170
-  },
-  {
-    "id": 178,
-    "title": "Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences",
-    "url": "https://conjectures.claude.com/c/178",
-    "cluster": "Genome Rearrangement",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "EMSA or DNA footprinting of purified RhuM or ORF6N protein against wild-type versus palindrome-mutated (synonymous) target DNA",
-    "why_care": "Even if true, it is a genomic-pattern finding about self-encoded binding sites in bacterial and archaeal regulator families (RhuM, ORF6N, YhcG), mostly of phage and plasmid origin. It would be a modest, mobile-element-specific evolutionary insight, with no clear route to a tool, a therapy, or a general biological rule, and the evidence is still correlational, with the authors conceding the palindrome could act as an RNA hairpin or a peptide-coevolution artifact.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Most RhuM, ORF6N and YhcG genes contain such a palindrome, and some of its bases change together with protein residues that may contact them.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 171
-  },
-  {
-    "id": 180,
-    "title": "The threonine codon ACA may encode the noncanonical amino acid cysteate in some peat bacteria",
-    "url": "https://conjectures.claude.com/c/180",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Re-search public spectra with oxidized cysteine/cysteic acid controls, then synthesize the peptide and compare MS/MS fragmentation",
-    "why_care": "It would be a striking new genetic-code variant (a third noncanonical amino acid, and a common one) in uncultured peat bacteria, but the evidence is one ambiguous mass match (oxidized cysteine is isobaric), and even if true it is a natural-history finding that does not obviously give a reusable tool, a general rule, or human/medical relevance.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: These bacteria were predicted to read ACA as aspartate, but mass spectra from one bog show the mass of cysteate at one ACA-encoded position.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 172
-  },
-  {
-    "id": 186,
-    "title": "Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments",
-    "url": "https://conjectures.claude.com/c/186",
-    "cluster": "RNA Splicing & Processing",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Knock out DUF6590 in Fusarium and test by RT-PCR or RNase R-treated RNA-seq whether AU|ACGUU circle junctions disappear",
-    "why_care": "It would be a new RNA-cleavage motif and a possible MazF-like nuclease in a few filamentous molds, with circular RNAs as the by-product. It is a niche fungal finding. Nothing in it points to a general rule, a reusable tool, or human disease, and the evidence is mostly junction reads that could be sample-handling artifacts.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: RNA-seq of four molds shows hundreds of circular RNA junctions at one bond of the motif AUACGUU, but almost none at nearby control sites.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
     "stack_rank": 173
-  },
-  {
-    "id": 191,
-    "title": "Some inovirus-like phages may use their own tRNA to read a serine codon as glycine",
-    "url": "https://conjectures.claude.com/c/191",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Express the phage tRNA in E. coli with a UCG-containing reporter and check by mass spec whether glycine is inserted",
-    "why_care": "It is a codon-reassignment oddity in uncultured phages, inferred from metagenome alignments and a tRNA gene's sequence, and it has no clear link to a general biological rule, a usable tool or clinical medicine. A phage tRNA that makes a bacterium read UCG as glycine could in principle become a sense-codon recoding tool, but that is speculative and the tRNA's decoding has never been measured.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: A virus and its bacterial host could translate the same codon into different amino acids.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 174
-  },
-  {
-    "id": 198,
-    "title": "Three genes controlling recombination hot spots in the fungus *Neurospora* may encode relatives of homing endonucleases",
-    "url": "https://conjectures.claude.com/c/198",
-    "cluster": "Mobile DNA & Gene Editors",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Purified REC-2 (or candidate) in vitro DNA cleavage assay on a known hot-spot sequence, plus catalytic-residue mutants",
-    "why_care": "Even if true, it explains how three recombination-hotspot genes in one fungus work (a homing-endonuclease-like protein that both picks and cuts a site), which is a niche natural-history result with no clear human, medical or reusable-tool payoff. The only general hook is a rule that selfish-gene relatives steer recombination, and that rests on map-interval coincidence, predicted GIY-YIG folds and an unproven cutting activity.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Two homologs of *rec-2*, a gene that controls recombination hot spots, lie within the approximate map intervals of the uncloned genes *rec-1* and *rec-3*.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 175
   },
   {
     "id": 200,
@@ -5629,7 +5565,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 176
+    "stack_rank": 174
   },
   {
     "id": 201,
@@ -5661,7 +5597,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 177
+    "stack_rank": 175
   },
   {
     "id": 202,
@@ -5693,7 +5629,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 178
+    "stack_rank": 176
   },
   {
     "id": 212,
@@ -5725,7 +5661,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 179
+    "stack_rank": 177
   },
   {
     "id": 213,
@@ -5757,7 +5693,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 180
+    "stack_rank": 178
   },
   {
     "id": 223,
@@ -5789,7 +5725,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 181
+    "stack_rank": 179
   },
   {
     "id": 225,
@@ -5821,7 +5757,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 182
+    "stack_rank": 180
   },
   {
     "id": 226,
@@ -5853,7 +5789,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 183
+    "stack_rank": 181
   },
   {
     "id": 234,
@@ -5885,7 +5821,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 184
+    "stack_rank": 182
   },
   {
     "id": 239,
@@ -5917,7 +5853,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 185
+    "stack_rank": 183
   },
   {
     "id": 247,
@@ -5949,7 +5885,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 186
+    "stack_rank": 184
   },
   {
     "id": 257,
@@ -5981,7 +5917,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 187
+    "stack_rank": 185
   },
   {
     "id": 260,
@@ -6013,7 +5949,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 188
+    "stack_rank": 186
   },
   {
     "id": 265,
@@ -6045,7 +5981,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 189
+    "stack_rank": 187
   },
   {
     "id": 269,
@@ -6077,7 +6013,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 190
+    "stack_rank": 188
   },
   {
     "id": 278,
@@ -6109,7 +6045,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 191
+    "stack_rank": 189
   },
   {
     "id": 280,
@@ -6141,7 +6077,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 192
+    "stack_rank": 190
   },
   {
     "id": 282,
@@ -6173,7 +6109,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 193
+    "stack_rank": 191
   },
   {
     "id": 284,
@@ -6205,7 +6141,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 194
+    "stack_rank": 192
   },
   {
     "id": 286,
@@ -6237,7 +6173,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 195
+    "stack_rank": 193
   },
   {
     "id": 289,
@@ -6269,7 +6205,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 196
+    "stack_rank": 194
   },
   {
     "id": 301,
@@ -6301,7 +6237,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 197
+    "stack_rank": 195
   },
   {
     "id": 303,
@@ -6333,7 +6269,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 198
+    "stack_rank": 196
   },
   {
     "id": 305,
@@ -6365,7 +6301,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 199
+    "stack_rank": 197
   },
   {
     "id": 306,
@@ -6397,7 +6333,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 200
+    "stack_rank": 198
   },
   {
     "id": 307,
@@ -6429,7 +6365,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 201
+    "stack_rank": 199
   },
   {
     "id": 308,
@@ -6461,7 +6397,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 202
+    "stack_rank": 200
   },
   {
     "id": 310,
@@ -6493,7 +6429,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 203
+    "stack_rank": 201
   },
   {
     "id": 315,
@@ -6525,7 +6461,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 204
+    "stack_rank": 202
   },
   {
     "id": 316,
@@ -6557,7 +6493,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 205
+    "stack_rank": 203
   },
   {
     "id": 317,
@@ -6589,7 +6525,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 206
+    "stack_rank": 204
   },
   {
     "id": 318,
@@ -6621,7 +6557,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 207
+    "stack_rank": 205
   },
   {
     "id": 319,
@@ -6653,7 +6589,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 208
+    "stack_rank": 206
   },
   {
     "id": 320,
@@ -6685,7 +6621,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 209
+    "stack_rank": 207
   },
   {
     "id": 322,
@@ -6717,7 +6653,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 210
+    "stack_rank": 208
   },
   {
     "id": 324,
@@ -6749,7 +6685,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 211
+    "stack_rank": 209
   },
   {
     "id": 97,
@@ -6781,7 +6717,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 212
+    "stack_rank": 210
   },
   {
     "id": 6,
@@ -6813,7 +6749,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 213
+    "stack_rank": 211
   },
   {
     "id": 12,
@@ -6845,7 +6781,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 214
+    "stack_rank": 212
   },
   {
     "id": 23,
@@ -6877,7 +6813,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 215
+    "stack_rank": 213
   },
   {
     "id": 37,
@@ -6909,7 +6845,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 216
+    "stack_rank": 214
   },
   {
     "id": 44,
@@ -6941,7 +6877,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 217
+    "stack_rank": 215
   },
   {
     "id": 45,
@@ -6973,7 +6909,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 218
+    "stack_rank": 216
   },
   {
     "id": 58,
@@ -7005,7 +6941,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 219
+    "stack_rank": 217
   },
   {
     "id": 108,
@@ -7037,7 +6973,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 220
+    "stack_rank": 218
   },
   {
     "id": 131,
@@ -7069,7 +7005,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 221
+    "stack_rank": 219
   },
   {
     "id": 137,
@@ -7101,7 +7037,39 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 222
+    "stack_rank": 220
+  },
+  {
+    "id": 174,
+    "title": "Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae",
+    "url": "https://conjectures.claude.com/c/174",
+    "cluster": "Genome Rearrangement",
+    "verdict": "OVERSTATED_REVISED",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "50k_250k_lab",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Re-check the disrupted-gene reads against DNA and long reads to see whether intact copies exist, then express the fusion protein in vitro or in a heterologous host and test for G-to-C conversion",
+    "why_care": "If true, it would show that a pseudouridine synthase can rewrite G to C in RNA, which is a new kind of RNA-editing chemistry. But the evidence is two reciprocal sites in one pair of near-identical dinoflagellate lines. Editing persisted in 68 of 69 apparent disruptions, and other mutations or a rival enzyme could explain the pattern. As it stands this is trivia about one obscure algal lineage, and it only matters if a G-to-C editor is shown to work outside that lineage.",
+    "weakness": "",
+    "takeaway": "Chloroplast RNA from cultured Cladocopium showed G at psbA 674 and C at petB 480, while the coral sample showed the reverse.",
+    "rank_score": 4.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 221
   },
   {
     "id": 176,
@@ -7133,7 +7101,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 223
+    "stack_rank": 222
   },
   {
     "id": 183,
@@ -7165,7 +7133,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 224
+    "stack_rank": 223
   },
   {
     "id": 218,
@@ -7197,7 +7165,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 225
+    "stack_rank": 224
   },
   {
     "id": 238,
@@ -7229,7 +7197,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 226
+    "stack_rank": 225
   },
   {
     "id": 243,
@@ -7261,7 +7229,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 227
+    "stack_rank": 226
   },
   {
     "id": 272,
@@ -7293,7 +7261,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 228
+    "stack_rank": 227
   },
   {
     "id": 283,
@@ -7325,7 +7293,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 229
+    "stack_rank": 228
   },
   {
     "id": 300,
@@ -7357,71 +7325,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 230
-  },
-  {
-    "id": 174,
-    "title": "Pseudouridine synthase fusion proteins may mediate site-specific G-to-C editing of chloroplast mRNAs in coral algae",
-    "url": "https://conjectures.claude.com/c/174",
-    "cluster": "Genome Rearrangement",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "50k_250k_lab",
-    "tier": "NEEDS_WET_LAB_HARD",
-    "wet_lab": "Yes (Hard / Non-Model)",
-    "diy": "Specialized Lab Only",
-    "cheapest_test": "Re-check the disrupted-gene reads against DNA and long reads to see whether intact copies exist, then express the fusion protein in vitro or in a heterologous host and test for G-to-C conversion",
-    "why_care": "If true, it would show that a pseudouridine synthase can rewrite G to C in RNA, which is a new kind of RNA-editing chemistry. But the evidence is two reciprocal sites in one pair of near-identical dinoflagellate lines. Editing persisted in 68 of 69 apparent disruptions, and other mutations or a rival enzyme could explain the pattern. As it stands this is trivia about one obscure algal lineage, and it only matters if a G-to-C editor is shown to work outside that lineage.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: RNA-seq reads from two near-identical Cladocopium lines link disruptions in different helical-repeat fusion genes to the reciprocal loss of G-to-C edits in psbA and petB.",
-    "rank_score": 3.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 231
-  },
-  {
-    "id": 199,
-    "title": "Some archaea with extremely small genomes may translate the glutamine codon CAG mainly as glutamate",
-    "url": "https://conjectures.claude.com/c/199",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": ">250k_hard",
-    "tier": "NEEDS_WET_LAB_HARD",
-    "wet_lab": "Yes (Hard / Non-Model)",
-    "diy": "Specialized Lab Only",
-    "cheapest_test": "Mass-spec or ribosome-profiling proteomics of a Sukunaarchaeum-lineage sample, or an in vitro translation check of the G1:C72 tRNA(CUG), to see whether CAG gives Glu",
-    "why_care": "A possible CAG-to-glutamate reassignment in an uncultured, ultra-reduced archaeal lineage is natural-history trivia unless confirmed. Even then it is one more odd code variant, with no clear human, medical or tool payoff. The hint that skipping one tRNA-modification step can change the code is mildly interesting, but it has no practical use yet.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In these small-genome archaea, CAG favors sites where homologous proteins conserve glutamate, whereas its usual synonym, CAA, favors sites where they conserve glutamine.",
-    "rank_score": 3.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 232
+    "stack_rank": 229
   },
   {
     "id": 207,
@@ -7453,7 +7357,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 233
+    "stack_rank": 230
   },
   {
     "id": 217,
@@ -7485,7 +7389,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 234
+    "stack_rank": 231
   },
   {
     "id": 221,
@@ -7517,7 +7421,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 235
+    "stack_rank": 232
   },
   {
     "id": 230,
@@ -7549,7 +7453,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 236
+    "stack_rank": 233
   },
   {
     "id": 231,
@@ -7581,7 +7485,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 237
+    "stack_rank": 234
   },
   {
     "id": 245,
@@ -7613,7 +7517,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 238
+    "stack_rank": 235
   },
   {
     "id": 246,
@@ -7645,7 +7549,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 239
+    "stack_rank": 236
   },
   {
     "id": 255,
@@ -7677,7 +7581,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 240
+    "stack_rank": 237
   },
   {
     "id": 258,
@@ -7709,7 +7613,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 241
+    "stack_rank": 238
   },
   {
     "id": 271,
@@ -7741,7 +7645,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 242
+    "stack_rank": 239
   },
   {
     "id": 274,
@@ -7773,7 +7677,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 243
+    "stack_rank": 240
   },
   {
     "id": 275,
@@ -7805,7 +7709,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 244
+    "stack_rank": 241
   },
   {
     "id": 276,
@@ -7837,7 +7741,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 245
+    "stack_rank": 242
   },
   {
     "id": 288,
@@ -7869,7 +7773,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 246
+    "stack_rank": 243
   },
   {
     "id": 311,
@@ -7901,7 +7805,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 247
+    "stack_rank": 244
   },
   {
     "id": 313,
@@ -7933,7 +7837,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 248
+    "stack_rank": 245
   },
   {
     "id": 314,
@@ -7965,7 +7869,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 249
+    "stack_rank": 246
   },
   {
     "id": 4,
@@ -7997,7 +7901,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 250
+    "stack_rank": 247
   },
   {
     "id": 21,
@@ -8029,7 +7933,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 251
+    "stack_rank": 248
   },
   {
     "id": 27,
@@ -8061,7 +7965,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 252
+    "stack_rank": 249
   },
   {
     "id": 51,
@@ -8093,7 +7997,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 253
+    "stack_rank": 250
   },
   {
     "id": 53,
@@ -8125,7 +8029,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 254
+    "stack_rank": 251
   },
   {
     "id": 56,
@@ -8157,7 +8061,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 255
+    "stack_rank": 252
   },
   {
     "id": 59,
@@ -8189,7 +8093,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 256
+    "stack_rank": 253
   },
   {
     "id": 67,
@@ -8221,7 +8125,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 257
+    "stack_rank": 254
   },
   {
     "id": 68,
@@ -8253,7 +8157,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 258
+    "stack_rank": 255
   },
   {
     "id": 72,
@@ -8285,7 +8189,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 259
+    "stack_rank": 256
   },
   {
     "id": 84,
@@ -8317,7 +8221,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 260
+    "stack_rank": 257
   },
   {
     "id": 93,
@@ -8349,7 +8253,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 261
+    "stack_rank": 258
   },
   {
     "id": 110,
@@ -8381,7 +8285,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 262
+    "stack_rank": 259
   },
   {
     "id": 118,
@@ -8413,7 +8317,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 263
+    "stack_rank": 260
   },
   {
     "id": 123,
@@ -8445,7 +8349,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 264
+    "stack_rank": 261
   },
   {
     "id": 126,
@@ -8477,7 +8381,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 265
+    "stack_rank": 262
   },
   {
     "id": 128,
@@ -8509,7 +8413,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 266
+    "stack_rank": 263
   },
   {
     "id": 142,
@@ -8541,7 +8445,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 267
+    "stack_rank": 264
   },
   {
     "id": 150,
@@ -8573,7 +8477,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 268
+    "stack_rank": 265
   },
   {
     "id": 172,
@@ -8605,7 +8509,71 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 269
+    "stack_rank": 266
+  },
+  {
+    "id": 178,
+    "title": "Thousands of bacterial and archaeal proteins may bind DNA palindromes within their own coding sequences",
+    "url": "https://conjectures.claude.com/c/178",
+    "cluster": "Genome Rearrangement",
+    "verdict": "UNCHECKABLE_DATA_MISSING",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "EMSA or DNA footprinting of purified RhuM or ORF6N protein against wild-type versus palindrome-mutated (synonymous) target DNA",
+    "why_care": "Even if true, it is a genomic-pattern finding about self-encoded binding sites in bacterial and archaeal regulator families (RhuM, ORF6N, YhcG), mostly of phage and plasmid origin. It would be a modest, mobile-element-specific evolutionary insight, with no clear route to a tool, a therapy, or a general biological rule, and the evidence is still correlational, with the authors conceding the palindrome could act as an RNA hairpin or a peptide-coevolution artifact.",
+    "weakness": "",
+    "takeaway": "One predicted bacterial RhuM gene contains a 27-base DNA palindrome, but missing survey records prevent verification of the pattern across thousands of genes.",
+    "rank_score": 3.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 267
+  },
+  {
+    "id": 181,
+    "title": "A ciliate may have turned an aerobic bacterium into an organelle using an N-terminal targeting sequence",
+    "url": "https://conjectures.claude.com/c/181",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "UNCHECKABLE_DATA_MISSING",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "<10k_computational",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Reanalyze the existing metagenomes and metatranscriptomes for the tag's targeting (mitochondrial vs bacterial) and for host-symbiont physical linkage, such as Hi-C or single-cell data from ciliate-enriched samples",
+    "why_care": "If real, it would be a second, recent case of a host turning a bacterium into an organelle through a protein-targeting tag, which is a neat evolutionary snapshot. But the evidence is only co-occurrence in metagenomes (the bacterium was never seen inside the ciliate, and the tag may target mitochondria instead). It is one uncultured ciliate and one unnamed bacterium, with no general rule and no usable tool or medical angle for a non-specialist.",
+    "weakness": "",
+    "takeaway": "Reviewers could not identify the Black Sea bacterial genome and tagged ciliate genes needed to verify the reported enzyme match.",
+    "rank_score": 3.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 268
   },
   {
     "id": 189,
@@ -8628,6 +8596,38 @@
     "takeaway": "We could not re-check Anthropic's family-wide count for Conjecture 189 (67 of 72 inserts open in the gene's frame) because the v3 data release we archived has no per-locus table, and our own single candidate from environmental RNA reads fits the frame but does not test the claim, since about 75% of shuffles of its 30-base spacer alone also avoid stop codons, and Anthropic's page already says translation is an inference.",
     "rank_score": 3.0,
     "pre_reg_bucket": "D",
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 269
+  },
+  {
+    "id": 191,
+    "title": "Some inovirus-like phages may use their own tRNA to read a serine codon as glycine",
+    "url": "https://conjectures.claude.com/c/191",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "UNCHECKABLE_DATA_MISSING",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Express the phage tRNA in E. coli with a UCG-containing reporter and check by mass spec whether glycine is inserted",
+    "why_care": "It is a codon-reassignment oddity in uncultured phages, inferred from metagenome alignments and a tRNA gene's sequence, and it has no clear link to a general biological rule, a usable tool or clinical medicine. A phage tRNA that makes a bacterium read UCG as glycine could in principle become a sense-codon recoding tool, but that is speculative and the tRNA's decoding has never been measured.",
+    "weakness": "",
+    "takeaway": "Missing candidate sequences and alignments prevented an independent check of whether all 97 reported UCG codons match glycine in related coat proteins.",
+    "rank_score": 3.0,
+    "pre_reg_bucket": null,
     "deep_audited": false,
     "cro_cost_usd": null,
     "full_lab_usd": null,
