@@ -130,7 +130,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "In a strict analysis of seawater RNA, 31 of 34 UAG sites where the alignment favored skipping the next nucleotide matched alanine in Amoebophrya proteins.",
     "rank_score": 12.0,
@@ -153,7 +153,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "RNA reads support rare RPL27 splice junctions in Chromosphaera and a fungus, with weaker evidence in a social amoeba.",
     "rank_score": 12.0,
@@ -176,7 +176,7 @@
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "RNA reads from two lactobacillus species repeatedly showed end-to-start junctions downstream of candidate group I ribozymes.",
     "rank_score": 12.0,
@@ -429,7 +429,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "In one Breviolum repeat family, stepping back one base at each of 102 internal stop codons recovers a 1,581-residue reading frame with a reverse-transcriptase-like domain, and 69% of variable sites fall at third codon positions versus 32% in the standard frame, but no experiment yet shows that ribosomes read it this way.",
     "rank_score": 11.0,
@@ -544,7 +544,7 @@
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "More than 50 years after Ebg was first reported, Anthropic's Conjecture #32 has one unreplicated experiment showing purified Ebg cleaving Gal-Hyl at 10 mM, a limit Anthropic's own page states, so whether E. coli uses this collagen sugar in nature remains open.",
     "rank_score": 11.0,
@@ -590,7 +590,7 @@
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "In one paddle worm's RNA, the same short 'export tag' sequence was found stitched onto three different genes that sit on other chromosomes, in 210 separate reads and again in 57 fresh ones.",
     "rank_score": 10.0,
@@ -636,7 +636,7 @@
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Our recheck of Claude Conjecture #291 found 198 internal TAG codons in protein alignments across four gut Clostridia assemblies (0 TAA, 1 TGA), with glutamate the aligned residue at 67 of the 100 sites where our reference proteins agree, which is consistent with the conjecture as hedged; whether these bacteria lack functional RF1 and insert glutamate at UAG is still untested.",
     "rank_score": 10.0,
@@ -713,6 +713,29 @@
     "stack_rank": 31
   },
   {
+    "id": 146,
+    "title": "The sole DNA polymerase \u03b4 gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA",
+    "url": "https://conjectures.claude.com/c/146",
+    "cluster": "RNA Splicing & Processing",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 5,
+    "survives_wc": true,
+    "category": "FUNDAMENTAL_RULE",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Pulsed-field gel with in-gel DNA linearisation and POL3 Southern blot",
+    "why_care": "It survives as solid specialty biology, because a eukaryote keeping its only copy of an essential replication gene on virus-plasmid-linked DNA outside its chromosomes would be a real exception to genome organisation that a fungal genomics lab could test fairly directly with long reads, pulsed-field gels and FISH, but the biotech payoff is borrowed hype and few labs outside the field would drop their work for one obscure soil fungus.",
+    "weakness": "The DNA could still be a chromosomal tandem array or an unusual extra chromosome, since the key Hi-C signal rests on 35 chromosome contacts mostly from one library, is inconclusive in other lineages, and even the mitochondrial control (0.18) misses the 0.15 cutoff.",
+    "takeaway": "Each genome assembly revealed only one distinct full-length POL3 sequence, and in strain NRRL 28638 it was several times as abundant as control genes.",
+    "rank_score": 10.0,
+    "pre_reg_bucket": null,
+    "stack_rank": 32
+  },
+  {
     "id": 10,
     "title": "Some soil protists may recode their mitochondrial RNA from U to G at hundreds of sites",
     "url": "https://conjectures.claude.com/c/10",
@@ -733,7 +756,7 @@
     "takeaway": "The claim says 386 of 387 RNA-versus-DNA differences are the same letter swap, but our check read only about 1.5% of the DNA and found 6 such swaps among 186 differences in other organisms, so the claim itself is still untested.",
     "rank_score": 9.5,
     "pre_reg_bucket": "D",
-    "stack_rank": 32
+    "stack_rank": 33
   },
   {
     "id": 40,
@@ -756,7 +779,7 @@
     "takeaway": "In our own targeted panel for Conjecture 40, 46 of 63 stop/sense codon comparisons had both RNA forms supported by primary alignments with MAPQ >=20 and 12 also had two or more sequencing spots per form (22 of 42 in the one run we sampled at double depth), which shows where both forms occur but does not test editing, and the release has no read IDs or locus table, so we could not reproduce the published 262 vs 4 switch count.",
     "rank_score": 9.5,
     "pre_reg_bucket": "B",
-    "stack_rank": 33
+    "stack_rank": 34
   },
   {
     "id": 166,
@@ -779,7 +802,7 @@
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Neighboring caspase and gasdermin genes may give most mosses an inflammasome-like module for a cell death pathway thought to be absent from plants.",
     "rank_score": 9.5,
     "pre_reg_bucket": null,
-    "stack_rank": 34
+    "stack_rank": 35
   },
   {
     "id": 232,
@@ -802,7 +825,7 @@
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: About 180 peanut genes are methylated on roughly half their DNA molecules, and dozens of them are paternally expressed in leaves of one wild-species hybrid.",
     "rank_score": 9.5,
     "pre_reg_bucket": null,
-    "stack_rank": 35
+    "stack_rank": 36
   },
   {
     "id": 235,
@@ -825,7 +848,7 @@
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Nearly all eukaryotes have this leading-strand polymerase, but no endogenous *POLE1* was found in any of 96 genomes from dust mites and their acariform relatives.",
     "rank_score": 9.5,
     "pre_reg_bucket": null,
-    "stack_rank": 36
+    "stack_rank": 37
   },
   {
     "id": 34,
@@ -848,7 +871,7 @@
     "takeaway": "In the Phyllidia flava assembly GCA_964266695.1, two predicted intein inserts in Polinton-like polymerase genes differ at 1 of 83 fourfold-degenerate sites while the flanking polymerase sequence differs at 52 of 163, and the insert is below half the flank divergence in all 97 pairs we selected, which reproduces the sequence pattern behind Anthropic's 'may move' claim in one species; as Anthropic's page says, ordinary recombination could also explain it, and we did not test homing, transfer direction or the splicing assays.",
     "rank_score": 9.5,
     "pre_reg_bucket": "A",
-    "stack_rank": 37
+    "stack_rank": 38
   },
   {
     "id": 136,
@@ -866,12 +889,12 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Spectra from all six Cellulophaga cultures showed a mass shift consistent with iodination at tryptophan 91 in the SusD protein.",
     "rank_score": 9.0,
     "pre_reg_bucket": null,
-    "stack_rank": 38
+    "stack_rank": 39
   },
   {
     "id": 20,
@@ -894,7 +917,7 @@
     "takeaway": "We could not check the claim because the list of 41 sites was never published, and the only 2 protein fragments our own search found that seemed to read through a stop signal turned out to be ordinary pieces of two very common proteins.",
     "rank_score": 9.0,
     "pre_reg_bucket": "B",
-    "stack_rank": 39
+    "stack_rank": 40
   },
   {
     "id": 92,
@@ -912,12 +935,12 @@
     "wet_lab": "Yes (Standard Bench)",
     "diy": "Standard Bench Lab",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Public data we rechecked show one-codon exons spliced into RNA next to a HET domain in two fungi (two identical 35-base reads spanning a 27-base, six-exon cassette in Neurospora crassa, and one Fusarium vanettenii long cDNA read joining 16 three-base exons in frame with a HET reading frame), and two Sclerotinia sclerotiorum assemblies differ by 22 repeat units inside a candidate array beside HET, but no data we have show such an array varying between strains and reaching the protein at the same locus, which the conjecture itself leaves open.",
     "rank_score": 9.0,
     "pre_reg_bucket": "C",
-    "stack_rank": 40
+    "stack_rank": 41
   },
   {
     "id": 7,
@@ -940,7 +963,7 @@
     "takeaway": "We reproduced the flagship example of Claude Conjecture 7 from public data: a 2,180-bp block inside a CRISPR-like array in a deadwood metagenome matches a second contig exactly and contains two complete predicted genes in both copies; we checked only this one locus, so we did not test where the DNA came from, how it got there, or how common this is.",
     "rank_score": 9.0,
     "pre_reg_bucket": "A",
-    "stack_rank": 41
+    "stack_rank": 42
   },
   {
     "id": 33,
@@ -963,7 +986,7 @@
     "takeaway": "Computationally, our translated search with bacterial Eco29kI matched all three coral loci that Anthropic reports as cutting DNA, a sequence-similarity result on a preselected panel; experimentally, the cleavage evidence is Anthropic's own unpurified cell-free assays with active-site-mutant controls, which Anthropic itself says do not rule out a contaminating nuclease and which we did not test.",
     "rank_score": 9.0,
     "pre_reg_bucket": "A",
-    "stack_rank": 42
+    "stack_rank": 43
   },
   {
     "id": 35,
@@ -986,7 +1009,7 @@
     "takeaway": "Sponges and corals both carry all seven genes for making the amino acid histidine, and 34 of 40 gene-interruption spots in the coral copies sit at exactly the same place in sponge copies, which points to a shared ancestor that already had the genes.",
     "rank_score": 9.0,
     "pre_reg_bucket": "C",
-    "stack_rank": 43
+    "stack_rank": 44
   },
   {
     "id": 115,
@@ -1009,7 +1032,7 @@
     "takeaway": "In two Ectocarpus genomes we rechecked, apparent exon-swap breakpoints are about 8 times denser at the intronic palindrome than 32\u201360 nucleotides away, supporting the proposed sequence pattern, but we could not test whether the swaps are inherited.",
     "rank_score": 9.0,
     "pre_reg_bucket": null,
-    "stack_rank": 44
+    "stack_rank": 45
   },
   {
     "id": 296,
@@ -1032,7 +1055,7 @@
     "takeaway": "In a copepod, a comb jelly and a sea squirt, our independent recount confirms the pattern behind Claude Conjecture #296: of gene pairs sharing a starfish chromosome, 11% still share a copepod chromosome when both genes lack every scorable ancient intron site, against 43% when both keep at least one; whether RNA copies replaced the original genes is untested here and is presented by Anthropic as a hypothesis.",
     "rank_score": 9.0,
     "pre_reg_bucket": "A",
-    "stack_rank": 45
+    "stack_rank": 46
   },
   {
     "id": 157,
@@ -1055,7 +1078,7 @@
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In infected walnut fruit, about a tenth of host mRNA molecules acquire clustered C-to-U changes within 72 hours, whereas plastid and fungal RNA are spared.",
     "rank_score": 8.5,
     "pre_reg_bucket": null,
-    "stack_rank": 46
+    "stack_rank": 47
   },
   {
     "id": 75,
@@ -1076,29 +1099,6 @@
     "why_care": "It narrowly survives because an animal that reshuffles megabase chromosome segments between its body and its possible germ cells, rather than just deleting DNA as lampreys and ascarid nematodes do, would be a new exception to a basic genome rule, but with no known mechanism, function or relevance beyond placozoans, only a few specialist labs would rush to test it.",
     "weakness": "No single read or molecule spans a complete new junction, and the haploid cells are not proven to be germ cells, so selective cell death, mismapping or a few animals with rearranged chromosomes could still explain much of the signal.",
     "takeaway": "Whole-animal DNA reads support all four reference junctions and a subset of single-cell RNA data is consistent with haploid-enriched cells, but the different haploid chromosome order itself could not be independently checked.",
-    "rank_score": 8.5,
-    "pre_reg_bucket": null,
-    "stack_rank": 47
-  },
-  {
-    "id": 146,
-    "title": "The sole DNA polymerase \u03b4 gene of *Conidiobolus coronatus* may reside on extrachromosomal DNA",
-    "url": "https://conjectures.claude.com/c/146",
-    "cluster": "RNA Splicing & Processing",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 5,
-    "survives_wc": true,
-    "category": "FUNDAMENTAL_RULE",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Pulsed-field gel with in-gel DNA linearisation and POL3 Southern blot",
-    "why_care": "It survives as solid specialty biology, because a eukaryote keeping its only copy of an essential replication gene on virus-plasmid-linked DNA outside its chromosomes would be a real exception to genome organisation that a fungal genomics lab could test fairly directly with long reads, pulsed-field gels and FISH, but the biotech payoff is borrowed hype and few labs outside the field would drop their work for one obscure soil fungus.",
-    "weakness": "The DNA could still be a chromosomal tandem array or an unusual extra chromosome, since the key Hi-C signal rests on 35 chromosome contacts mostly from one library, is inconclusive in other lineages, and even the mitochondrial control (0.18) misses the 0.15 cutoff.",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In two genome assemblies, *POL3* and 80 other intron-free cellular genes were detected only on multi-copy DNA that also carries genes from virus-like plasmids.",
     "rank_score": 8.5,
     "pre_reg_bucket": null,
     "stack_rank": 48
@@ -1372,7 +1372,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Four of five candidate leader junctions recurred in additional Philaster cDNA reads, but missing target and control lists prevented testing whether complementary sequences were more common near targets.",
     "rank_score": 8.0,
@@ -1441,7 +1441,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Our re-analysis supports two extra SMC families (SMC7 and SMC8) in the cedar, fern, green alga and chromerid we sampled, the evidence we reviewed does not test whether they form a complex (Anthropic's page says the same), and in Chlamydomonas the two older SMC7 gene models sit 469 bp apart in newer assemblies and are a single gene model in the CC-4532 v6.1 annotation, which matches Anthropic listing them as one SMC7.",
     "rank_score": 8.0,
@@ -2085,7 +2085,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "In RNA-seq from Lokiarchaeum ossiferum enrichments, two preselected coding loci show junctions that skip a short stretch (1,323 of 1,495 informative read pairs at one, 37 of 37 at the other) and that we did not see in a separate DNA sample (0 of 20 and 0 of 27), which fits the splicing Anthropic's Conjecture 69 proposes, but the data we could check don't show that the joins form in living cells, that EndA and RtcB make them, or how many genes are affected.",
     "rank_score": 6.0,
@@ -3304,7 +3304,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Demosponges have repeatedly lost this protein and the noncoding RNA Arisong together, and sponge genomes rarely encode one without the other.",
     "rank_score": 4.5,
@@ -3327,7 +3327,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Long reads place phage capsid genes inside two fungal mitochondrial genomes, and related genes occur in *Moeniiplasma*, a bacterium that lives within other fungi.",
     "rank_score": 4.5,
@@ -3350,7 +3350,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Some RNA-seq reads from a predicted surface-protein gene continue into an exon that, in related strains, lies over a megabase from the gene.",
     "rank_score": 4.5,
@@ -3373,7 +3373,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Two short DNA elements each encode half of the enzyme and show signs of having inserted separately into the germline genome.",
     "rank_score": 4.5,
@@ -3396,7 +3396,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: In these bacteria, genes with many in-frame UGA codons often lie beside the gene for a predicted glycine tRNA that could read those codons.",
     "rank_score": 4.5,
@@ -3419,7 +3419,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Although bacteria lack spliceosomes, some infected fly embryos contain *Wolbachia* RNA that has been spliced like a fly mRNA.",
     "rank_score": 4.5,
@@ -3442,7 +3442,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: The organelle\u2019s rRNA appears modified at the site that RlmH methylates, yet the *rlmH* gene was not found in any of 47 organelle genomes.",
     "rank_score": 4.5,
@@ -3465,7 +3465,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: The inserts break the reading frames of nine genes, including the gene for translation initiation factor IF-1, yet mostly remain unspliced in sampled mRNAs.",
     "rank_score": 4.5,
@@ -3488,7 +3488,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Mealybug species with more mitochondrial frameshift mutations generally have more *T3ef* genes, which encode repeats like those of algal RNA-binding proteins.",
     "rank_score": 4.5,
@@ -3511,7 +3511,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Two marine algae without detectable Argonaute carry hundreds of copies of one snoRNA-like gene, whose hypervariable guides match certain mRNAs more often than chance predicts.",
     "rank_score": 4.5,
@@ -5880,7 +5880,7 @@
     "wet_lab": "Yes (Hard / Non-Model)",
     "diy": "Specialized Lab Only",
     "cheapest_test": "Targeted sequencing or bench validation",
-    "why_care": "Not yet graded by Why-Care pass (safety-stopped or pending).",
+    "why_care": "Not yet graded in significance review (classifier-stopped or pending).",
     "weakness": "",
     "takeaway": "The gene is really there in both reference genomes, but our re-check of four extra offspring found the key DNA word at 6 candidate crossover spots when chance alone predicted about 7, and that check was too noisy to confirm or overturn the original result.",
     "rank_score": 3.0,

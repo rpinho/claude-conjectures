@@ -48,7 +48,7 @@
   <header>
     <div class="kicker"><span>CLAUDE CONJECTURES · INTERACTIVE STACK-RANK EXPLORER</span><span>N = 270 CATALOG</span></div>
     <h1>Which of Anthropic's <span>270 Claude Conjectures</span> are actually worth testing?</h1>
-    <p class="sub">Filter and stack-rank every conjecture by raw-data verification, Opus 5.6 adversarial "why care?" impact, wet-lab requirement, estimated cost, DIY tractability, biological cluster, and Anthropic's live lab status.</p>
+    <p class="sub">Filter and stack-rank every conjecture by raw-data verification, adversarial biological-significance review, wet-lab requirement, estimated cost, DIY tractability, biological cluster, and Anthropic's live lab status.</p>
     <div class="kpis" id="kpis"></div>
   </header>
 
@@ -63,10 +63,10 @@
         <option value="NOT_YET_AUDITED">Queued (Wave 5)</option>
       </select>
     </div>
-    <div><label>Opus 5.6 "Why Care?"</label>
+    <div><label>Significance Review</label>
       <select id="fWhyCare">
         <option value="">All (270)</option>
-        <option value="survivors">Survivors Only (43/247)</option>
+        <option value="survivors">Cleared Significance Bar (43/247)</option>
         <option value="6plus">Impact >= 6/10</option>
       </select>
     </div>
@@ -77,6 +77,7 @@
         <option value="BIOTECH_TOOL">Biotech Tool</option>
         <option value="FUNDAMENTAL_RULE">Fundamental Rule</option>
         <option value="EVOLUTIONARY_CURIOSITY">Evolutionary Curiosity</option>
+        <option value="UNCLASSIFIED">Unclassified (29)</option>
       </select>
     </div>
     <div><label>Wet Lab / DIY</label>
@@ -117,7 +118,7 @@
   <div class="countbar"><span id="showing"></span><span>Independent computational audit · Not wet-lab proof · <a href="https://github.com/rpinho/claude-conjectures">GitHub Repo</a></span></div>
   <div class="list" id="list"></div>
   <footer>
-    <span>Built by Ricardo Pinho, PhD (@rpinho_sci) · Multi-agent raw-data audit + 71 Blue/Red Team court rulings + Opus 5.6 adversarial impact review.</span>
+    <span>Built by Ricardo Pinho, PhD (@rpinho_sci) · Multi-agent raw-data audit + 71 Blue/Red Team court rulings + adversarial significance review.</span>
     <span><a href="data.json">Download data.json</a></span>
   </footer>
 </div>
@@ -174,7 +175,7 @@ function render() {
       </div>
       <div class="badges">
         ${badgeVerdict(r.verdict)}
-        ${r.survives_wc ? '<span class="b b-blue">Opus 5.6 Survivor</span>' : ''}
+        ${r.survives_wc ? '<span class="b b-blue">High-Signal Survivor</span>' : ''}
         ${r.anth_status !== "Open Conjecture" ? `<span class="b b-blue">${r.anth_status}</span>` : ''}
         <span class="b b-gray">${r.cluster}</span>
         <span class="b b-gray">${r.category.replace(/_/g,' ')}</span>
@@ -182,7 +183,7 @@ function render() {
         <span class="b b-gray">DIY: ${r.diy}</span>
       </div>
       <div class="grid2">
-        <div class="field"><b>Why Care? (Opus 5.6 Challenge)</b>${r.why_care || '—'}</div>
+        <div class="field"><b>Why It Matters (Significance Review)</b>${r.why_care || '—'}</div>
         <div class="field"><b>Raw-Data Audit Receipt</b>${r.takeaway || '—'}</div>
         <div class="field"><b>Cheapest Decisive Test</b>${r.cheapest_test} (${r.wet_lab})</div>
         <div class="field"><b>Biggest Weakness / Court</b>${r.weakness ? r.weakness + ' · ' : ''}Court: ${r.court}</div>
@@ -200,7 +201,7 @@ fetch("data.json").then(r => r.json()).then(d => {
   document.getElementById("kpis").innerHTML = `
     <div class="kpi"><div class="num">${audited} / 270</div><div class="lbl">Audited Against Raw Sequencing</div></div>
     <div class="kpi"><div class="num" style="color:var(--green)">${seq}</div><div class="lbl">Sequence-Verified (0 Falsified)</div></div>
-    <div class="kpi"><div class="num" style="color:var(--red)">${surv} / 247</div><div class="lbl">Survive Opus 5.6 "Why Care?" (0 hit 8/10)</div></div>
+    <div class="kpi"><div class="num" style="color:var(--red)">${surv} / 247</div><div class="lbl">Clear Significance Bar (0/48 hit 8/10)</div></div>
     <div class="kpi"><div class="num" style="color:var(--blue)">${inlab} / 22</div><div class="lbl">Anthropic Confirmed (4) & In-Lab (18)</div></div>
   `;
   const clusters = [...new Set(d.map(x => x.cluster))].sort();
