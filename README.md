@@ -1,6 +1,6 @@
 # Claude Conjectures — Independent Raw-Data Verification Leaderboard (100 Audited)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25496958.svg)](https://doi.org/10.5281/zenodo.25496958)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25508590.svg)](https://doi.org/10.5281/zenodo.25508590)
 
 **Are Anthropic's 270 [Claude Conjectures](https://conjectures.claude.com/) real biology or AI hype?**
 
