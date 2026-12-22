@@ -5600,38 +5600,6 @@
     "stack_rank": 175
   },
   {
-    "id": 202,
-    "title": "Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme",
-    "url": "https://conjectures.claude.com/c/202",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "Express a candidate phage tRNA insert in E. coli, run RT-PCR and northern blots for circular insert RNA and rejoined tRNA, then screen host-protein knockouts (e.g. RNase III)",
-    "why_care": "It is a possible extension of protein-based tRNA splicing to phage, but the evidence is thin (exact RNA junctions at 31 of 303 inserts, mostly from one study, with reverse-transcription artifacts not excluded, and no demonstration that the tRNA halves rejoin). Even if true, it adds one more way for a phage to remove a mobile-element insert, and that is natural-history trivia. It points to no general rule, no reusable tool and no human or medical relevance.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: Protein-based tRNA splicing could extend beyond archaea and eukaryotes to the viruses of bacteria.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 176
-  },
-  {
     "id": 212,
     "title": "Maverick viruses integrated in hagfish chromosomes may encode a restriction enzyme that cuts the sequence GTNAC",
     "url": "https://conjectures.claude.com/c/212",
@@ -5661,7 +5629,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 177
+    "stack_rank": 176
   },
   {
     "id": 213,
@@ -5693,7 +5661,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 178
+    "stack_rank": 177
   },
   {
     "id": 223,
@@ -5725,7 +5693,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 179
+    "stack_rank": 178
   },
   {
     "id": 225,
@@ -5757,7 +5725,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 180
+    "stack_rank": 179
   },
   {
     "id": 226,
@@ -5789,7 +5757,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 181
+    "stack_rank": 180
   },
   {
     "id": 234,
@@ -5821,7 +5789,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 182
+    "stack_rank": 181
   },
   {
     "id": 239,
@@ -5853,7 +5821,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 183
+    "stack_rank": 182
   },
   {
     "id": 247,
@@ -5885,7 +5853,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 184
+    "stack_rank": 183
   },
   {
     "id": 257,
@@ -5917,7 +5885,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 185
+    "stack_rank": 184
   },
   {
     "id": 260,
@@ -5949,7 +5917,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 186
+    "stack_rank": 185
   },
   {
     "id": 265,
@@ -5981,7 +5949,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 187
+    "stack_rank": 186
   },
   {
     "id": 269,
@@ -6013,7 +5981,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 188
+    "stack_rank": 187
   },
   {
     "id": 278,
@@ -6045,7 +6013,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 189
+    "stack_rank": 188
   },
   {
     "id": 280,
@@ -6077,7 +6045,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 190
+    "stack_rank": 189
   },
   {
     "id": 282,
@@ -6109,7 +6077,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 191
+    "stack_rank": 190
   },
   {
     "id": 284,
@@ -6141,7 +6109,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 192
+    "stack_rank": 191
   },
   {
     "id": 286,
@@ -6173,7 +6141,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 193
+    "stack_rank": 192
   },
   {
     "id": 289,
@@ -6205,7 +6173,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 194
+    "stack_rank": 193
   },
   {
     "id": 301,
@@ -6237,7 +6205,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 195
+    "stack_rank": 194
   },
   {
     "id": 303,
@@ -6269,7 +6237,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 196
+    "stack_rank": 195
   },
   {
     "id": 305,
@@ -6301,7 +6269,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 197
+    "stack_rank": 196
   },
   {
     "id": 306,
@@ -6333,7 +6301,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 198
+    "stack_rank": 197
   },
   {
     "id": 307,
@@ -6365,7 +6333,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 199
+    "stack_rank": 198
   },
   {
     "id": 308,
@@ -6397,7 +6365,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 200
+    "stack_rank": 199
   },
   {
     "id": 310,
@@ -6429,7 +6397,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 201
+    "stack_rank": 200
   },
   {
     "id": 315,
@@ -6461,7 +6429,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 202
+    "stack_rank": 201
   },
   {
     "id": 316,
@@ -6493,7 +6461,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 203
+    "stack_rank": 202
   },
   {
     "id": 317,
@@ -6525,7 +6493,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 204
+    "stack_rank": 203
   },
   {
     "id": 318,
@@ -6557,7 +6525,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 205
+    "stack_rank": 204
   },
   {
     "id": 319,
@@ -6589,7 +6557,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 206
+    "stack_rank": 205
   },
   {
     "id": 320,
@@ -6621,7 +6589,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 207
+    "stack_rank": 206
   },
   {
     "id": 322,
@@ -6653,7 +6621,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 208
+    "stack_rank": 207
   },
   {
     "id": 324,
@@ -6685,7 +6653,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 209
+    "stack_rank": 208
   },
   {
     "id": 97,
@@ -6717,7 +6685,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 210
+    "stack_rank": 209
   },
   {
     "id": 6,
@@ -6749,7 +6717,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 211
+    "stack_rank": 210
   },
   {
     "id": 12,
@@ -6781,7 +6749,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 212
+    "stack_rank": 211
   },
   {
     "id": 23,
@@ -6813,7 +6781,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 213
+    "stack_rank": 212
   },
   {
     "id": 37,
@@ -6845,7 +6813,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 214
+    "stack_rank": 213
   },
   {
     "id": 44,
@@ -6877,7 +6845,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 215
+    "stack_rank": 214
   },
   {
     "id": 45,
@@ -6909,7 +6877,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 216
+    "stack_rank": 215
   },
   {
     "id": 58,
@@ -6941,7 +6909,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 217
+    "stack_rank": 216
   },
   {
     "id": 108,
@@ -6973,7 +6941,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 218
+    "stack_rank": 217
   },
   {
     "id": 131,
@@ -7005,7 +6973,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 219
+    "stack_rank": 218
   },
   {
     "id": 137,
@@ -7037,7 +7005,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 220
+    "stack_rank": 219
   },
   {
     "id": 174,
@@ -7069,7 +7037,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 221
+    "stack_rank": 220
   },
   {
     "id": 176,
@@ -7101,7 +7069,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 222
+    "stack_rank": 221
   },
   {
     "id": 183,
@@ -7133,7 +7101,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 223
+    "stack_rank": 222
   },
   {
     "id": 218,
@@ -7165,7 +7133,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 224
+    "stack_rank": 223
   },
   {
     "id": 238,
@@ -7197,7 +7165,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 225
+    "stack_rank": 224
   },
   {
     "id": 243,
@@ -7229,7 +7197,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 226
+    "stack_rank": 225
   },
   {
     "id": 272,
@@ -7261,7 +7229,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 227
+    "stack_rank": 226
   },
   {
     "id": 283,
@@ -7293,7 +7261,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 228
+    "stack_rank": 227
   },
   {
     "id": 300,
@@ -7325,7 +7293,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 229
+    "stack_rank": 228
   },
   {
     "id": 207,
@@ -7357,7 +7325,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 230
+    "stack_rank": 229
   },
   {
     "id": 217,
@@ -7389,7 +7357,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 231
+    "stack_rank": 230
   },
   {
     "id": 221,
@@ -7421,7 +7389,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 232
+    "stack_rank": 231
   },
   {
     "id": 230,
@@ -7453,7 +7421,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 233
+    "stack_rank": 232
   },
   {
     "id": 231,
@@ -7485,7 +7453,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 234
+    "stack_rank": 233
   },
   {
     "id": 245,
@@ -7517,7 +7485,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 235
+    "stack_rank": 234
   },
   {
     "id": 246,
@@ -7549,7 +7517,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 236
+    "stack_rank": 235
   },
   {
     "id": 255,
@@ -7581,7 +7549,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 237
+    "stack_rank": 236
   },
   {
     "id": 258,
@@ -7613,7 +7581,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 238
+    "stack_rank": 237
   },
   {
     "id": 271,
@@ -7645,7 +7613,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 239
+    "stack_rank": 238
   },
   {
     "id": 274,
@@ -7677,7 +7645,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 240
+    "stack_rank": 239
   },
   {
     "id": 275,
@@ -7709,7 +7677,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 241
+    "stack_rank": 240
   },
   {
     "id": 276,
@@ -7741,7 +7709,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 242
+    "stack_rank": 241
   },
   {
     "id": 288,
@@ -7773,7 +7741,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 243
+    "stack_rank": 242
   },
   {
     "id": 311,
@@ -7805,7 +7773,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 244
+    "stack_rank": 243
   },
   {
     "id": 313,
@@ -7837,7 +7805,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 245
+    "stack_rank": 244
   },
   {
     "id": 314,
@@ -7869,7 +7837,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 246
+    "stack_rank": 245
   },
   {
     "id": 4,
@@ -7901,7 +7869,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 247
+    "stack_rank": 246
   },
   {
     "id": 21,
@@ -7933,7 +7901,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 248
+    "stack_rank": 247
   },
   {
     "id": 27,
@@ -7965,7 +7933,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 249
+    "stack_rank": 248
   },
   {
     "id": 51,
@@ -7997,7 +7965,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 250
+    "stack_rank": 249
   },
   {
     "id": 53,
@@ -8029,7 +7997,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 251
+    "stack_rank": 250
   },
   {
     "id": 56,
@@ -8061,7 +8029,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 252
+    "stack_rank": 251
   },
   {
     "id": 59,
@@ -8093,7 +8061,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 253
+    "stack_rank": 252
   },
   {
     "id": 67,
@@ -8125,7 +8093,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 254
+    "stack_rank": 253
   },
   {
     "id": 68,
@@ -8157,7 +8125,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 255
+    "stack_rank": 254
   },
   {
     "id": 72,
@@ -8189,7 +8157,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 256
+    "stack_rank": 255
   },
   {
     "id": 84,
@@ -8221,7 +8189,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 257
+    "stack_rank": 256
   },
   {
     "id": 93,
@@ -8253,7 +8221,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 258
+    "stack_rank": 257
   },
   {
     "id": 110,
@@ -8285,7 +8253,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 259
+    "stack_rank": 258
   },
   {
     "id": 118,
@@ -8317,7 +8285,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 260
+    "stack_rank": 259
   },
   {
     "id": 123,
@@ -8349,7 +8317,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 261
+    "stack_rank": 260
   },
   {
     "id": 126,
@@ -8381,7 +8349,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 262
+    "stack_rank": 261
   },
   {
     "id": 128,
@@ -8413,7 +8381,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 263
+    "stack_rank": 262
   },
   {
     "id": 142,
@@ -8445,7 +8413,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 264
+    "stack_rank": 263
   },
   {
     "id": 150,
@@ -8477,7 +8445,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 265
+    "stack_rank": 264
   },
   {
     "id": 172,
@@ -8509,7 +8477,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 266
+    "stack_rank": 265
   },
   {
     "id": 178,
@@ -8541,7 +8509,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 267
+    "stack_rank": 266
   },
   {
     "id": 181,
@@ -8573,7 +8541,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 268
+    "stack_rank": 267
   },
   {
     "id": 189,
@@ -8605,7 +8573,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 269
+    "stack_rank": 268
   },
   {
     "id": 191,
@@ -8626,6 +8594,38 @@
     "why_care": "It is a codon-reassignment oddity in uncultured phages, inferred from metagenome alignments and a tRNA gene's sequence, and it has no clear link to a general biological rule, a usable tool or clinical medicine. A phage tRNA that makes a bacterium read UCG as glycine could in principle become a sense-codon recoding tool, but that is speculative and the tRNA's decoding has never been measured.",
     "weakness": "",
     "takeaway": "Missing candidate sequences and alignments prevented an independent check of whether all 97 reported UCG codons match glycine in related coat proteins.",
+    "rank_score": 3.0,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 269
+  },
+  {
+    "id": 202,
+    "title": "Some inserts in phage tRNA transcripts may be excised by a protein rather than a ribozyme",
+    "url": "https://conjectures.claude.com/c/202",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "UNCHECKABLE_DATA_MISSING",
+    "court": "Pending Court",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "NEEDS_WET_LAB_HARD",
+    "wet_lab": "Yes (Hard / Non-Model)",
+    "diy": "Specialized Lab Only",
+    "cheapest_test": "Express a candidate phage tRNA insert in E. coli, run RT-PCR and northern blots for circular insert RNA and rejoined tRNA, then screen host-protein knockouts (e.g. RNase III)",
+    "why_care": "It is a possible extension of protein-based tRNA splicing to phage, but the evidence is thin (exact RNA junctions at 31 of 303 inserts, mostly from one study, with reverse-transcription artifacts not excluded, and no demonstration that the tRNA halves rejoin). Even if true, it adds one more way for a phage to remove a mobile-element insert, and that is natural-history trivia. It points to no general rule, no reusable tool and no human or medical relevance.",
+    "weakness": "",
+    "takeaway": "Missing insert boundaries and sample assignments prevented independent verification of the RNA junctions reported for 31 of 303 phage tRNA inserts.",
     "rank_score": 3.0,
     "pre_reg_bucket": null,
     "deep_audited": false,
