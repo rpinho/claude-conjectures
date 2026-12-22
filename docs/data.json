@@ -2656,6 +2656,38 @@
     "stack_rank": 83
   },
   {
+    "id": 200,
+    "title": "Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin",
+    "url": "https://conjectures.claude.com/c/200",
+    "cluster": "Genetic Code & Translation",
+    "verdict": "SEQUENCE_VERIFIED",
+    "court": "Wave 5 Audited",
+    "anth_status": "Open Conjecture",
+    "impact": 3,
+    "survives_wc": false,
+    "category": "EVOLUTIONARY_CURIOSITY",
+    "cost_band": "10k_50k_bench",
+    "tier": "DECIDABLE_BY_SEQUENCING",
+    "wet_lab": "No (Sequencing / Public Data)",
+    "diy": "Yes \u2014 Solo / Public Data",
+    "cheapest_test": "In vitro aminoacylation of the UAU tRNA with and without the extra hairpin (hairpin deleted or GAU mutated), using purified Actinomyces or host IleRS",
+    "why_care": "It is a genome-scan oddity in some phage and Actinomyces tRNAs, an extra hairpin carrying a second isoleucine anticodon. It is plausibly a duplication remnant, and the evidence is correlational: conservation ratios of 0.17 to 0.46, and a suppressor-tRNA test that points both ways. Even if true, it gives a niche rule about tRNA charging in a few lineages and no clear tool or medical use. The one wider payoff is a speculative hint at synthetase-recognition elements that could help tRNA engineering.",
+    "weakness": "",
+    "takeaway": "Three related phage genomes share the same candidate tRNA gene with a UAU anticodon and GAU at the center of a predicted extra hairpin loop.",
+    "rank_score": 7.5,
+    "pre_reg_bucket": null,
+    "deep_audited": false,
+    "cro_cost_usd": null,
+    "full_lab_usd": null,
+    "grant_120k_fit": "",
+    "cro_roi_10": null,
+    "ext_verdict": "",
+    "ext_finding": "",
+    "null_score": null,
+    "null_rating": "",
+    "stack_rank": 84
+  },
+  {
     "id": 208,
     "title": "Some bacteria may encode distant homologs of Orai, the calcium channel that activates T cells",
     "url": "https://conjectures.claude.com/c/208",
@@ -2685,7 +2717,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 84
+    "stack_rank": 85
   },
   {
     "id": 220,
@@ -2717,7 +2749,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 85
+    "stack_rank": 86
   },
   {
     "id": 252,
@@ -2749,7 +2781,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 86
+    "stack_rank": 87
   },
   {
     "id": 273,
@@ -2781,7 +2813,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 87
+    "stack_rank": 88
   },
   {
     "id": 54,
@@ -2813,7 +2845,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 88
+    "stack_rank": 89
   },
   {
     "id": 164,
@@ -2845,7 +2877,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 89
+    "stack_rank": 90
   },
   {
     "id": 11,
@@ -2877,7 +2909,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 90
+    "stack_rank": 91
   },
   {
     "id": 25,
@@ -2909,7 +2941,7 @@
     "ext_finding": "African clawed frog chromosome 2S preserves the exact predicted human 42-residue peptide upstream of a DHRSX exon remnant, while its 2L sister locus retains an intact DHRSX gene. The new locus extends the genomic evidence for ORF retention after DHRSX degeneration, while peptide production remains unverified.",
     "null_score": 62,
     "null_rating": "Mixed",
-    "stack_rank": 91
+    "stack_rank": 92
   },
   {
     "id": 52,
@@ -2941,7 +2973,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 92
+    "stack_rank": 93
   },
   {
     "id": 105,
@@ -2973,7 +3005,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 93
+    "stack_rank": 94
   },
   {
     "id": 111,
@@ -3005,7 +3037,7 @@
     "ext_finding": "A separate common-hippo genome independently reproduced H1's CH1-deficient genomic configuration and both associated markers. Its IgG cluster also has an extra CH1-retaining copy candidate with a disrupted CH3, while H1 translation, secretion, and light-chain pairing remain open.",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 94
+    "stack_rank": 95
   },
   {
     "id": 135,
@@ -3037,7 +3069,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 95
+    "stack_rank": 96
   },
   {
     "id": 144,
@@ -3069,7 +3101,7 @@
     "ext_finding": "",
     "null_score": 78,
     "null_rating": "Fresh",
-    "stack_rank": 96
+    "stack_rank": 97
   },
   {
     "id": 281,
@@ -3101,7 +3133,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 97
+    "stack_rank": 98
   },
   {
     "id": 292,
@@ -3133,7 +3165,7 @@
     "ext_finding": "",
     "null_score": 60,
     "null_rating": "Mixed",
-    "stack_rank": 98
+    "stack_rank": 99
   },
   {
     "id": 69,
@@ -3165,7 +3197,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 99
+    "stack_rank": 100
   },
   {
     "id": 229,
@@ -3197,7 +3229,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 100
+    "stack_rank": 101
   },
   {
     "id": 266,
@@ -3229,7 +3261,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 101
+    "stack_rank": 102
   },
   {
     "id": 5,
@@ -3261,7 +3293,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 102
+    "stack_rank": 103
   },
   {
     "id": 8,
@@ -3293,7 +3325,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 103
+    "stack_rank": 104
   },
   {
     "id": 13,
@@ -3325,7 +3357,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 104
+    "stack_rank": 105
   },
   {
     "id": 18,
@@ -3357,7 +3389,7 @@
     "ext_finding": "Independent wild-sesame reads verify a nearby 18S insertion hotspot with a 5.95-kb Gypsy-like LTR retrotransposon in S. latifolium and related junctions in S. alatum and S. sesamoides. The focal host-mRNA copying claim remains unresolved.",
     "null_score": 56,
     "null_rating": "Mixed",
-    "stack_rank": 105
+    "stack_rank": 106
   },
   {
     "id": 28,
@@ -3389,7 +3421,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 106
+    "stack_rank": 107
   },
   {
     "id": 29,
@@ -3421,7 +3453,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 107
+    "stack_rank": 108
   },
   {
     "id": 36,
@@ -3453,7 +3485,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 108
+    "stack_rank": 109
   },
   {
     "id": 42,
@@ -3485,7 +3517,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 109
+    "stack_rank": 110
   },
   {
     "id": 48,
@@ -3517,7 +3549,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 110
+    "stack_rank": 111
   },
   {
     "id": 65,
@@ -3549,7 +3581,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 111
+    "stack_rank": 112
   },
   {
     "id": 78,
@@ -3581,7 +3613,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 112
+    "stack_rank": 113
   },
   {
     "id": 81,
@@ -3613,7 +3645,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 113
+    "stack_rank": 114
   },
   {
     "id": 82,
@@ -3645,7 +3677,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 114
+    "stack_rank": 115
   },
   {
     "id": 85,
@@ -3677,7 +3709,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 115
+    "stack_rank": 116
   },
   {
     "id": 90,
@@ -3709,7 +3741,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 116
+    "stack_rank": 117
   },
   {
     "id": 99,
@@ -3741,7 +3773,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 117
+    "stack_rank": 118
   },
   {
     "id": 100,
@@ -3773,7 +3805,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 118
+    "stack_rank": 119
   },
   {
     "id": 109,
@@ -3805,7 +3837,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 119
+    "stack_rank": 120
   },
   {
     "id": 117,
@@ -3837,7 +3869,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 120
+    "stack_rank": 121
   },
   {
     "id": 127,
@@ -3869,7 +3901,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 121
+    "stack_rank": 122
   },
   {
     "id": 129,
@@ -3901,7 +3933,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 122
+    "stack_rank": 123
   },
   {
     "id": 132,
@@ -3933,7 +3965,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 123
+    "stack_rank": 124
   },
   {
     "id": 138,
@@ -3965,7 +3997,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 124
+    "stack_rank": 125
   },
   {
     "id": 139,
@@ -3997,7 +4029,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 125
+    "stack_rank": 126
   },
   {
     "id": 141,
@@ -4029,7 +4061,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 126
+    "stack_rank": 127
   },
   {
     "id": 145,
@@ -4061,7 +4093,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 127
+    "stack_rank": 128
   },
   {
     "id": 151,
@@ -4093,7 +4125,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 128
+    "stack_rank": 129
   },
   {
     "id": 163,
@@ -4125,7 +4157,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 129
+    "stack_rank": 130
   },
   {
     "id": 165,
@@ -4157,7 +4189,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 130
+    "stack_rank": 131
   },
   {
     "id": 169,
@@ -4189,7 +4221,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 131
+    "stack_rank": 132
   },
   {
     "id": 170,
@@ -4221,7 +4253,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 132
+    "stack_rank": 133
   },
   {
     "id": 171,
@@ -4253,7 +4285,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 133
+    "stack_rank": 134
   },
   {
     "id": 180,
@@ -4285,7 +4317,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 134
+    "stack_rank": 135
   },
   {
     "id": 182,
@@ -4317,7 +4349,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 135
+    "stack_rank": 136
   },
   {
     "id": 184,
@@ -4349,7 +4381,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 136
+    "stack_rank": 137
   },
   {
     "id": 186,
@@ -4381,7 +4413,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 137
+    "stack_rank": 138
   },
   {
     "id": 188,
@@ -4413,7 +4445,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 138
+    "stack_rank": 139
   },
   {
     "id": 199,
@@ -4445,7 +4477,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 139
+    "stack_rank": 140
   },
   {
     "id": 304,
@@ -4477,7 +4509,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 140
+    "stack_rank": 141
   },
   {
     "id": 57,
@@ -4509,7 +4541,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 141
+    "stack_rank": 142
   },
   {
     "id": 140,
@@ -4541,7 +4573,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 142
+    "stack_rank": 143
   },
   {
     "id": 177,
@@ -4573,7 +4605,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 143
+    "stack_rank": 144
   },
   {
     "id": 287,
@@ -4605,7 +4637,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 144
+    "stack_rank": 145
   },
   {
     "id": 295,
@@ -4637,7 +4669,7 @@
     "ext_finding": "A freshwater Elusimicrobiota assembly labels one frameshifted SecY locus as two overlapping fragments in its alternative annotation, while independent native mass spectrometry detects SecY and a YidC-family insertase in all three BRE15M extracts. No dataset paired expression of a donor membrane protein with host SRP perturbation and an insertion readout.",
     "null_score": 55,
     "null_rating": "Mixed",
-    "stack_rank": 145
+    "stack_rank": 146
   },
   {
     "id": 98,
@@ -4669,7 +4701,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 146
+    "stack_rank": 147
   },
   {
     "id": 206,
@@ -4701,7 +4733,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 147
+    "stack_rank": 148
   },
   {
     "id": 216,
@@ -4733,7 +4765,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 148
+    "stack_rank": 149
   },
   {
     "id": 228,
@@ -4765,7 +4797,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 149
+    "stack_rank": 150
   },
   {
     "id": 237,
@@ -4797,7 +4829,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 150
+    "stack_rank": 151
   },
   {
     "id": 242,
@@ -4829,7 +4861,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 151
+    "stack_rank": 152
   },
   {
     "id": 254,
@@ -4861,7 +4893,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 152
+    "stack_rank": 153
   },
   {
     "id": 270,
@@ -4893,7 +4925,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 153
+    "stack_rank": 154
   },
   {
     "id": 277,
@@ -4925,7 +4957,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 154
+    "stack_rank": 155
   },
   {
     "id": 279,
@@ -4957,7 +4989,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 155
+    "stack_rank": 156
   },
   {
     "id": 312,
@@ -4989,7 +5021,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 156
+    "stack_rank": 157
   },
   {
     "id": 204,
@@ -5021,7 +5053,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 157
+    "stack_rank": 158
   },
   {
     "id": 219,
@@ -5053,7 +5085,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 158
+    "stack_rank": 159
   },
   {
     "id": 222,
@@ -5085,7 +5117,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 159
+    "stack_rank": 160
   },
   {
     "id": 256,
@@ -5117,7 +5149,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 160
+    "stack_rank": 161
   },
   {
     "id": 261,
@@ -5149,7 +5181,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 161
+    "stack_rank": 162
   },
   {
     "id": 262,
@@ -5181,7 +5213,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 162
+    "stack_rank": 163
   },
   {
     "id": 15,
@@ -5213,7 +5245,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 163
+    "stack_rank": 164
   },
   {
     "id": 46,
@@ -5245,7 +5277,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 164
+    "stack_rank": 165
   },
   {
     "id": 63,
@@ -5277,7 +5309,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 165
+    "stack_rank": 166
   },
   {
     "id": 70,
@@ -5309,7 +5341,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 166
+    "stack_rank": 167
   },
   {
     "id": 76,
@@ -5341,7 +5373,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 167
+    "stack_rank": 168
   },
   {
     "id": 77,
@@ -5373,7 +5405,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 168
+    "stack_rank": 169
   },
   {
     "id": 87,
@@ -5405,7 +5437,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 169
+    "stack_rank": 170
   },
   {
     "id": 94,
@@ -5437,7 +5469,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 170
+    "stack_rank": 171
   },
   {
     "id": 120,
@@ -5469,7 +5501,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 171
+    "stack_rank": 172
   },
   {
     "id": 133,
@@ -5501,7 +5533,7 @@
     "ext_finding": "",
     "null_score": null,
     "null_rating": "",
-    "stack_rank": 172
+    "stack_rank": 173
   },
   {
     "id": 134,
@@ -5522,38 +5554,6 @@
     "why_care": "It's a natural-history finding about a mobile element in one obscure green alga, and the evidence is weak: only 38 of 193 insertions (strict held-out test) sit beside the predicted motif, the exon is confounded with subterminal sequence, copies lacking the exon match the motif at least as often, and no assay shows the exon domain binds DNA or directs insertion. If it holds up, it would only add a modular-targeting example to a field that already has Tn7 and homing-endonuclease precedents, and there is no editing tool or medical angle without an unidentified enzyme.",
     "weakness": "",
     "takeaway": "Missing exon assignments and motif predictions prevent an independent check of the reported pattern across 193 AAM2 insertions.",
-    "rank_score": 4.5,
-    "pre_reg_bucket": null,
-    "deep_audited": false,
-    "cro_cost_usd": null,
-    "full_lab_usd": null,
-    "grant_120k_fit": "",
-    "cro_roi_10": null,
-    "ext_verdict": "",
-    "ext_finding": "",
-    "null_score": null,
-    "null_rating": "",
-    "stack_rank": 173
-  },
-  {
-    "id": 200,
-    "title": "Some viral tRNAs may conserve a second isoleucine anticodon sequence on an extra hairpin",
-    "url": "https://conjectures.claude.com/c/200",
-    "cluster": "Genetic Code & Translation",
-    "verdict": "NOT_YET_AUDITED",
-    "court": "Queued (Wave 5)",
-    "anth_status": "Open Conjecture",
-    "impact": 3,
-    "survives_wc": false,
-    "category": "EVOLUTIONARY_CURIOSITY",
-    "cost_band": "10k_50k_bench",
-    "tier": "NEEDS_WET_LAB_EASY",
-    "wet_lab": "Yes (Standard Bench)",
-    "diy": "Standard Bench Lab",
-    "cheapest_test": "In vitro aminoacylation of the UAU tRNA with and without the extra hairpin (hairpin deleted or GAU mutated), using purified Actinomyces or host IleRS",
-    "why_care": "It is a genome-scan oddity in some phage and Actinomyces tRNAs, an extra hairpin carrying a second isoleucine anticodon. It is plausibly a duplication remnant, and the evidence is correlational: conservation ratios of 0.17 to 0.46, and a suppressor-tRNA test that points both ways. Even if true, it gives a niche rule about tRNA charging in a few lineages and no clear tool or medical use. The one wider payoff is a speculative hint at synthetase-recognition elements that could help tRNA engineering.",
-    "weakness": "",
-    "takeaway": "Queued for raw-data audit (Wave 5). Anthropic summary: When the true anticodon is UAU, the extra hairpin usually carries GAU, a proposed signal for the host\u2019s synthetase to attach isoleucine.",
     "rank_score": 4.5,
     "pre_reg_bucket": null,
     "deep_audited": false,

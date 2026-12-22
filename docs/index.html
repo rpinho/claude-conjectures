@@ -44,6 +44,8 @@
   .rank { font-size: 12px; font-weight: 800; color: var(--muted); flex-shrink: 0; }
   .cid { font-size: 12px; font-weight: 800; color: var(--blue); flex-shrink: 0; }
   .item-title { font-size: 15px; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+  .hook { font-size: 13px; color: #44403a; padding-left: 18px; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; }
+  .hook strong { color: var(--green); font-weight: 700; }
   .sum-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .badges { display: flex; flex-wrap: wrap; gap: 5px; padding-left: 18px; }
   .b { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
@@ -201,7 +203,10 @@ function render() {
 
   document.getElementById("showing").textContent = `Showing ${rows.length} of ${DATA.length} conjectures`;
   const el = document.getElementById("list");
-  el.innerHTML = rows.map(r => `
+  el.innerHTML = rows.map(r => {
+    const hookLabel = r.ext_finding ? '<strong>New Data:</strong> ' : '';
+    const hookText = r.ext_finding || (r.takeaway && !r.takeaway.startsWith('Queued') ? r.takeaway : '') || r.why_care || r.takeaway || '';
+    return `
     <details class="item">
       <summary>
         <div class="sum-top">
@@ -216,6 +221,7 @@ function render() {
             <span class="b b-red">${r.impact}/10</span>
           </div>
         </div>
+        ${hookText ? `<div class="hook">${hookLabel}${hookText}</div>` : ''}
         <div class="badges">
           ${badgeVerdict(r.verdict)}
           ${r.anth_status !== "Open Conjecture" ? `<span class="b b-blue">${r.anth_status}</span>` : ''}
@@ -240,7 +246,8 @@ function render() {
         </div>
       </div>
     </details>
-  `).join("");
+  `;
+  }).join("");
 }
 
 document.querySelectorAll(".tab").forEach(btn => {
