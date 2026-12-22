@@ -11,7 +11,7 @@
   Independent primary-data & primary-literature audit of 46 conjectures.
 - **`alexcritschristoph/claude_conjecture_checking` (metagenomics/viromics researcher, active today):**  
   https://github.com/alexcritschristoph/claude_conjecture_checking
-- **`StephenGoldstein/claude-conjectures` (virologist, Univ. of Utah):**  
+- **`StephenGoldstein/claude-conjectures` (virologist):**  
   https://github.com/StephenGoldstein/claude-conjectures  
   Computational stress tests of Anthropic Claude Conjectures.
 - **`LBD-Literature-Based-Discovery/conjecture-lab`:**  
