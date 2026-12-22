@@ -66,6 +66,8 @@
     <div><label>Significance Review</label>
       <select id="fWhyCare">
         <option value="">All (270)</option>
+        <option value="deep31">Deep-Audited Top 31 (CRO Economics)</option>
+        <option value="extended">Extended in New Public Data</option>
         <option value="survivors">Cleared Significance Bar (43/247)</option>
         <option value="6plus">Impact >= 6/10</option>
       </select>
@@ -146,6 +148,8 @@ function render() {
 
   let rows = DATA.filter(r => {
     if (fV && r.verdict !== fV) return false;
+    if (fW === "deep31" && !r.deep_audited) return false;
+    if (fW === "extended" && r.ext_verdict !== "EXTENDED_NEW_DISCOVERY") return false;
     if (fW === "survivors" && !r.survives_wc) return false;
     if (fW === "6plus" && r.impact < 6) return false;
     if (fC && r.category !== fC) return false;
@@ -180,13 +184,16 @@ function render() {
         <span class="b b-gray">${r.cluster}</span>
         <span class="b b-gray">${r.category.replace(/_/g,' ')}</span>
         <span class="b b-gray">Cost: ${r.cost_band.replace(/_/g,' ')}</span>
+        ${r.cro_cost_usd ? `<span class="b b-blue">CRO Kill-Switch: $${(r.cro_cost_usd/1000).toFixed(1)}k · Full Lab: $${Math.round((r.full_lab_usd||0)/1000)}k · ROI ${r.cro_roi_10}/10</span>` : ''}
+        ${r.ext_verdict === "EXTENDED_NEW_DISCOVERY" ? `<span class="b b-green">Extended: New Public Data</span>` : ''}
+        ${r.null_score ? `<span class="b b-gray">Deep Null: ${r.null_score}% ${r.null_rating}</span>` : ''}
         <span class="b b-gray">DIY: ${r.diy}</span>
       </div>
       <div class="grid2">
         <div class="field"><b>Why It Matters (Significance Review)</b>${r.why_care || '—'}</div>
         <div class="field"><b>Raw-Data Audit Receipt</b>${r.takeaway || '—'}</div>
         <div class="field"><b>Cheapest Decisive Test</b>${r.cheapest_test} (${r.wet_lab})</div>
-        <div class="field"><b>Biggest Weakness / Court</b>${r.weakness ? r.weakness + ' · ' : ''}Court: ${r.court}</div>
+        <div class="field"><b>${r.ext_finding ? 'Independent Public-Data Extension' : 'Biggest Weakness / Court'}</b>${r.ext_finding ? r.ext_finding : ((r.weakness ? r.weakness + ' · ' : '') + 'Court: ' + r.court)}</div>
       </div>
     </div>
   `).join("");
