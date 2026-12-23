@@ -74,3 +74,16 @@ Automated sweep across GitHub, Zenodo, and OpenAlex (2026-12-23) identifying ind
 | **Vansh Jain (`vanshjain-88`)** | Independent check of `c/229` | https://doi.org/10.5281/zenodo.25376308 |
 | **KitaKen1** | Four targeted audit notes (`c/23`, `c/24`, `c/60`, `c/99`) | https://github.com/KitaKen1/note-claude-conjectures-99-g-skip |
 | **by-wagner / JayLeeCreates / ww20hust** | Single-conjecture checks (`c/264`, `c/281`) & companion tool | https://github.com/by-wagner/claude-conjecture-264 · https://github.com/JayLeeCreates/Claude-Conjecture-281-SRL · https://github.com/ww20hust/genome-gazing-companion |
+
+### Collaborator & Reach Scorecard (Updated 2026-12-23 · GitHub + Zenodo + X)
+
+| Candidate | Proof of Work | X Followers | Top Post Views | Collab | Publish | Team Strength |
+|---|---|---:|---:|---:|---:|---:|
+| **Andrew White (`@andrewwhite01`)** | FutureHouse co-founder; audited `c/291` prior art | 35.3K | 16.6K | 5/10 | 10/10 | 10/10 |
+| **Jed L. Hubbs** | Primary-data audit of 46 Claude Conjectures ([Zenodo](https://doi.org/10.5281/zenodo.25456726)) | — | — | 8/10 | 9/10 | 9/10 |
+| **Jeff Tang (`@jefftangx`)** | Built `openmgdb` (15B-protein MCP server) | 24.2K | 4.9K | 7/10 | 7/10 | 8/10 |
+| **Kamen Petrov Levi** | 5+ Zenodo DOIs (`c/152`, `c/158`, `c/199`, `c/312`) | — | — | 8/10 | 9/10 | 8.5/10 |
+| **Tom Biondi (`@tcb_dna`)** | Deep multi-omic `c/83` audit (59 BioProjects + PRIDE MS2) | 674 | 3.6K | 8/10 | 8/10 | 8/10 |
+| **tuomo (`@7uomoki`)** | Lean 4 check of `c/01` | 4.3K | 183.6K | 6/10 | 7/10 | 7/10 |
+| **Chen Zha (`@LinusZha`)** | AF3 + Kabsch RMSD (`c/317`, `c/163`) + Zenodo | 447 | 193.4K | 7/10 | 8/10 | 7.5/10 |
+| **Cliff Jiang (`@CliffHJiang`)** | 12 raw-data controls (gnomAD + 970M reads) + Zenodo | 12 | 146 | 7/10 | 8/10 | 7.5/10 |
