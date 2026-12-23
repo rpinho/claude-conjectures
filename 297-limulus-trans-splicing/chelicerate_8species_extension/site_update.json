@@ -1,0 +1,5 @@
+{
+  "id": 297,
+  "ext_verdict": "EXTENDED_NEW_DISCOVERY",
+  "ext_finding": "Wave-2 8-species chelicerate scan (160M reads) found 144 interchromosomal BTB-ZF junctions (108 entering C2H2 zinc-finger exons; 144/151 canonical AG; vs 8/3,536 housekeeping controls), extending Anthropic's horseshoe-crab/spider claim to a new clade: deer tick (Ixodes scapularis, 20 inter-scaffold junctions, 9/20 replicated in an independent tick sample across 23 reads vs 0/100 controls), plus Tachypleus gigas (24 junctions, 7/24 replicated), T. tridentatus (9), Carcinoscorpius (4), and Uloborus spider (8). Earlier eye-library scan also found 12 Limulus GT-AG junctions and 7 spider Iso-Seq junctions."
+}
