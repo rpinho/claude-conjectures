@@ -49,3 +49,28 @@
 - **#290** (*MC38 cancer cell line*): https://github.com/Rahul-Gonal/MC38-Check
 
 - **`soleilwizman/rpl37-rnasel` (Soleil Wizman, `@soleilavawizman`):** Built directly on Conjecture `#26` (`RPL37` RNase L religation), screening 2.42B Ribo-seq + 32.4M direct-RNA + 2.05B RNA-seq reads across Karasik et al. and Liu et al. (HeLa) to identify a third RNase L-dependent deletion (`RPL37 Δ29`, 69× enriched, 0 in RNase L KO).
+
+---
+
+## Independent Community Audits & Prior-Art Sweep (Updated 2026-12-23)
+
+Automated sweep across GitHub, Zenodo, and OpenAlex (2026-12-23) identifying independent computational checks and primary-data audits of Anthropic's Claude Conjectures catalog:
+
+| Author / Group | Scope | Artifact / DOI / Repo |
+|---|---|---|
+| **Jed L. Hubbs** | Independent primary-data audit of 46 Claude Conjectures | https://doi.org/10.5281/zenodo.25456726 |
+| **Kamen Petrov Levi** | Multi-conjecture computational checks (`c/152`, `c/158`, `c/199`, `c/312`, POLE1/CTF18-RFC) | https://doi.org/10.5281/zenodo.25504494 · https://doi.org/10.5281/zenodo.25461916 · https://doi.org/10.5281/zenodo.25463414 · https://doi.org/10.5281/zenodo.25453272 |
+| **ai4curation (`ai-gene-review`)** | Curated gene-review tracking of Claude Conjectures | https://github.com/ai4curation/ai-gene-review/blob/main/projects/CLAUDE_CONJECTURES.md |
+| **Stephen Goldstein** | Independent conjecture verification queue & audits | https://github.com/StephenGoldstein/claude-conjectures |
+| **Hanyu Jiang & Xiao (Michael) Yue** | Independent raw-data verification & methodological boundary notes | https://doi.org/10.5281/zenodo.25415476 |
+| **Andrew Robinson** | Independent verifications of 16 Claude Conjectures (Catalog I) | https://doi.org/10.5281/zenodo.25368024 |
+| **Hengrui Liu** | 270 Claude Conjectures → 8 questions for cancer genetics | OpenAlex (2026-12-22) |
+| **Yanfeng Liu** | Frozen claim–evidence audit materials | https://doi.org/10.5281/zenodo.25467103 |
+| **Cristian Ruvalcaba (Saluca Team)** | Metadata measurement of Anthropic's Claude Conjectures | https://doi.org/10.5281/zenodo.25407498 |
+| **Chen Zha (`CrimsonZC`)** | Batch-1 independent computational & prior-art audit | https://doi.org/10.5281/zenodo.25403320 |
+| **Scott Privette** | MC38 literature, cell-bank & marker audit (`c/290`) | https://doi.org/10.5281/zenodo.25417871 |
+| **Steeven Frosio Roncalli** | Multichannel MC38 RNA profile audit (`c/290`) | https://doi.org/10.5281/zenodo.25498080 |
+| **Bassem Abi-Farah** | Bulge-helix-bulge splicing test (`c/29`) | OpenAlex (2026-12-19) |
+| **Vansh Jain (`vanshjain-88`)** | Independent check of `c/229` | https://doi.org/10.5281/zenodo.25376308 |
+| **KitaKen1** | Four targeted audit notes (`c/23`, `c/24`, `c/60`, `c/99`) | https://github.com/KitaKen1/note-claude-conjectures-99-g-skip |
+| **by-wagner / JayLeeCreates / ww20hust** | Single-conjecture checks (`c/264`, `c/281`) & companion tool | https://github.com/by-wagner/claude-conjecture-264 · https://github.com/JayLeeCreates/Claude-Conjecture-281-SRL · https://github.com/ww20hust/genome-gazing-companion |
