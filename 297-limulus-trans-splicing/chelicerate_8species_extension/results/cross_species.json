@@ -1,0 +1,1509 @@
+{
+ "conjecture": "c/297",
+ "question": "Is interchromosomal BTB-zinc-finger trans-splicing conserved across chelicerates?",
+ "species": [
+  {
+   "species": "Limulus polyphemus",
+   "clade": "Xiphosura",
+   "assembly": "GCA_047678235.1",
+   "rna_run": "SRR2616680",
+   "reads_scanned": 20000000,
+   "btb_loci": 13,
+   "btb": {
+    "loci_scanned": 13,
+    "donors_spliced": 20,
+    "junctions": 197,
+    "cis": 20,
+    "far_same_chrom": 119,
+    "inter": 58,
+    "inter_reads": 145,
+    "cis_reads": 1038,
+    "inter_c2h2": 42,
+    "cis_c2h2": 8,
+    "inter_target_seqs": 10,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      20,
+      2
+     ],
+     "far": [
+      119,
+      0
+     ],
+     "inter": [
+      58,
+      4
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 740,
+     "nonAG": 38,
+     "multi": 9
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 130,
+    "donors_spliced": 511,
+    "junctions": 541,
+    "cis": 536,
+    "far_same_chrom": 1,
+    "inter": 4,
+    "inter_reads": 9,
+    "cis_reads": 84260,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 4,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      536,
+      8
+     ],
+     "far": [
+      1,
+      1
+     ],
+     "inter": [
+      4,
+      30
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 16933,
+     "nonAG": 152,
+     "multi": 34
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 1.0593777511637747e-31,
+   "hubs": [
+    {
+     "donor": [
+      "CM106010.1",
+      "-",
+      31707668
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 26,
+     "n_target_seqs": 7,
+     "c2h2": 22,
+     "reads": 77,
+     "n_cis": 2,
+     "donor24": "AAGTGTCCCAGCAGCCTTCTCAAG"
+    },
+    {
+     "donor": [
+      "CM106004.1",
+      "+",
+      17117507
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 11,
+     "n_target_seqs": 8,
+     "c2h2": 7,
+     "reads": 24,
+     "n_cis": 0,
+     "donor24": "AAACATCTCAACAGCCTTCTCAAG"
+    },
+    {
+     "donor": [
+      "CM106021.1",
+      "-",
+      28302374
+     ],
+     "btb_identity_to_limulus": 0.9658,
+     "n_inter": 11,
+     "n_target_seqs": 4,
+     "c2h2": 7,
+     "reads": 24,
+     "n_cis": 2,
+     "donor24": "CTTCACCTCAACAAACTTCACAAG"
+    },
+    {
+     "donor": [
+      "CM106023.1",
+      "-",
+      31449970
+     ],
+     "btb_identity_to_limulus": 0.9658,
+     "n_inter": 4,
+     "n_target_seqs": 4,
+     "c2h2": 3,
+     "reads": 8,
+     "n_cis": 1,
+     "donor24": "CTTCGCCTCAACAAGCTTCTCAAG"
+    },
+    {
+     "donor": [
+      "CM106016.1",
+      "+",
+      15558517
+     ],
+     "btb_identity_to_limulus": 0.9658,
+     "n_inter": 4,
+     "n_target_seqs": 2,
+     "c2h2": 2,
+     "reads": 8,
+     "n_cis": 2,
+     "donor24": "GCTTCCAGCCTTCACCTCAACAAG"
+    },
+    {
+     "donor": [
+      "CM106010.1",
+      "-",
+      31707664
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 1,
+     "n_target_seqs": 1,
+     "c2h2": 0,
+     "reads": 2,
+     "n_cis": 0,
+     "donor24": "GTCCCAGCAGCCTTCTCAAGGTAG"
+    },
+    {
+     "donor": [
+      "CM106023.1",
+      "-",
+      31449966
+     ],
+     "btb_identity_to_limulus": 0.9658,
+     "n_inter": 1,
+     "n_target_seqs": 1,
+     "c2h2": 1,
+     "reads": 2,
+     "n_cis": 0,
+     "donor24": "GCCTCAACAAGCTTCTCAAGGTAG"
+    }
+   ],
+   "hubs_ge3_partners": 5
+  },
+  {
+   "species": "Tachypleus tridentatus",
+   "clade": "Xiphosura",
+   "assembly": "GCA_004210375.1",
+   "rna_run": "DRR345812",
+   "reads_scanned": 20000000,
+   "btb_loci": 14,
+   "btb": {
+    "loci_scanned": 14,
+    "donors_spliced": 15,
+    "junctions": 50,
+    "cis": 13,
+    "far_same_chrom": 28,
+    "inter": 9,
+    "inter_reads": 24,
+    "cis_reads": 194,
+    "inter_c2h2": 7,
+    "cis_c2h2": 2,
+    "inter_target_seqs": 7,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      13,
+      1
+     ],
+     "far": [
+      28,
+      1
+     ],
+     "inter": [
+      9,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "multi": 8,
+     "absent": 100,
+     "nonAG": 11
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 125,
+    "donors_spliced": 448,
+    "junctions": 476,
+    "cis": 466,
+    "far_same_chrom": 8,
+    "inter": 2,
+    "inter_reads": 7,
+    "cis_reads": 99505,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 2,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      466,
+      2
+     ],
+     "far": [
+      8,
+      17
+     ],
+     "inter": [
+      2,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 4084,
+     "nonAG": 64,
+     "multi": 12
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 1.4985521431530738e-08,
+   "hubs": [
+    {
+     "donor": [
+      "CM014389.1",
+      "+",
+      135984138
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 9,
+     "n_target_seqs": 7,
+     "c2h2": 7,
+     "reads": 24,
+     "n_cis": 1,
+     "donor24": "AAGTGTCCCAGCAGCCTTCTCAAG"
+    }
+   ],
+   "hubs_ge3_partners": 1
+  },
+  {
+   "species": "Tachypleus gigas",
+   "clade": "Xiphosura",
+   "assembly": "GCA_014155125.1",
+   "rna_run": "SRR11233738",
+   "reads_scanned": 20000000,
+   "btb_loci": 12,
+   "btb": {
+    "loci_scanned": 12,
+    "donors_spliced": 26,
+    "junctions": 128,
+    "cis": 29,
+    "far_same_chrom": 75,
+    "inter": 24,
+    "inter_reads": 73,
+    "cis_reads": 574,
+    "inter_c2h2": 21,
+    "cis_c2h2": 6,
+    "inter_target_seqs": 4,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      29,
+      0
+     ],
+     "far": [
+      75,
+      7
+     ],
+     "inter": [
+      24,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 200,
+     "multi": 8,
+     "nonAG": 27
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 130,
+    "donors_spliced": 567,
+    "junctions": 598,
+    "cis": 596,
+    "far_same_chrom": 2,
+    "inter": 0,
+    "inter_reads": 0,
+    "cis_reads": 66242,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 0,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      596,
+      8
+     ],
+     "far": [
+      2,
+      5
+     ],
+     "inter": [
+      0,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 10406,
+     "nonAG": 61,
+     "multi": 12
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 1.1961893509723628e-19,
+   "hubs": [
+    {
+     "donor": [
+      "CM024342.1",
+      "+",
+      113132052
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 22,
+     "n_target_seqs": 4,
+     "c2h2": 19,
+     "reads": 67,
+     "n_cis": 4,
+     "donor24": "AAGTGTCCCAGCAGCCTTCTCAAG"
+    },
+    {
+     "donor": [
+      "CM024342.1",
+      "+",
+      113132056
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 2,
+     "n_target_seqs": 1,
+     "c2h2": 2,
+     "reads": 6,
+     "n_cis": 0,
+     "donor24": "GTCCCAGCAGCCTTCTCAAGGTAG"
+    }
+   ],
+   "hubs_ge3_partners": 1
+  },
+  {
+   "species": "Carcinoscorpius rotundicauda",
+   "clade": "Xiphosura",
+   "assembly": "GCA_011833715.1",
+   "rna_run": "SRR14663353",
+   "reads_scanned": 20000000,
+   "btb_loci": 13,
+   "btb": {
+    "loci_scanned": 13,
+    "donors_spliced": 18,
+    "junctions": 34,
+    "cis": 14,
+    "far_same_chrom": 16,
+    "inter": 4,
+    "inter_reads": 8,
+    "cis_reads": 184,
+    "inter_c2h2": 2,
+    "cis_c2h2": 2,
+    "inter_target_seqs": 3,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      14,
+      7
+     ],
+     "far": [
+      16,
+      6
+     ],
+     "inter": [
+      4,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 119,
+     "multi": 7,
+     "nonAG": 43
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 132,
+    "donors_spliced": 517,
+    "junctions": 563,
+    "cis": 552,
+    "far_same_chrom": 11,
+    "inter": 0,
+    "inter_reads": 0,
+    "cis_reads": 66695,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 0,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      552,
+      14
+     ],
+     "far": [
+      11,
+      31
+     ],
+     "inter": [
+      0,
+      1
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 9938,
+     "nonAG": 128,
+     "multi": 18
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 8.850759247036491e-06,
+   "hubs": [
+    {
+     "donor": [
+      "CM022391.1",
+      "+",
+      110081661
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 3,
+     "n_target_seqs": 3,
+     "c2h2": 2,
+     "reads": 6,
+     "n_cis": 0,
+     "donor24": "AAGTGTCCCAGCAGCCTTCTCAAG"
+    },
+    {
+     "donor": [
+      "CM022400.1",
+      "-",
+      84243888
+     ],
+     "btb_identity_to_limulus": 1.0,
+     "n_inter": 1,
+     "n_target_seqs": 1,
+     "c2h2": 0,
+     "reads": 2,
+     "n_cis": 0,
+     "donor24": "AAACATCTCAACAGCCTTCACAAG"
+    }
+   ],
+   "hubs_ge3_partners": 1
+  },
+  {
+   "species": "Parasteatoda tepidariorum",
+   "clade": "Araneae (Theridiidae)",
+   "assembly": "GCA_982258835.1",
+   "rna_run": "SRR23434848",
+   "reads_scanned": 20000000,
+   "btb_loci": 5,
+   "btb": {
+    "loci_scanned": 5,
+    "donors_spliced": 15,
+    "junctions": 41,
+    "cis": 18,
+    "far_same_chrom": 3,
+    "inter": 20,
+    "inter_reads": 52,
+    "cis_reads": 600,
+    "inter_c2h2": 16,
+    "cis_c2h2": 4,
+    "inter_target_seqs": 7,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      18,
+      2
+     ],
+     "far": [
+      3,
+      2
+     ],
+     "inter": [
+      20,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 127,
+     "multi": 8,
+     "nonAG": 12
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 120,
+    "donors_spliced": 440,
+    "junctions": 449,
+    "cis": 447,
+    "far_same_chrom": 0,
+    "inter": 2,
+    "inter_reads": 4,
+    "cis_reads": 41382,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 2,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      447,
+      4
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "inter": [
+      2,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 4674,
+     "nonAG": 14,
+     "multi": 3
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 3.225869104588621e-22,
+   "hubs": [
+    {
+     "donor": [
+      "OZ417766.1",
+      "-",
+      8737328
+     ],
+     "btb_identity_to_limulus": 0.7521,
+     "n_inter": 12,
+     "n_target_seqs": 5,
+     "c2h2": 10,
+     "reads": 34,
+     "n_cis": 0,
+     "donor24": "TACCACAGGACTCTCAACAGCAAG"
+    },
+    {
+     "donor": [
+      "OZ417760.1",
+      "+",
+      5460340
+     ],
+     "btb_identity_to_limulus": 0.8376,
+     "n_inter": 5,
+     "n_target_seqs": 4,
+     "c2h2": 3,
+     "reads": 11,
+     "n_cis": 5,
+     "donor24": "TTCCGCATGATTCGCAACCTCAAG"
+    },
+    {
+     "donor": [
+      "OZ417760.1",
+      "+",
+      75624432
+     ],
+     "btb_identity_to_limulus": 0.7521,
+     "n_inter": 3,
+     "n_target_seqs": 1,
+     "c2h2": 3,
+     "reads": 7,
+     "n_cis": 0,
+     "donor24": "CTCAAGACTCACAACAACAGCAAG"
+    }
+   ],
+   "hubs_ge3_partners": 3
+  },
+  {
+   "species": "Argiope bruennichi",
+   "clade": "Araneae (Araneidae)",
+   "assembly": "GCA_947563725.1",
+   "rna_run": "SRR11610571",
+   "reads_scanned": 20000000,
+   "btb_loci": 4,
+   "btb": {
+    "loci_scanned": 4,
+    "donors_spliced": 5,
+    "junctions": 6,
+    "cis": 5,
+    "far_same_chrom": 0,
+    "inter": 1,
+    "inter_reads": 2,
+    "cis_reads": 90,
+    "inter_c2h2": 1,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 1,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      5,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "inter": [
+      1,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 77,
+     "nonAG": 1
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 124,
+    "donors_spliced": 124,
+    "junctions": 124,
+    "cis": 124,
+    "far_same_chrom": 0,
+    "inter": 0,
+    "inter_reads": 0,
+    "cis_reads": 662,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 0,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      124,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "inter": [
+      0,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 306,
+     "nonAG": 1
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 0.046153846153842985,
+   "hubs": [
+    {
+     "donor": [
+      "OX387442.1",
+      "-",
+      62741054
+     ],
+     "btb_identity_to_limulus": 0.8462,
+     "n_inter": 1,
+     "n_target_seqs": 1,
+     "c2h2": 1,
+     "reads": 2,
+     "n_cis": 0,
+     "donor24": "TACCGCACGATTCTCAACCTCAAG"
+    }
+   ],
+   "hubs_ge3_partners": 0
+  },
+  {
+   "species": "Uloborus diversus",
+   "clade": "Araneae (Uloboridae)",
+   "assembly": "GCA_026930045.1",
+   "rna_run": "SRR19626865",
+   "reads_scanned": 20000000,
+   "btb_loci": 5,
+   "btb": {
+    "loci_scanned": 5,
+    "donors_spliced": 9,
+    "junctions": 15,
+    "cis": 7,
+    "far_same_chrom": 0,
+    "inter": 8,
+    "inter_reads": 18,
+    "cis_reads": 407,
+    "inter_c2h2": 6,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 6,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      7,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "inter": [
+      8,
+      1
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 145,
+     "nonAG": 5,
+     "multi": 1
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 115,
+    "donors_spliced": 360,
+    "junctions": 368,
+    "cis": 368,
+    "far_same_chrom": 0,
+    "inter": 0,
+    "inter_reads": 0,
+    "cis_reads": 29348,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 0,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      368,
+      2
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "inter": [
+      0,
+      1
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 3533,
+     "multi": 15,
+     "nonAG": 24
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 6.031678164095126e-13,
+   "hubs": [
+    {
+     "donor": [
+      "CM049477.1",
+      "-",
+      56162842
+     ],
+     "btb_identity_to_limulus": 0.7692,
+     "n_inter": 4,
+     "n_target_seqs": 2,
+     "c2h2": 4,
+     "reads": 9,
+     "n_cis": 0,
+     "donor24": "TTCCAGCAGACTCTCAACCACAGG"
+    },
+    {
+     "donor": [
+      "CM049480.1",
+      "+",
+      63663917
+     ],
+     "btb_identity_to_limulus": 0.8376,
+     "n_inter": 4,
+     "n_target_seqs": 4,
+     "c2h2": 2,
+     "reads": 9,
+     "n_cis": 0,
+     "donor24": "TGCCACACGATTCACAACCTCAAG"
+    }
+   ],
+   "hubs_ge3_partners": 2
+  },
+  {
+   "species": "Ixodes scapularis",
+   "clade": "Ixodida (tick)",
+   "assembly": "GCA_016920785.2",
+   "rna_run": "SRR30691972",
+   "reads_scanned": 20000000,
+   "btb_loci": 5,
+   "btb": {
+    "loci_scanned": 5,
+    "donors_spliced": 15,
+    "junctions": 38,
+    "cis": 17,
+    "far_same_chrom": 1,
+    "inter": 20,
+    "inter_reads": 48,
+    "cis_reads": 1096,
+    "inter_c2h2": 13,
+    "cis_c2h2": 1,
+    "inter_target_seqs": 7,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      17,
+      6
+     ],
+     "far": [
+      1,
+      1
+     ],
+     "inter": [
+      20,
+      2
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 582,
+     "multi": 15,
+     "nonAG": 35
+    }
+   },
+   "housekeeping": {
+    "loci_scanned": 127,
+    "donors_spliced": 399,
+    "junctions": 417,
+    "cis": 415,
+    "far_same_chrom": 2,
+    "inter": 0,
+    "inter_reads": 0,
+    "cis_reads": 46274,
+    "inter_c2h2": 0,
+    "cis_c2h2": 0,
+    "inter_target_seqs": 0,
+    "ag_vs_nonag_ge2reads": {
+     "cis": [
+      415,
+      3
+     ],
+     "far": [
+      2,
+      3
+     ],
+     "inter": [
+      0,
+      0
+     ]
+    },
+    "unplaced_tails": {
+     "absent": 6150,
+     "nonAG": 27,
+     "multi": 8
+    }
+   },
+   "fisher_p_interchrom_btb_vs_hk": 8.628851025600763e-25,
+   "hubs": [
+    {
+     "donor": [
+      "JADPSH020000001.1",
+      "-",
+      642489
+     ],
+     "btb_identity_to_limulus": 0.8718,
+     "n_inter": 11,
+     "n_target_seqs": 5,
+     "c2h2": 7,
+     "reads": 30,
+     "n_cis": 1,
+     "donor24": "ACCAGCAGCCTACGCCTTCCCACG"
+    },
+    {
+     "donor": [
+      "JADPSH020000012.1",
+      "-",
+      57411962
+     ],
+     "btb_identity_to_limulus": 0.8803,
+     "n_inter": 9,
+     "n_target_seqs": 5,
+     "c2h2": 6,
+     "reads": 18,
+     "n_cis": 2,
+     "donor24": "AGCAGCAGTCTACGCCTTCCCACG"
+    }
+   ],
+   "hubs_ge3_partners": 2
+  }
+ ],
+ "pairwise": {
+  "Lpol-Ttri": {
+   "interchrom_acceptors": [
+    56,
+    9
+   ],
+   "shared_acceptors_le3mm": 2,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    7,
+    1
+   ]
+  },
+  "Lpol-Tgig": {
+   "interchrom_acceptors": [
+    56,
+    24
+   ],
+   "shared_acceptors_le3mm": 7,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 2,
+   "hub_donors": [
+    7,
+    2
+   ]
+  },
+  "Lpol-Crot": {
+   "interchrom_acceptors": [
+    56,
+    4
+   ],
+   "shared_acceptors_le3mm": 1,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 2,
+   "hub_donors": [
+    7,
+    2
+   ]
+  },
+  "Lpol-Ptep": {
+   "interchrom_acceptors": [
+    56,
+    19
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    7,
+    3
+   ]
+  },
+  "Lpol-Abru": {
+   "interchrom_acceptors": [
+    56,
+    1
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    7,
+    1
+   ]
+  },
+  "Lpol-Udiv": {
+   "interchrom_acceptors": [
+    56,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    7,
+    2
+   ]
+  },
+  "Lpol-Isca": {
+   "interchrom_acceptors": [
+    56,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    7,
+    2
+   ]
+  },
+  "Ttri-Tgig": {
+   "interchrom_acceptors": [
+    9,
+    24
+   ],
+   "shared_acceptors_le3mm": 2,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Ttri-Crot": {
+   "interchrom_acceptors": [
+    9,
+    4
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Ttri-Ptep": {
+   "interchrom_acceptors": [
+    9,
+    19
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    1,
+    3
+   ]
+  },
+  "Ttri-Abru": {
+   "interchrom_acceptors": [
+    9,
+    1
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    1,
+    1
+   ]
+  },
+  "Ttri-Udiv": {
+   "interchrom_acceptors": [
+    9,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Ttri-Isca": {
+   "interchrom_acceptors": [
+    9,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Tgig-Crot": {
+   "interchrom_acceptors": [
+    24,
+    4
+   ],
+   "shared_acceptors_le3mm": 1,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    2,
+    2
+   ]
+  },
+  "Tgig-Ptep": {
+   "interchrom_acceptors": [
+    24,
+    19
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    3
+   ]
+  },
+  "Tgig-Abru": {
+   "interchrom_acceptors": [
+    24,
+    1
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    1
+   ]
+  },
+  "Tgig-Udiv": {
+   "interchrom_acceptors": [
+    24,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    2
+   ]
+  },
+  "Tgig-Isca": {
+   "interchrom_acceptors": [
+    24,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    2
+   ]
+  },
+  "Crot-Ptep": {
+   "interchrom_acceptors": [
+    4,
+    19
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    3
+   ]
+  },
+  "Crot-Abru": {
+   "interchrom_acceptors": [
+    4,
+    1
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    1
+   ]
+  },
+  "Crot-Udiv": {
+   "interchrom_acceptors": [
+    4,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    2
+   ]
+  },
+  "Crot-Isca": {
+   "interchrom_acceptors": [
+    4,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    2
+   ]
+  },
+  "Ptep-Abru": {
+   "interchrom_acceptors": [
+    19,
+    1
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    3,
+    1
+   ]
+  },
+  "Ptep-Udiv": {
+   "interchrom_acceptors": [
+    19,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    3,
+    2
+   ]
+  },
+  "Ptep-Isca": {
+   "interchrom_acceptors": [
+    19,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    3,
+    2
+   ]
+  },
+  "Abru-Udiv": {
+   "interchrom_acceptors": [
+    1,
+    8
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 1,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Abru-Isca": {
+   "interchrom_acceptors": [
+    1,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    1,
+    2
+   ]
+  },
+  "Udiv-Isca": {
+   "interchrom_acceptors": [
+    8,
+    18
+   ],
+   "shared_acceptors_le3mm": 0,
+   "shuffled_null_mean": 0.0,
+   "shared_hub_donors_le3mm": 0,
+   "hub_donors": [
+    2,
+    2
+   ]
+  }
+ },
+ "horseshoe_genome_free": {
+  "donor": "AAGTGTCCCAGCAGCCTTCTCAAG",
+  "per_species": {
+   "Lpol": {
+    "reads_scanned": 16000000,
+    "donor_reads_30nt": 202,
+    "intron_retained": 4,
+    "distinct_acceptors_ge2": 43,
+    "distinct_acceptors_any": 103
+   },
+   "Ttri": {
+    "reads_scanned": 16000000,
+    "donor_reads_30nt": 103,
+    "intron_retained": 15,
+    "distinct_acceptors_ge2": 14,
+    "distinct_acceptors_any": 66
+   },
+   "Tgig": {
+    "reads_scanned": 16000000,
+    "donor_reads_30nt": 270,
+    "intron_retained": 24,
+    "distinct_acceptors_ge2": 54,
+    "distinct_acceptors_any": 136
+   },
+   "Crot": {
+    "reads_scanned": 16000000,
+    "donor_reads_30nt": 77,
+    "intron_retained": 14,
+    "distinct_acceptors_ge2": 6,
+    "distinct_acceptors_any": 55
+   }
+  },
+  "pairs": {
+   "Lpol-Ttri": {
+    "shared": 4,
+    "of": 43,
+    "vs": 14,
+    "shuffled_mean": 0.0
+   },
+   "Lpol-Tgig": {
+    "shared": 14,
+    "of": 43,
+    "vs": 54,
+    "shuffled_mean": 0.0
+   },
+   "Lpol-Crot": {
+    "shared": 1,
+    "of": 43,
+    "vs": 6,
+    "shuffled_mean": 0.0
+   },
+   "Ttri-Tgig": {
+    "shared": 4,
+    "of": 14,
+    "vs": 54,
+    "shuffled_mean": 0.0
+   },
+   "Ttri-Crot": {
+    "shared": 0,
+    "of": 14,
+    "vs": 6,
+    "shuffled_mean": 0.0
+   },
+   "Tgig-Crot": {
+    "shared": 0,
+    "of": 54,
+    "vs": 6,
+    "shuffled_mean": 0.0
+   }
+  },
+  "tails": {
+   "Lpol": [
+    "GCAAGTTAGGCACACTGCAGTGTGTAGTGT",
+    "ATGGCTTCGTCAGTAACCTACGACTGAAGT",
+    "TGTATATGACAACTAACAACATTCAAGAAA",
+    "GAGGAAGATTCAGATGCAACACTTGCCATG",
+    "GGCACGGAATGCATCAACCACATCTCCTCA",
+    "GTTCAGAAAAAATGGAGTGGGAAAAAATGT",
+    "GTGCATCAAGGTTGCATTGGAGTGGTGGCC",
+    "GTAAACGAACAAGTTGCCCGTTTTGTCAAA",
+    "GGTCTGAAAATGAGTATGAAGAAACTCTTG",
+    "ATGGCAAGATGAGTGGGATCACTAATGTAG",
+    "ATTCACAGGGCTTCAATCACAGTCAAGCTA",
+    "GTTATGCCTTCCAACCTCTCCATGAAGACT",
+    "GAAGCCTGGTATCAGACATAGAACTCTTTG",
+    "AAGAACTCTTTGAAGATGATCCACTATCCA",
+    "CCAAGAGATTCCAGTGTATAATATGTGAAG",
+    "GTCAAAGGTATCGATGGAGAATGATGAAAG",
+    "GAATGTACAATTGTTATCAAATTGGAGATT",
+    "GTTCTAGAATATGACCAAAATCTTATAGAT",
+    "GTTATCCTCGCTACCGAAATTATGTCGGTT",
+    "TAAAACCTCATCAGGAAGAAGAAGGTATAA",
+    "GGCACTGGGGTCAAAGAACTGCAAGTCTAA",
+    "AAAAGCGATTTCGATGTACAATGTGTGAAT",
+    "GAACAGAAGAAATTTATCAAACTTCATGTG",
+    "TTGTTGGCAAGGTGTAGTGAGTATCGAGAA",
+    "GCAACCGCTACGAAATTATGTCGGTTACGA",
+    "GTCAGATAGAAGAAGTTGGTCAGTTACAGA",
+    "GCTTTTATGGTGACTTGTGTCAGGTAGTCA",
+    "GATCATTTCGTTTTAACTGGAAAGCAATGG",
+    "AAGCCAAGAAATTTTATCTCAAAAACAGCC",
+    "AGTTCGGATTATTACTGCTCGGTGGAAATA",
+    "GACATAAGTTCCGATCAAGATTGGGACGAC",
+    "GTAATCCGGCTTTTGACTCGCATGGAGAAT",
+    "GTCTAAAGTGTTTTCAGGTTAAGTTGAAGA",
+    "GAGGCAAGTTTATTTGTCATCTTTGTAATG",
+    "CAAATTTTATCACACTCTCAGGAAGAAGAG",
+    "GTCCTTCGTATAGAGAATCGAAAAAGTTTG",
+    "GACTAACAAGGTTTCATTGGATTGGGGGTC",
+    "GTTGTCACTACAGAGAGAATTTGGTATCAG",
+    "GTTATCCTCGCTACCAGTCGTCTAGACTTG",
+    "AATACACCGTTGGCTACTTGGACTTCCAGA",
+    "GTGTACATCACACGTGTGAGTCTTCCAGCA",
+    "ATCCAGGAGCTAGCTGTTTCAGCATAGTAC",
+    "GTGTAACATCTATTGACTGGAGATCCTATG"
+   ],
+   "Ttri": [
+    "GAACCCTGGTACCAGACATAGAAATATTTG",
+    "GAGCAAAGCTAGTGTGTGACATATGCCAGG",
+    "GTGGTGATGTATTATTCCGTCGGTTTCGGT",
+    "GTTATCCTCGTTACCAGTGGTCTAGACTTG",
+    "GAGGGAAATATCGGTGCTCAATTTGCCAAG",
+    "GAGTGTTTCATCTCCCTCTATCTGATGGAG",
+    "ATTCGAGTGGAGTGGTGAAGAGTGCCAACA",
+    "CCTTAGAAGATTTACAGCATCATTCTGAAG",
+    "ATACCAAGATGAGTGGGATTACTAATGTGG",
+    "GGTCAGAAAATGAGTATGAAGAAACTCTTG",
+    "TAGATATCGCAGGTCAAGTAAGTGGTCGTG",
+    "GTAAAAAACAATTTAAATGTGGTATTTGTC",
+    "CTCGTTATGAGGCATTGATGAAGGAAAAGG",
+    "GATCATATCGATACCGGTGGAAAGCTATGG"
+   ],
+   "Tgig": [
+    "GTAAACGAACGAGTTGCCCATTTTGTCAAA",
+    "GAACCCTGGTACCAGACATAGAAATTTTTG",
+    "AATACACAGTTGGCTACTTGGAATTCAAAA",
+    "GTTATCCTCGTTACCAGTGGTCTAGACTTG",
+    "GTAAATTTCTGAGTAAGGGAAGTGCCAATA",
+    "GAATGTACAATTGCTACCAAATTGGAGATT",
+    "ACCAAAAAGACGAACATGCCTTTGAATGTG",
+    "ATGGCTTTGTCAGTTACTTACGACTAAAGT",
+    "ATATTTTATTGGGATACCAGAAAGGGAATG",
+    "AAAATAATTTGGATTACATATTTGAATCTG",
+    "GAGTAAAAAGGAAGAGGTGTTACCGATATG",
+    "GAAAGTTAGGCACGCTGCAGTGCATAGTGT",
+    "ACATAACAGGAAAACTTAGCTTAATGAATA",
+    "GTCTTTGGATTTCAACAGATTTTCCAAATG",
+    "GTAGAAAATATAAGTGTTCCGTTTGCCTAG",
+    "GTCTAAAATGTTTTCAGGTTATGTTGAAGA",
+    "ATAGCCGAGGACCAGATCACTCTCATCCAT",
+    "ATGAAGTTATGATGGACCAACTAAAGAACG",
+    "CAAAGTTTATCACTCTCTCAGGCAGAAGAG",
+    "GTAACAAACTCATTGACTGGAAATCCTTTG",
+    "AGAAATTTTGGGTCTTAGCAGAAGGAACAG",
+    "GTAATCCGGCTTTTGATTCACACGGAGAAT",
+    "ATACCAAAATGAGTGGGATTACTAATGTGG",
+    "AGAAAGAATCAGACAGTGTTTTATCAAAAA",
+    "GTAGGTGGCACGTGACTACTAGGAACCATG",
+    "GTGTACATCACACGTGTGAGTTTTGCAGCA",
+    "GTATGTGTAATCTCTCACAGAAGCGTTATG",
+    "GTCACAGGATGCATCCACCGCATCTCCTCA",
+    "GATTACGATCCAGAGGTTTTTCTTCTACGA",
+    "GTGCAATTTTACCACTGAGTGACTTTGATG",
+    "GTTACCAGCACTGGATGACGACGACTAAAG",
+    "GTAAGAAGATGAGATTTGCTGATCCACTTT",
+    "GTGGCTGTTTTCCTTGTCCTCTCTGCCAGA",
+    "AGAGCAAAGAAACTTTAGAACGTGACCACT",
+    "TTATTAAGTGACATAAGAAAACCCAAAGTC",
+    "TTAAAAGATTCCAGTGTTTGTTATGTGAAA",
+    "GATACAAGTTCATTTGTCACCTTTGTAATG",
+    "GTAAAAAACAATTTAAATGCGGGCCGGTCC",
+    "GGGGCAACATCATCAAAACTTACATTAATT",
+    "GACACAAGTTCCGATCAAGGTTGGGACGAC",
+    "GTGTGGTAATTTCCTTGTTAAGGAAACAAC",
+    "AAAAGAAATATCGGTGTGAAATCTGTTTTA",
+    "GAGCAAAGCTAGTGTGTGACATATGCCAGG",
+    "AAATATTACCAAGAATTGCTAAATATAAGA",
+    "GTCCTTCTCTTAAAATGTTGGAGAAAAAAA",
+    "GTCATTTACAAGTTACCTCTACATACTCCA",
+    "TTATAATGAAGACGTCACTGTAAAAGTGCC",
+    "ATTCACAAGGCTTCAATCACAGTCAAGCTA",
+    "GTTTTTCAAAAAAGATTATTTCTACAACAA",
+    "CCTCAAGTTTTCCCACAGTAATGGTTGGTA",
+    "GCATTCTGGTTCAACAGGGTTTGGGTTCGC",
+    "TTTTTCAGATGAACTATCTTCAGTCCAGAA",
+    "GTGCTTCTTGGAAGTGTCACGTGAGTGGAA",
+    "TTTCTATGTACCGAAGAGGAACCACCCGCG"
+   ],
+   "Crot": [
+    "GGTACTGGGGTCAAAGAACTGCAAGTCTAG",
+    "AACATAAAGAAGAATTTATCTTGGAATGTG",
+    "GTCAGAAGGTTTGGATAACACCTAAATCTA",
+    "GAGGAAGGACTGGACGTTTGAGGTTGGTCC",
+    "ATAAAAGGATGCTCCCCCAGACTTCAATTG",
+    "ATACAGAGTTTTTTTCGAAGGATATTTCTT"
+   ]
+  }
+ },
+ "independent_sample_replication": {
+  "Isca": {
+   "run": "SRR34872353",
+   "reads": 12000000,
+   "junctions_tested": 20,
+   "replicated": 9,
+   "reads_on_junctions": 23,
+   "control_probes": 100,
+   "control_hit": 0,
+   "control_reads": 0
+  },
+  "Udiv": {
+   "run": "SRR19626862",
+   "reads": 10000000,
+   "junctions_tested": 8,
+   "replicated": 1,
+   "reads_on_junctions": 1,
+   "control_probes": 40,
+   "control_hit": 0,
+   "control_reads": 0
+  },
+  "Tgig": {
+   "run": "SRR11233735",
+   "reads": 8000000,
+   "junctions_tested": 24,
+   "replicated": 7,
+   "reads_on_junctions": 22,
+   "control_probes": 120,
+   "control_hit": 0,
+   "control_reads": 0
+  },
+  "Crot": {
+   "run": "SRR14663349",
+   "reads": 8000000,
+   "junctions_tested": 4,
+   "replicated": 1,
+   "reads_on_junctions": 1,
+   "control_probes": 20,
+   "control_hit": 0,
+   "control_reads": 0
+  }
+ },
+ "totals": {
+  "inter": 144,
+  "zf": 108,
+  "hki": 8,
+  "hkn": 3536,
+  "ag": 144,
+  "nag": 7,
+  "reads": 160000000,
+  "tick_between_14_largest_scaffolds": 17
+ },
+ "verdict": "Conserved in horseshoe crabs; present in house spider, Uloborus and tick; Argiope inconclusive. Sequence-level only, not refereed."
+}

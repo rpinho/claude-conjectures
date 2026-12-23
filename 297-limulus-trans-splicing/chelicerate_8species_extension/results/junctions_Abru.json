@@ -1,0 +1,4708 @@
+{
+ "summary": {
+  "species": "Abru",
+  "genome": "data/genomes/Abru.fa",
+  "reads": 20000000,
+  "BTB": {
+   "loci_scanned": 4,
+   "donors_spliced": 5,
+   "junctions": 6,
+   "cis": 5,
+   "far_same_chrom": 0,
+   "inter": 1,
+   "inter_reads": 2,
+   "cis_reads": 90,
+   "inter_c2h2": 1,
+   "cis_c2h2": 0,
+   "inter_target_seqs": 1,
+   "ag_vs_nonag_ge2reads": {
+    "cis": [
+     5,
+     0
+    ],
+    "far": [
+     0,
+     0
+    ],
+    "inter": [
+     1,
+     0
+    ]
+   },
+   "unplaced_tails": {
+    "absent": 77,
+    "nonAG": 1
+   }
+  },
+  "HK": {
+   "loci_scanned": 124,
+   "donors_spliced": 124,
+   "junctions": 124,
+   "cis": 124,
+   "far_same_chrom": 0,
+   "inter": 0,
+   "inter_reads": 0,
+   "cis_reads": 662,
+   "inter_c2h2": 0,
+   "cis_c2h2": 0,
+   "inter_target_seqs": 0,
+   "ag_vs_nonag_ge2reads": {
+    "cis": [
+     124,
+     0
+    ],
+    "far": [
+     0,
+     0
+    ],
+    "inter": [
+     0,
+     0
+    ]
+   },
+   "unplaced_tails": {
+    "absent": 306,
+    "nonAG": 1
+   }
+  },
+  "hubs": [
+   {
+    "donor": [
+     "OX387442.1",
+     "-",
+     62741054
+    ],
+    "btb_identity_to_limulus": 0.8462,
+    "n_inter": 1,
+    "n_target_seqs": 1,
+    "c2h2": 1,
+    "reads": 2,
+    "n_cis": 0,
+    "donor24": "TACCGCACGATTCTCAACCTCAAG"
+   }
+  ]
+ },
+ "junctions": [
+  {
+   "kind": "HK",
+   "gene": "HK_RpL13A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    136900201
+   ],
+   "donor24": "AAAATGACGGGCTTTTCAGAAAAA",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    136900845
+   ],
+   "tail24": "CCAATTATAATTGATGCCAGGGGA",
+   "cls": "cis",
+   "dist": 644,
+   "reads": 4,
+   "offsets": 4,
+   "read": "CCAATTATAATTGATGCCAGGGGACACCTCCTTGGTCGATTAGCAGCAATAACTGCAAAAACTTTGCTTAATGGACAAAAAGTAACAGTTGTAAGATGTGAAGGTATAAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8344003
+   ],
+   "donor24": "AAGCGAGTAATTACTTTAAGAAAA",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8346076
+   ],
+   "tail24": "TCTTTGTTAACTCATACTAAACGT",
+   "cls": "cis",
+   "dist": 2073,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TCTTTGTTAACTCATACTAAACGTGCAGCAACTGAAAAAATAAACTTGAAATTTATTGATACATCATCTAAATTTGGACATGGAAGATTCCAGACTCN",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1alpha1",
+   "donor": [
+    "OX387444.1",
+    "+",
+    129723849
+   ],
+   "donor24": "TTCAAGATGTCTACAAAATTGGAG",
+   "acceptor": [
+    "OX387444.1",
+    "+",
+    129723928
+   ],
+   "tail24": "GTATTGGTACTGTGCCAGTTGGAA",
+   "cls": "cis",
+   "dist": 79,
+   "reads": 14,
+   "offsets": 14,
+   "read": "GTATTGGTACTGTGCCAGTTGGAAGAGTTGAAACTGGTATTATCAAACCTGGTATGGTTGTTACCTTCGCTCCTTGCAACTTGACCACTGAGGTGAAATCCGTGGAAATGCATCACGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL17",
+   "donor": [
+    "OX387439.1",
+    "+",
+    67341826
+   ],
+   "donor24": "ACAGAGCTCATGGTCGAATTAACC",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    67343244
+   ],
+   "tail24": "CTTACATGAGCAGTCCCTCTCACA",
+   "cls": "cis",
+   "dist": 1418,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTTACATGAGCAGTCCCTCTCACATTGAAGTTATCTTGAGTGAAAAGGAACAAGTGGTTGCTAAACCTACCGCTGAAGAAGAGGCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsp83",
+   "donor": [
+    "OX387449.1",
+    "-",
+    56450550
+   ],
+   "donor24": "GACAAGAATGACAAGTCTGTTAAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    56450276
+   ],
+   "tail24": "GATCTTGTGATGCTGCTCTTTGAG",
+   "cls": "cis",
+   "dist": 274,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GATCTTGTGATGCTGCTCTTTGAGACTTCTCTCCTGTGCTCTGGCTTTGCCCTGGAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117178431
+   ],
+   "donor24": "TCATGAGTTGCAATCTTATTGGAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117177856
+   ],
+   "tail24": "GTATGTTCCAAAGGTTAGATAAAA",
+   "cls": "cis",
+   "dist": 575,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTATGTTCCAAAGGTTAGATAAAATGAGAAAAAACGCTTTTGCCAGCGTGTGCCTTTTCGGAGAAGATAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIS",
+   "donor": [
+    "OX387443.1",
+    "+",
+    91625473
+   ],
+   "donor24": "AGGCTTGGAAGAAACTACTCCCAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    91628956
+   ],
+   "tail24": "AGACTCCAAATTCAAAAGGTGATG",
+   "cls": "cis",
+   "dist": 3483,
+   "reads": 1,
+   "offsets": 1,
+   "read": "AGACTCCAAATTCAAAAGGTGATGGTAATGGGAATGGTAAGGATTCTAAAGGAGAAAATTCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_5",
+   "donor": [
+    "OX387449.1",
+    "-",
+    76776660
+   ],
+   "donor24": "TAATGAAAATGAAAGAAACAGCAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    76776127
+   ],
+   "tail24": "AAAGTTATCTAGGACAACCAGTGA",
+   "cls": "cis",
+   "dist": 533,
+   "reads": 2,
+   "offsets": 2,
+   "read": "AAAGTTATCTAGGACAACCAGTGAAAAATGCTGTAGTAACTGTTCCTGCTTATTTTAATGATTCTCAAAGACAGGCTACAAAGGATGCTGGTCAAATTGCTGGATTAAATGTATTGAGAGTAATC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_5",
+   "donor": [
+    "OX387449.1",
+    "-",
+    76775748
+   ],
+   "donor24": "TGGTATTGATAAAACTGACAAAAT",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    76775492
+   ],
+   "tail24": "TATTGCTGTTTATGACTTGGGTGG",
+   "cls": "cis",
+   "dist": 256,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TATTGCTGTTTATGACTTGGGTGGTGGAACTTTTGATATATCCATCCTGGAAATCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL23",
+   "donor": [
+    "OX387450.1",
+    "-",
+    74639362
+   ],
+   "donor24": "TTATAAATTGTGCTGACAATACAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    74634007
+   ],
+   "tail24": "GTGCAAAAAATTTGTACATAATTG",
+   "cls": "cis",
+   "dist": 5355,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GTGCAAAAAATTTGTACATAATTGCTGTTAATGGAATCAAAGGTCGACTTAACAGATTACCTGCTGCTGGTGCAGGTGACATGATTGTTGCTACAGTGAAGAAAGGCAAACCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1alpha1",
+   "donor": [
+    "OX387444.1",
+    "+",
+    129723196
+   ],
+   "donor24": "AACATGATTACTGGCACATCTCAA",
+   "acceptor": [
+    "OX387444.1",
+    "+",
+    129723294
+   ],
+   "tail24": "GCTGATTGTGCTGTATTAGTAGTA",
+   "cls": "cis",
+   "dist": 98,
+   "reads": 11,
+   "offsets": 11,
+   "read": "GCTGATTGTGCTGTATTAGTAGTAGCAGCTGGTACTGGTGAATTTGAAGCTGGTATTTCTAAAAATGGTCAGACAAGAGAACATGCTTTGTTAGCTTACACACT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117184227
+   ],
+   "donor24": "AAAGCAATGCTATTGCCTTTTATG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117182869
+   ],
+   "tail24": "TCGGTAATGACGAACTCAATGGCA",
+   "cls": "cis",
+   "dist": 1358,
+   "reads": 7,
+   "offsets": 7,
+   "read": "TCGGTAATGACGAACTCAATGGCAAAACACAATTTGAAAAGGCCCAGATTTTGATGTGGATGAACTTTGCTGACAGTGAGATTTTGCCTCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS8",
+   "donor": [
+    "OX387447.1",
+    "+",
+    32587401
+   ],
+   "donor24": "GGCCGACCTGCCGCTAACACTAAA",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    32587585
+   ],
+   "tail24": "ATTGGACCTCAAAGAATCCATACA",
+   "cls": "cis",
+   "dist": 184,
+   "reads": 5,
+   "offsets": 5,
+   "read": "ATTGGACCTCAAAGAATCCATACAGTACGAACTAGAGGCGGTAATAAAAAATATAGAGCCTTAAGGCTTGACCATGGAAATTTTGCATGGGCCTCCGAACATTGCACTCGAAGAACAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIFbeta",
+   "donor": [
+    "OX387445.1",
+    "+",
+    131724875
+   ],
+   "donor24": "TAAACGTTACATGGATTTAAAAAG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    131725654
+   ],
+   "tail24": "AGATATGATATTGAAAGCTAGTCA",
+   "cls": "cis",
+   "dist": 779,
+   "reads": 8,
+   "offsets": 7,
+   "read": "AGATATGATATTGAAAGCTAGTCAACCAGAAAGACAAGTGAAACAATTGTCAAAGGCTGTTACCAGCTTTAAACCTATATCTGATCATAAGCATAATATTGAATATGAACAAAAGAAGAAGGCTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS4",
+   "donor": [
+    "OX387447.1",
+    "-",
+    10256542
+   ],
+   "donor24": "ACAGGGACACAGCTTTGCTACCAG",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    10254399
+   ],
+   "tail24": "GTTAAATTATGTGTTCGTCATCGG",
+   "cls": "cis",
+   "dist": 2143,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTTAAATTATGTGTTCGTCATCGGAAAGAGTAACAAACCATTCATCTCCCTGCCCAGAGGCAGAGGTGTCAAACTCTCTGTTGCAGAAGAAAGAGACAGAAGGTTGGCTGCAAAATCCCAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1alpha1",
+   "donor": [
+    "OX387444.1",
+    "+",
+    129723462
+   ],
+   "donor24": "ACTACTGAACCACCTTTTAGTGAA",
+   "acceptor": [
+    "OX387444.1",
+    "+",
+    129723569
+   ],
+   "tail24": "TCTCGATTTGAAGAAATCAAGAAG",
+   "cls": "cis",
+   "dist": 107,
+   "reads": 10,
+   "offsets": 9,
+   "read": "TCTCGATTTGAAGAAATCAAGAAGGAAGTATCCACATATATTAAAAAGATAGGTTATAATCCAGCTACTGTACCATTTGTTCCAATTTCTGGATGGAATGGTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82224106
+   ],
+   "donor24": "AAATTGGGCATCACTCCTGATGAT",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82224023
+   ],
+   "tail24": "ATGGAGGAAATGTATAAAAAGGCT",
+   "cls": "cis",
+   "dist": 83,
+   "reads": 3,
+   "offsets": 3,
+   "read": "ATGGAGGAAATGTATAAAAAGGCTCATGCTGCCATCAGAGCCAACCCAGAACACAAGCCTCCTCCTGAAAAGAAGGTCGTCAAGAAACGATGGAACCGTGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn10",
+   "donor": [
+    "OX387450.1",
+    "-",
+    19111737
+   ],
+   "donor24": "TCTTAATGGTAAAGATGGAAGTGG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    19110720
+   ],
+   "tail24": "CTCTCATCTAGTTACTGTTCCTCC",
+   "cls": "cis",
+   "dist": 1017,
+   "reads": 15,
+   "offsets": 15,
+   "read": "CTCTCATCTAGTTACTGTTCCTCCGGGACCTCATCTTTCTGATGCCTTAGTTAGCTCTCCAGTTGTGCAAGGAGAAGATGGCAGTGGTGCTGTTGGAATTGGTGGCATGGGCTATGAATTTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS17",
+   "donor": [
+    "OX387443.1",
+    "+",
+    108898863
+   ],
+   "donor24": "AAAATTAAGGAACAAAATCGCAGG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    108901972
+   ],
+   "tail24": "ATTTGTAACACATTTAATGAAAAG",
+   "cls": "cis",
+   "dist": 3109,
+   "reads": 8,
+   "offsets": 7,
+   "read": "ATTTGTAACACATTTAATGAAAAGAATCCAACGGGGCCCAGTTCGAGGCATTTCCATTAAGCTGCAGGAGGAGGAGAGAGAAAGGAGGGACAACTATGTACCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpLP0",
+   "donor": [
+    "OX387445.1",
+    "-",
+    138229498
+   ],
+   "donor24": "GATCTGCGTGCTAAATTCATGGAG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    138229415
+   ],
+   "tail24": "GGTGTAATGAATGTTGCAGCTGTG",
+   "cls": "cis",
+   "dist": 83,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GGTGTAATGAATGTTGCAGCTGTGTCCTTGGAAATTGGTTATCCAACTTTAGCATCTGTACCTCATTCCATTGTAAATGGCTTGAAGAAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpLP0",
+   "donor": [
+    "OX387445.1",
+    "-",
+    138229274
+   ],
+   "donor24": "ATAACTTTCAAAGAGGCAGAAATG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    138228457
+   ],
+   "tail24": "GCTAAAGAATATCTGAAAGATCCT",
+   "cls": "cis",
+   "dist": 817,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GCTAAAGAATATCTGAAAGATCCTTCCAAGTTTGCTGCTGCCGCCGCTGCGGCTGCCCCTGCTGCAGGTGGTGGTGGTGAAGCTAAGAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82229789
+   ],
+   "donor24": "ACGAACAAAGACATTATTTGTCAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82229704
+   ],
+   "tail24": "ATAGCGTATGCCAGAATCGAAGGT",
+   "cls": "cis",
+   "dist": 85,
+   "reads": 90,
+   "offsets": 74,
+   "read": "ATAGCGTATGCCAGAATCGAAGGTGATGTCATTGTATGTGCTGCCTATGCACATGAATTGCCTCGATATGGCATCAAGGTCGGGTTGACTAATTATGCAGCTGCATATTGTACCGGATTACTAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS16",
+   "donor": [
+    "OX387445.1",
+    "-",
+    80044652
+   ],
+   "donor24": "GTGGTCATATATCACAAATTTATG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    80042529
+   ],
+   "tail24": "CTATTCGTCAAGCTATTTCTAAAG",
+   "cls": "cis",
+   "dist": 2123,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTATTCGTCAAGCTATTTCTAAAGCTTTGATTGCTTATTATCAGAAATATGTAGATGAAGCTTCCAAAAAGGAAATCAAAGACATTTTAATTCAATAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#1",
+   "donor": [
+    "OX387443.1",
+    "+",
+    24735300
+   ],
+   "donor24": "GAACAAACCTTAACAACAGACGAT",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    24735400
+   ],
+   "tail24": "CTCCAAAATCGGAGAAGTAGAGCA",
+   "cls": "cis",
+   "dist": 100,
+   "reads": 3,
+   "offsets": 3,
+   "read": "CTCCAAAATCGGAGAAGTAGAGCAGCAATGTCCTCTAGTATGGAAATGCAGAGGAGGCCTAGGAGTAGCACAGATCATTCCTCAAATTTAGTCCCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114292332
+   ],
+   "donor24": "TTAGGAAACCCTATTGATGGAAAA",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114293034
+   ],
+   "tail24": "GGAGCCATTAATTGTTCAAGACGT",
+   "cls": "cis",
+   "dist": 702,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GGAGCCATTAATTGTTCAAGACGTGCTCGAGTAGGCGTAAAAGCTCCAGGTATCATTCCTCGAATTTCTGTACGAGAGCCTATGTTGACAGGAGTCAAAGCTGTAGACAGTTTAGTACCAATTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynbeta",
+   "donor": [
+    "OX387450.1",
+    "-",
+    44199216
+   ],
+   "donor24": "AGATTCACTCAAGCTGGTTCAGAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    44198445
+   ],
+   "tail24": "GTATCTGCTTTGTTGGGTCGTATT",
+   "cls": "cis",
+   "dist": 771,
+   "reads": 46,
+   "offsets": 40,
+   "read": "GTATCTGCTTTGTTGGGTCGTATTCCATCTGCTGTAGGTTATCAACCAACTCTGGCAACTGATATGGGTACTATGCAGGAGCGTATTACCACCACAAAGAAGGGATCCATCACATCTGTGCAGGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIS",
+   "donor": [
+    "OX387443.1",
+    "+",
+    91614572
+   ],
+   "donor24": "AAAATGATTGCAAATGGCGCTCTT",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    91625201
+   ],
+   "tail24": "GAGCAAGCTTTGGATTTATTAAAG",
+   "cls": "cis",
+   "dist": 10629,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GAGCAAGCTTTGGATTTATTAAAGGCTTTGCGAGATTTACCGATAACATTGGATATACTCCAAAAAACAAGAATTGGCATGACTGTCAATTCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL8",
+   "donor": [
+    "OX387442.1",
+    "-",
+    96034428
+   ],
+   "donor24": "AGAGATGCTTCTGCTGGTAGAAAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    96034172
+   ],
+   "tail24": "GTTGGTCTTATTGCTGCCCGTCGT",
+   "cls": "cis",
+   "dist": 256,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGGTCTTATTGCTGCCCGTCGTACAGGTCGTATTCGTGGTGGCAAGACATCAGTAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpLP0",
+   "donor": [
+    "OX387445.1",
+    "-",
+    138234941
+   ],
+   "donor24": "GGAAAATAATCCTGCCCTTGAAAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    138234611
+   ],
+   "tail24": "GCTGCTTCCTCATATCCGAGGTAA",
+   "cls": "cis",
+   "dist": 330,
+   "reads": 7,
+   "offsets": 7,
+   "read": "GCTGCTTCCTCATATCCGAGGTAATGTGGGCTTTGTCTTTACCAAAGAAGACTTGGTTGATGTTCGGGACAAGATTATGGACAATAAGGTTAAGGCTCCCGCACGTGCTGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CG7483",
+   "donor": [
+    "OX387443.1",
+    "-",
+    75275101
+   ],
+   "donor24": "ATATTTTGCAACACAAAAAGGAAG",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    75272823
+   ],
+   "tail24": "GTTGATTGGCTTACAGAAAAAATG",
+   "cls": "cis",
+   "dist": 2278,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGATTGGCTTACAGAAAAAATGCGAGATGCTAATTTTACTGTGTCTTCTATGCATGGAGATATGCCTCAGAAGGAAAGAGATGCCATTATGAAGGAATTCCGATCTGGACAGACAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha2",
+   "donor": [
+    "OX387447.1",
+    "-",
+    103642340
+   ],
+   "donor24": "GAGCTCCTTCAGTAGGAATTAAGT",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    103638880
+   ],
+   "tail24": "CTTCTAATGGAGTAGTATTAGCTA",
+   "cls": "cis",
+   "dist": 3460,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTTCTAATGGAGTAGTATTAGCTACTGAGAAGAATTACAAGTCTGTTTTATATGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#0",
+   "donor": [
+    "OX387442.1",
+    "-",
+    62743331
+   ],
+   "donor24": "GAACAAACTCTTACTACGGACAAT",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    62742395
+   ],
+   "tail24": "GTTCCTTCTAATAGTCAAAATAGT",
+   "cls": "cis",
+   "dist": 936,
+   "reads": 38,
+   "offsets": 35,
+   "read": "GTTCCTTCTAATAGTCAAAATAGTACAGGGCACGTAAATCTTCCATCTGTAAGTGGCTTAGAAATATCGAGGCGGTCAATGAGTAGCACAGATAGTGTCAGCCAAGCCGTAGTTCCTGCTTCAGAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynbeta",
+   "donor": [
+    "OX387450.1",
+    "-",
+    44202694
+   ],
+   "donor24": "TTTTGGAGGTTGCTCAACATTTAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    44201775
+   ],
+   "tail24": "GTGAAAGCACAGTCCGTACCATTG",
+   "cls": "cis",
+   "dist": 919,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTGAAAGCACAGTCCGTACCATTGCTATGGATGGTACTGAAGGCTTGGTTCGTGGAAACGTAGTTATTGATACCAACGCACCTATTACTATTCCTGTTGGACCTGAAACATTAGGAAGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#1",
+   "donor": [
+    "OX387443.1",
+    "+",
+    24735554
+   ],
+   "donor24": "ATCAACAACCAGAAAGTCCACCAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    24735873
+   ],
+   "tail24": "ATATCAAACCTGAACTATTAGAAT",
+   "cls": "cis",
+   "dist": 319,
+   "reads": 4,
+   "offsets": 4,
+   "read": "ATATCAAACCTGAACTATTAGAATTAGACCCACCTATGTCACCAGTTGCGGGCCCATCTCATAGTACTGATAATTCTATGATGATGTATATGGACCAATCTAGTGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82230442
+   ],
+   "donor24": "AAGTTAAATTCAGAAGGCGACGTG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82229905
+   ],
+   "tail24": "AAGGAAGAACTGATTACTATGCCA",
+   "cls": "cis",
+   "dist": 537,
+   "reads": 3,
+   "offsets": 3,
+   "read": "AAGGAAGAACTGATTACTATGCCAGAGTTCGACTTGTTGTTCAAGACAAAAATAAGTATAACACTCCCAAATACCGAATGATAGTTCGTTTTACG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS19b",
+   "donor": [
+    "OX387449.1",
+    "+",
+    67610395
+   ],
+   "donor24": "AGCACTTGCAGCTCACTTGAAAAA",
+   "acceptor": [
+    "OX387449.1",
+    "+",
+    67611553
+   ],
+   "tail24": "ATCCGGAAAACTAAAAGTACCAGA",
+   "cls": "cis",
+   "dist": 1158,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATCCGGAAAACTAAAAGTACCAGAATGGGTTGATGTAGTCAAGTCTGGTATGCATAAAGAACTTGCC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS19b",
+   "donor": [
+    "OX387449.1",
+    "+",
+    67611654
+   ],
+   "donor24": "AAGACTGGTTTTACACCAGATGTG",
+   "acceptor": [
+    "OX387449.1",
+    "+",
+    67612602
+   ],
+   "tail24": "CATCAGTAGCAAGACATCTGTACA",
+   "cls": "cis",
+   "dist": 948,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CATCAGTAGCAAGACATCTGTACATGAGATCACCTGCTGGTGTAGGTGCTCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3e",
+   "donor": [
+    "OX387442.1",
+    "-",
+    70080313
+   ],
+   "donor24": "TTGAAAGAATTCATTGATAGCAAT",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    70080196
+   ],
+   "tail24": "ACAAAAGAGTTGAATGATAATTTT",
+   "cls": "cis",
+   "dist": 117,
+   "reads": 14,
+   "offsets": 14,
+   "read": "ACAAAAGAGTTGAATGATAATTTTCCCTTTGGATCTCAACTTGTTACACTGCAACAGCGAACATGGTTGATTCATTGGAGTCTCTTTGTTTTCTTTAATCACCCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1alpha1",
+   "donor": [
+    "OX387444.1",
+    "+",
+    129722759
+   ],
+   "donor24": "AAATTCGAGAAAGAAGCCCAGGAG",
+   "acceptor": [
+    "OX387444.1",
+    "+",
+    129723016
+   ],
+   "tail24": "ATGGGTAAAGGCTCATTCAAATAT",
+   "cls": "cis",
+   "dist": 257,
+   "reads": 13,
+   "offsets": 13,
+   "read": "ATGGGTAAAGGCTCATTCAAATATGCATGGGTCTTGGATAAACTAAAAGCAGAACGAGAACGTGGTATTACTATTGATATCACATTGTGGAAGTTCGAAACAGCTAAATATTATGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS13",
+   "donor": [
+    "OX387449.1",
+    "+",
+    123596936
+   ],
+   "donor24": "CATGGGTCGTATGCATGCACCAGG",
+   "acceptor": [
+    "OX387449.1",
+    "+",
+    123598415
+   ],
+   "tail24": "AAAGGGTATTTCCCAGTCATCTCT",
+   "cls": "cis",
+   "dist": 1479,
+   "reads": 2,
+   "offsets": 2,
+   "read": "AAAGGGTATTTCCCAGTCATCTCTACCATACAGACGAAGTGTTCCTACGTGGCTAAAATTGTCATCGGATGACGTTACTGAACAACTTTGCAAATTGGCCAAGAAAGGTTTAAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS13",
+   "donor": [
+    "OX387449.1",
+    "+",
+    123598464
+   ],
+   "donor24": "CCATACAGACGAAGTGTTCCTACG",
+   "acceptor": [
+    "OX387449.1",
+    "+",
+    123599580
+   ],
+   "tail24": "TGGCTAAAATTGTCATCGGATGAC",
+   "cls": "cis",
+   "dist": 1116,
+   "reads": 3,
+   "offsets": 3,
+   "read": "TGGCTAAAATTGTCATCGGATGACGTTACTGAACAACTTTGCAAATTGGCCAAGAAAGGTTTAACTCCATCACAAATTGGTGTAATCTTGAGAGATTCTCATGGTGTTGCCCAAGTGCG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS13",
+   "donor": [
+    "OX387449.1",
+    "+",
+    123599659
+   ],
+   "donor24": "AAGGTTTAACTCCATCACAAATTG",
+   "acceptor": [
+    "OX387449.1",
+    "+",
+    123601207
+   ],
+   "tail24": "GTGTAATCTTGAGAGATTCTCATG",
+   "cls": "cis",
+   "dist": 1548,
+   "reads": 17,
+   "offsets": 16,
+   "read": "GTGTAATCTTGAGAGATTCTCATGGTGTTGCCCAGGTACGTTGGGTTACTGGAAACAAAATTTTGAGAATTTTGAAAGCTAAAGGATTTGCTCCTGATCTTCCCGAAGACTTGTACCACCTGAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS2",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107682272
+   ],
+   "donor24": "TATTTATTCTCACTGCCTATTAAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107681146
+   ],
+   "tail24": "GAATGTGAAATCATTGATTTCTTC",
+   "cls": "cis",
+   "dist": 1126,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GAATGTGAAATCATTGATTTCTTCCTTGGAAGTAATTTGAAAGATGATGTCATGAAGATTATGCCTGTCCAGAAACAAACTAGAGCTGGTCAACGCACAAGATTTAAGGCTATTGTAGCCAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL23",
+   "donor": [
+    "OX387450.1",
+    "-",
+    74629584
+   ],
+   "donor24": "TAAACAACAAAGGTGAAATGAAAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    74628630
+   ],
+   "tail24": "GGTCTGCCATAACAGGACCAGTTG",
+   "cls": "cis",
+   "dist": 954,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GGTCTGCCATAACAGGACCAGTTGCAAAAGAATGTGCAGATCTCTGGCCAAGAATAGCCTCCAATGCCAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF5",
+   "donor": [
+    "OX387445.1",
+    "-",
+    132669329
+   ],
+   "donor24": "AATGTTAATCGTTGTGACTTTCAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    132668986
+   ],
+   "tail24": "CTAATTGACATTAGTGATGATGGT",
+   "cls": "cis",
+   "dist": 343,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CTAATTGACATTAGTGATGATGGTTTTGTTACACTTATGAATGATAAAGGTGAAACACGTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS9",
+   "donor": [
+    "OX387450.1",
+    "+",
+    52821662
+   ],
+   "donor24": "TGGATCAGGAATTGAAATACATTG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    52822515
+   ],
+   "tail24": "GTGATTTTGGATTAAGAAACAAAA",
+   "cls": "cis",
+   "dist": 853,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTGATTTTGGATTAAGAAACAAAAGAGAGGTATGGAGAGTTAAATATACTCTAGCAAAGATTCGTAAAGCTGCTCGAGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL15",
+   "donor": [
+    "OX387447.1",
+    "+",
+    70933250
+   ],
+   "donor24": "GATTAGGATACCGTGCTAAACAAG",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    70934437
+   ],
+   "tail24": "GATATGTTGTATATCGTATAAGAA",
+   "cls": "cis",
+   "dist": 1187,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GATATGTTGTATATCGTATAAGAATCCGTCGTGGTGGTCGTAAGAAGCAAGTACCAAAGGGTTGCACTTACGGAAAACCCAAAAATCATGGTGTAAACCAATTGAAACCTGTCCGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#0",
+   "donor": [
+    "OX387442.1",
+    "-",
+    62742229
+   ],
+   "donor24": "TACAAGGTCCAGACAGTCCACAAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    62741234
+   ],
+   "tail24": "ATATCAAACCACAAATTCTTTCAT",
+   "cls": "cis",
+   "dist": 995,
+   "reads": 41,
+   "offsets": 40,
+   "read": "ATATCAAACCACAAATTCTTTCATTTGATGACCCACCCATCTCCCCTGTTGCCGGAACATCGCATGGATCAGAAAGGTCCATGATGATGTACATGGACCAGTCAGGTGTGGCATCCATACCTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#0",
+   "donor": [
+    "OX387442.1",
+    "-",
+    62742229
+   ],
+   "donor24": "TACAAGGTCCAGACAGTCCACAAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    62742074
+   ],
+   "tail24": "ATGTACCTGCCATTGGACGTGGGG",
+   "cls": "cis",
+   "dist": 155,
+   "reads": 4,
+   "offsets": 4,
+   "read": "ATGTACCTGCCATTGGACGTGGGGCTCCCTGTCATGACACCTTGCCTATCAGTGTCAAAGAAGAGCCTGATATGTATTTAACTGAAGTTAGCACCAGGCCTGTCAATATGAAAGGAGGGCCTGATT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114295874
+   ],
+   "donor24": "ATCTATGATGATTTATCAAAACAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114297483
+   ],
+   "tail24": "GCTGTTGCCTACCGTCAAATGTCC",
+   "cls": "cis",
+   "dist": 1609,
+   "reads": 9,
+   "offsets": 9,
+   "read": "GCTGTTGCCTACCGTCAAATGTCCCTTCTATTGAGGAGGCCCCCAGGTCGTGAAGCCTACCCAGGTGATGTCTTCTACCTCCACTCTCGTCTCCTGGAGAGAGCAGCCAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS15Aa",
+   "donor": [
+    "OX387442.1",
+    "-",
+    142155886
+   ],
+   "donor24": "TTTGTTGCCCTCCAGACAGTTTGG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    142153775
+   ],
+   "tail24": "ATACCTAGTGCTCACCACTTCTGG",
+   "cls": "cis",
+   "dist": 2111,
+   "reads": 5,
+   "offsets": 5,
+   "read": "ATACCTAGTGCTCACCACTTCTGGAGGTATTATGGACCATGAGGAAGCAAGGAGAAAACATTTGGGGGGCAAAATTTTAGGATTCTTCTTTTGATGTAATATAATTGAAAAATAAAAGTGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1beta",
+   "donor": [
+    "OX387451.1",
+    "+",
+    34766174
+   ],
+   "donor24": "TTATTTGGATCAGATGATGAAGAA",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    34767223
+   ],
+   "tail24": "GATGCAGAAGCAGAGAAGTTGAAA",
+   "cls": "cis",
+   "dist": 1049,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GATGCAGAAGCAGAGAAGTTGAAACAAGAGCGACTGAAGCAGTATGCAGAGAAGAAATCAAAAAAACCTGGTGTCATTGCCAAGTCCAGTGTAGTTCTGGATGTCAAACCATGGGATGATGAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1beta",
+   "donor": [
+    "OX387451.1",
+    "+",
+    34767287
+   ],
+   "donor24": "AGTATGCAGAGAAGAAATCAAAAA",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    34768525
+   ],
+   "tail24": "AACCTGGTGTCATTGCCAAGTCCA",
+   "cls": "cis",
+   "dist": 1238,
+   "reads": 5,
+   "offsets": 5,
+   "read": "AACCTGGTGTCATTGCCAAGTCCAGTGTAGTTCTGGATGTCAAACCATGGGATGATGAAACAGACATGGCAGAGCTTGAAAAATGTGTACGTACTGTTGAATGTGATGGCCTGAAATG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1beta",
+   "donor": [
+    "OX387451.1",
+    "+",
+    34768651
+   ],
+   "donor24": "GTGATGGCCTGAAATGGGGAGCTT",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    34771176
+   ],
+   "tail24": "CTAAACTTGTACCTCTTGCCTATG",
+   "cls": "cis",
+   "dist": 2525,
+   "reads": 5,
+   "offsets": 5,
+   "read": "CTAAACTTGTACCTCTTGCCTATGGTATTAAGAAACTGCAAATTATGTGTGTTGTAGAGGATGATAAGGTCAGCATTGATTGGCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122679670
+   ],
+   "donor24": "GGCATCAGTTGGTGGATGCACAAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122679798
+   ],
+   "tail24": "GTTGACAACGCATTCTGGTTGTGG",
+   "cls": "cis",
+   "dist": 128,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGACAACGCATTCTGGTTGTGGTCCTTCCAAGGCAAACTTCTGAGGAAACATGACTTGGAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosbeta3",
+   "donor": [
+    "OX387448.1",
+    "+",
+    68592096
+   ],
+   "donor24": "ATCTAACCTTCTTTATGAAAGGAG",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    68593106
+   ],
+   "tail24": "GTTTGGTCCATATTTTGTATGCCC",
+   "cls": "cis",
+   "dist": 1010,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTTGGTCCATATTTTGTATGCCCTGTTATAGCTGGATTAGAATATGGCACTTGGGAGCCTTACATTTGTAATATGGATGTATTAGGTTCAAAAGATGTACCAGATGATTAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosbeta3",
+   "donor": [
+    "OX387448.1",
+    "+",
+    68593284
+   ],
+   "donor24": "GAAGCATTATGGGAACCTGATATG",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    68595613
+   ],
+   "tail24": "GGACCTGAAGAACTCTTTGAAAAA",
+   "cls": "cis",
+   "dist": 2329,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGACCTGAAGAACTCTTTGAAAAAATTTCACAAGCATTGATTAATGCTTTTGACCGTGATGCCATTTCTGGTTGGGGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS18",
+   "donor": [
+    "OX387441.1",
+    "+",
+    120253835
+   ],
+   "donor24": "CAGAGGTCTGAGACATTACTGGGG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    120254672
+   ],
+   "tail24": "CCTCCGAGTGCGTGGTCAACATAC",
+   "cls": "cis",
+   "dist": 837,
+   "reads": 4,
+   "offsets": 4,
+   "read": "CCTCCGAGTGCGTGGTCAACATACCAAAACTACCGGCAGGAGAGGAAGAACTGTTGGTGTATCCAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7A",
+   "donor": [
+    "OX387448.1",
+    "-",
+    129836068
+   ],
+   "donor24": "GCTAATGATGTAGACCCTATTGAG",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    129833706
+   ],
+   "tail24": "TTAGTATTGTTCTTGCCTGCTCTC",
+   "cls": "cis",
+   "dist": 2362,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TTAGTATTGTTCTTGCCTGCTCTCTGCAGAAAGATGGGTGTTCCATATTGCATTGTAAAAAATAAATCCAGGCTTGGACGTGTTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL17",
+   "donor": [
+    "OX387439.1",
+    "+",
+    67341343
+   ],
+   "donor24": "GGAGGTGTTGGAAGAAAAGCTCAG",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    67341630
+   ],
+   "tail24": "GCAAAACAATGGGGAGCAACTCAA",
+   "cls": "cis",
+   "dist": 287,
+   "reads": 8,
+   "offsets": 8,
+   "read": "GCAAAACAATGGGGAGCAACTCAAGGAAGGTGGCCAAAGAAAAGTGCTGAATTCTTACTTCAACTGTTGAGAAATGCTGAGAGCAATGCTGATTATAAAGGTCTTGATGTTGATAGATTAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS3",
+   "donor": [
+    "OX387441.1",
+    "-",
+    49940641
+   ],
+   "donor24": "TTCGTCATGTACTGTTGAGACAAG",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    49937455
+   ],
+   "tail24": "GTGTGCTTGGTATCAAAGTCAAAA",
+   "cls": "cis",
+   "dist": 3186,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTGTGCTTGGTATCAAAGTCAAAATTATGTTGCCATGGGATCCCAATGGCAAGGTAGGACCCAAAAATCCACTTCCTGATAATGTTAGTATTGTTGAGCCAAAAGAGGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117186335
+   ],
+   "donor24": "CTCAAAAAATTCCCCAATGGAAAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117184291
+   ],
+   "tail24": "GTTCCTGCTTTGGAGACTCCAGAT",
+   "cls": "cis",
+   "dist": 2044,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GTTCCTGCTTTGGAGACTCCAGATAAAAAATATCTATCTGAAAGCAATGCTATTGCCTTTTATGTCGGTAATGACGAACTCAATGGCAAAACACAATTTGAAAAGGCCCAGATTTTGATG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7",
+   "donor": [
+    "OX387442.1",
+    "+",
+    126250943
+   ],
+   "donor24": "ATGCCATCATTGAAAAAGCATTAG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    126252205
+   ],
+   "tail24": "GCAAATATGGCATCCTTTGTGTTG",
+   "cls": "cis",
+   "dist": 1262,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GCAAATATGGCATCCTTTGTGTTGAAGATTTGATTCATGAAATCTACACTTGTGGACCTAATTTCAAGAAAGCCACCAACTTCTTGTGGCATTTCAAGCTAAATAATCCAAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS5a",
+   "donor": [
+    "OX387440.1",
+    "+",
+    21153341
+   ],
+   "donor24": "GATGAGCTCATGAATGCAGCAAAG",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    21154624
+   ],
+   "tail24": "GGATCATCTAACAGTTATGCTATT",
+   "cls": "cis",
+   "dist": 1283,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GGATCATCTAACAGTTATGCTATTAAGAAAAAAGATGAGTTGGAACGTGTAGCCAAGTCCAACCGTTAAGATGTGTATTTTATATTTGAACTGAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107763259
+   ],
+   "donor24": "GGAAGAAAACTCTGATCATTCAAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107762700
+   ],
+   "tail24": "GTCGTAGGAAGGCAAGAGAGGCCT",
+   "cls": "cis",
+   "dist": 559,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GTCGTAGGAAGGCAAGAGAGGCCTGCAGGCACTTTGGAAAAGCACCTGGTGTACCACACAGTCATACTAAGCCATACGTCAGATCAAAGGGACGTAAATTTGAGAGAGCCAGAGGTCGTAGGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpLP0",
+   "donor": [
+    "OX387445.1",
+    "-",
+    138235220
+   ],
+   "donor24": "AGCAACTATTTTCTTAAGTTGGTG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    138235117
+   ],
+   "tail24": "CAACTTTTGGACGAATATCCCAAG",
+   "cls": "cis",
+   "dist": 103,
+   "reads": 4,
+   "offsets": 4,
+   "read": "CAACTTTTGGACGAATATCCCAAGTGTTTTATTGTGGGAGTAGACAATGTTGGTTCTAGGCAAATGCAACATATCAGGCTCTCATTGCGGAAGCATGCTGTGCTTCTCATGGGAAAGAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS15Aa",
+   "donor": [
+    "OX387442.1",
+    "-",
+    142156756
+   ],
+   "donor24": "TTCTCACTGTCATGATGAAACATG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    142156052
+   ],
+   "tail24": "GTTACATTGGAGAATTCGAAATTG",
+   "cls": "cis",
+   "dist": 704,
+   "reads": 8,
+   "offsets": 8,
+   "read": "GTTACATTGGAGAATTCGAAATTGTAGATGACCACAGGGCTGGAAAGATTGTAGTCAATCTGACAGGACGATTGAACAAATGTGGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8339458
+   ],
+   "donor24": "GAGAAGTCGACAAACCTGGATCAA",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8340984
+   ],
+   "tail24": "AGGTAAACAAAAAGGAAGTAGTTG",
+   "cls": "cis",
+   "dist": 1526,
+   "reads": 7,
+   "offsets": 7,
+   "read": "AGGTAAACAAAAAGGAAGTAGTTGAACCTGTCACTATATTAGAGGCACCTCCCATGATTATCGTAGGAGTTGTAGGATACATCGAGACTCCTAAAGGCTTGAGAGCTTTCAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIS",
+   "donor": [
+    "OX387443.1",
+    "+",
+    91630354
+   ],
+   "donor24": "AAGAGTAATTGTACATACAATCAA",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    91630606
+   ],
+   "tail24": "GTACAAACTAGGAGTGCTGATGAA",
+   "cls": "cis",
+   "dist": 252,
+   "reads": 6,
+   "offsets": 5,
+   "read": "GTACAAACTAGGAGTGCTGATGAACCTATGACTACCTTTGTGTATTGCAACGAGTGCGGACATAGGTGGAAGTTTTGCTGAAATACTCATCCAAAAATGGCATTTTGAACCTGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82229569
+   ],
+   "donor24": "ACTGGATTATTACTTGCTAGAAGA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82226881
+   ],
+   "tail24": "TTATTGAGAGGTTTCAAAATGGAT",
+   "cls": "cis",
+   "dist": 2688,
+   "reads": 3,
+   "offsets": 3,
+   "read": "TTATTGAGAGGTTTCAAAATGGATAGCATCTATGAAGGTGTTGTAGAACCTAATGGTGAAGATTTTACTGTTGAAGATATTGAAGGCCAACCAGGTGCATTCCGTTGCTACCTGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS12",
+   "donor": [
+    "OX387448.1",
+    "+",
+    103791748
+   ],
+   "donor24": "GAACATCAGATTAATCTTTTGAAG",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    103797265
+   ],
+   "tail24": "GTTGATAGCAATAAAAGATTAGGT",
+   "cls": "cis",
+   "dist": 5517,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GTTGATAGCAATAAAAGATTAGGTGAGTGGGCTGGACTTTGTACAATTGACAAGGAAGGAAAAGCTAGGAAAGTTGTTGGCTGCAGCTGTGTTGTTGTAGTGGATTAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL8",
+   "donor": [
+    "OX387442.1",
+    "-",
+    96039731
+   ],
+   "donor24": "GGTTACATTAAAGGAATTGTCAAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    96038893
+   ],
+   "tail24": "GAAATTATTCACGACCCTGGTCGG",
+   "cls": "cis",
+   "dist": 838,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GAAATTATTCACGACCCTGGTCGGGGTGCACCATTGGCAGTTGTCGTTTTCAGAGATCCATACAGATACAAGCAAAAGAAGGAATTATTTATTGCAGCTGAAGGAATGTACACAGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL32",
+   "donor": [
+    "OX387440.1",
+    "+",
+    145483629
+   ],
+   "donor24": "TCTGACAGATATGGAAAGCTTAAG",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    145485594
+   ],
+   "tail24": "CCTAACTGGAGGAAACCTCGTGGT",
+   "cls": "cis",
+   "dist": 1965,
+   "reads": 3,
+   "offsets": 3,
+   "read": "CCTAACTGGAGGAAACCTCGTGGTATTGATAACAGAGTACGCCGACGATTTAAGGGCCAGTGTTTGATGCCCAACATTGGTTATGGAAGCAACAAAAAGACAAAACATGTGCTACCGAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "BTB",
+   "gene": "lp_donorBTB#0",
+   "donor": [
+    "OX387442.1",
+    "-",
+    62741054
+   ],
+   "donor24": "TACCGCACGATTCTCAACCTCAAG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    44771506
+   ],
+   "tail24": "GTCATCTTGAAATAATGGAAAGCT",
+   "cls": "inter",
+   "dist": null,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTCATCTTGAAATAATGGAAAGCTGTAAAAAGTTGAGTTACTGTCCATATTGCCCATATGCTACAG",
+   "junction_contiguous_in_genome": 0,
+   "c2h2_open": true
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS3A",
+   "donor": [
+    "OX387450.1",
+    "+",
+    59708772
+   ],
+   "donor24": "ACTTGCTATGCTCAACATTCACAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    59708936
+   ],
+   "tail24": "ATCAAAATGATTAGAAAAAAAATG",
+   "cls": "cis",
+   "dist": 164,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATCAAAATGATTAGAAAAAAAATGACTGAAACAATGATCCGAGAAGTATCATCTTCGGATCTTAAAGAAGTGGTCAACAAATTGATACCTGACAGCATTGGTAGGGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS3A",
+   "donor": [
+    "OX387450.1",
+    "+",
+    59709019
+   ],
+   "donor24": "TCTTAAAGAAGTGGTCAACAAATT",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    59712954
+   ],
+   "tail24": "GATACCTGACAGCATTGGTAGGGA",
+   "cls": "cis",
+   "dist": 3935,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GATACCTGACAGCATTGGTAGGGATATAGAAAAGGCTTGCCAAGGCATCTATCCACTTCATGATGTCATGATTAGAAAAGTGAAAGTTCTAAAAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114295640
+   ],
+   "donor24": "TCGTAAAGAGGCTCACTGATTCTG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114295722
+   ],
+   "tail24": "ATGCCATGAAGTACACAATCATTG",
+   "cls": "cis",
+   "dist": 82,
+   "reads": 6,
+   "offsets": 6,
+   "read": "ATGCCATGAAGTACACAATCATTGTAGCTGCCACAGCTTCTGAAGCTGCCCCCTTGCAGTATCTTGCACCTTATTCTGGCTGTGCCATGGGTGAATATTTCCGAGACAATGGCATG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114293201
+   ],
+   "donor24": "GATTATTGGTGACAGGCAGACTGG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114295491
+   ],
+   "tail24": "AAAAACTGCAATTGCTATTGATAC",
+   "cls": "cis",
+   "dist": 2290,
+   "reads": 6,
+   "offsets": 6,
+   "read": "AAAAACTGCAATTGCTATTGATACCATTATTAATCAGAAGAGGTTTAATGATGGATCTGATGAAAAGAAAAAACTTTACTGTATTTATGTTGCTATTGGTCAAAAGAGAAGTACAGTTGCCCAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynbeta",
+   "donor": [
+    "OX387450.1",
+    "-",
+    44201478
+   ],
+   "donor24": "CTTATTCTAAAGGTGGAAAAATTG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    44200949
+   ],
+   "tail24": "GTCTATTCGGTGGTGCCGGTGTAG",
+   "cls": "cis",
+   "dist": 529,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GTCTATTCGGTGGTGCCGGTGTAGGCAAAACTGTATTGATTATGGAACTTATTAACAACATTGCCAAAGCCCATGGTGGTTACTCAGTATTTGCTGGAGTAGGTGAACGAACCAGAGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10",
+   "donor": [
+    "OX387449.1",
+    "-",
+    82639288
+   ],
+   "donor24": "TTTAAATTTCCAGGTCGTCAGAAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    82639195
+   ],
+   "tail24": "ATTGCAGTTTCTAAAAAGTGGGGA",
+   "cls": "cis",
+   "dist": 93,
+   "reads": 7,
+   "offsets": 7,
+   "read": "ATTGCAGTTTCTAAAAAGTGGGGATTCACTAAGTGGGATAAAGAAGATTATGAAGCAATGAGAGCTGATGGTCGCTTGAAACCTGATGGTGCATATTGTCATTACTACAATAATC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7A",
+   "donor": [
+    "OX387448.1",
+    "-",
+    129843367
+   ],
+   "donor24": "AGCGGCCACGCAACTTTGGAATTG",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    129836519
+   ],
+   "tail24": "GGCAGGATATTCAACCAAAACGCG",
+   "cls": "cis",
+   "dist": 6848,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GGCAGGATATTCAACCAAAACGCGATTTGAGCAGATTCGTAAAATGGCCTAAATACATTCGTCTACAGAGGCAACGAGCTGTCTTGTACCAACGTTTGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL13A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    136904290
+   ],
+   "donor24": "CTGGAAGCTTTTTTAGGAGTAAAT",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    136909639
+   ],
+   "tail24": "TGAAGTATCTGTCTTTCTTACGCA",
+   "cls": "cis",
+   "dist": 5349,
+   "reads": 3,
+   "offsets": 3,
+   "read": "TGAAGTATCTGTCTTTCTTACGCAAACGATGCAACATCAACCCATCCCGTGGTCCCTTCCACTTCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL13A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    136900918
+   ],
+   "donor24": "TAACTGCAAAAACTTTGCTTAATG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    136904224
+   ],
+   "tail24": "GACAAAAAGTAACAGTTGTAAGAT",
+   "cls": "cis",
+   "dist": 3306,
+   "reads": 6,
+   "offsets": 6,
+   "read": "GACAAAAAGTAACAGTTGTAAGATGTGAAGGTATAAATATATCTGGAAGCTTTTTTAGGAGTAAATTGAAGTATCTGTCTTTCTTACGCAAACGATGCAACATCAACCCATCCCGTGGTCCCTT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL17",
+   "donor": [
+    "OX387439.1",
+    "+",
+    67340243
+   ],
+   "donor24": "TGGAGCCAGATAATGCCACGAAAT",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    67340986
+   ],
+   "tail24": "CATGTAAAGCTCGTGGATCAAACC",
+   "cls": "cis",
+   "dist": 743,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CATGTAAAGCTCGTGGATCAAACCTCAGAGTTCATTTCAAAAATACCAGAGAGACTGCCCAGGCAATAAAAAAGATGTCTCTTCGTAGAGCTCAGCGTTTCTTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82223934
+   ],
+   "donor24": "TGAAAAGAAGGTCGTCAAGAAACG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82223351
+   ],
+   "tail24": "ATGGAACCGTGCCAAGATGAACCT",
+   "cls": "cis",
+   "dist": 583,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATGGAACCGTGCCAAGATGAACCTTAAGGAAAGGAGAAACCGCATTAAACAGAAAAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS14a",
+   "donor": [
+    "OX387440.1",
+    "-",
+    141027597
+   ],
+   "donor24": "GTGGAATGAAAATTGGAAGAATAG",
+   "acceptor": [
+    "OX387440.1",
+    "-",
+    141026246
+   ],
+   "tail24": "AGGATGTGACCCCTATTCCATCAG",
+   "cls": "cis",
+   "dist": 1351,
+   "reads": 5,
+   "offsets": 5,
+   "read": "AGGATGTGACCCCTATTCCATCAGATACTACTCGCAGGAAAGGTGGACGACGTGGTAGAAGATTGTAAACAATCATTTATTTGTAAATAATTAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10Ab",
+   "donor": [
+    "OX387441.1",
+    "-",
+    140040938
+   ],
+   "donor24": "ACTATTAAGTTCCAGATGAAAAAA",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    140039868
+   ],
+   "tail24": "GTTTTGTGCTTGGCTGTAGCTGTT",
+   "cls": "cis",
+   "dist": 1070,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTTTTGTGCTTGGCTGTAGCTGTTGGCCATGTTAAAATGAGTCAGGATGAATTAGCACAGAATTTGAATTTGTCCATCAATTTCTTAGTTTCTCTTCTGAAGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpt2",
+   "donor": [
+    "OX387451.1",
+    "+",
+    29750687
+   ],
+   "donor24": "AAGCCTCAGGAGGAGAAACATGAG",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    29752211
+   ],
+   "tail24": "GAAGAACGATCTAAAGTTGATGAC",
+   "cls": "cis",
+   "dist": 1524,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GAAGAACGATCTAAAGTTGATGACTTAAGAGGGACACCTATGTCTGTGGGAACTTTGGAAGAAATCATTGATGATAATCATGCCATCGTCTCAACTTCTGTAGGAAGTGAACATTATGTTAGCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynO",
+   "donor": [
+    "OX387445.1",
+    "-",
+    9777254
+   ],
+   "donor24": "GAAAAGGACATTAAAGATTTGAAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    9775950
+   ],
+   "tail24": "GATTTACTGTCAAAAGATAGAAAA",
+   "cls": "cis",
+   "dist": 1304,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GATTTACTGTCAAAAGATAGAAAATTTGCCGAATTTGTTATGAATCC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynO",
+   "donor": [
+    "OX387445.1",
+    "-",
+    9775877
+   ],
+   "donor24": "TGTTGAAAATCAATATTAAAATTG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    9769934
+   ],
+   "tail24": "ATGCTTTGAAGAAAATGCTTTTAA",
+   "cls": "cis",
+   "dist": 5943,
+   "reads": 2,
+   "offsets": 2,
+   "read": "ATGCTTTGAAGAAAATGCTTTTAAAGAAAAACTACTCTCCACTCACTCTGAATTTGTTAGTTGCTATGGCTGAAAATGGACGTTTGAAAGCATTAATGTCAGTTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS18",
+   "donor": [
+    "OX387441.1",
+    "+",
+    120253494
+   ],
+   "donor24": "GCTGGTGAACTTAGTGAAGAGGAG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    120253641
+   ],
+   "tail24": "GTTGAAAAACTTATTACCATTATG",
+   "cls": "cis",
+   "dist": 147,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTTGAAAAACTTATTACCATTATGTCCAATCCCCGCCAATATAAAATTCCTGATTGGTTTTTGAATAGACAAAAGGATATTAAAGATGGAAAATACAGTCAAGTAACATCTAACGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7",
+   "donor": [
+    "OX387442.1",
+    "+",
+    126250215
+   ],
+   "donor24": "TGCAGAACCTTACATAGCTTGGGG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    126250833
+   ],
+   "tail24": "ATATCCAAATTTGAAAACAGTAAA",
+   "cls": "cis",
+   "dist": 618,
+   "reads": 5,
+   "offsets": 5,
+   "read": "ATATCCAAATTTGAAAACAGTAAAAGAAATGGTATACAAAAGAGGTTTTGGAAGAGTTAATAAAAGGCGAATTCCACTTACTGATAATGCCATCATTGAAAAAGCATTAGGCAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1alpha1",
+   "donor": [
+    "OX387444.1",
+    "+",
+    129724321
+   ],
+   "donor24": "GACGAAGTGGCAAGAAGTTGGAAG",
+   "acceptor": [
+    "OX387444.1",
+    "+",
+    129724577
+   ],
+   "tail24": "ATGAACCTAAATTTATCAAATCTG",
+   "cls": "cis",
+   "dist": 256,
+   "reads": 8,
+   "offsets": 8,
+   "read": "ATGAACCTAAATTTATCAAATCTGGTGATGCTGCCATCATCGATCTTGTTCCAAGCAAGCCCATGTGTGTTGAGACCTTCACAGATTTCCCTCCTCTTGGAAGGTTTGCTGTCCGTGATATGAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS7",
+   "donor": [
+    "OX387441.1",
+    "+",
+    40732177
+   ],
+   "donor24": "GATCTAGAAAACACTATTTCACAG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    40732261
+   ],
+   "tail24": "GCCCTTCTGGAGCTAGAATTAAAC",
+   "cls": "cis",
+   "dist": 84,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GCCCTTCTGGAGCTAGAATTAAACAGTGATCTTAAAGCTCAGTTGCGGGAATTGTTCATAGTAGGCGCCAAAGAAGTTGATGTTGATGGAAAGAAGGCCCTGGTAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1beta",
+   "donor": [
+    "OX387451.1",
+    "+",
+    34771244
+   ],
+   "donor24": "ATGTGTGTTGTAGAGGATGATAAG",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    34771825
+   ],
+   "tail24": "GTCAGCATTGATTGGCTACAAGAA",
+   "cls": "cis",
+   "dist": 581,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTCAGCATTGATTGGCTACAAGAAGAAATACAAAACTTTGAAGATTATGTTCAATCTGTAGATATTGCTGCCTTCCAAAAAATATAAATATAGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn6",
+   "donor": [
+    "OX387440.1",
+    "+",
+    21815281
+   ],
+   "donor24": "AGGTCCATGGCTGATTTCCAACAG",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    21816514
+   ],
+   "tail24": "GCTCTTGTAAAATTTAGAAAAGAA",
+   "cls": "cis",
+   "dist": 1233,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GCTCTTGTAAAATTTAGAAAAGAATTAGTGGAAGATCCTTTTATCAAATCTCATTTGAATACTTTATATGATACCATGTTAGAACAGAATTTGTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn6",
+   "donor": [
+    "OX387440.1",
+    "+",
+    21813849
+   ],
+   "donor24": "ACTTTCCAAGGTTATGCTCAACCA",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    21815157
+   ],
+   "tail24": "ACCAGATGAAGTGTCTTCCATCAT",
+   "cls": "cis",
+   "dist": 1308,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ACCAGATGAAGTGTCTTCCATCATTCTTGGAAAACTGGTACTAAAATATGCTGGCCCTGAAGTCGATGCTCTGAAAGCCATTGCTCAAGCAAGTCGTAAAAGGTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CG7483",
+   "donor": [
+    "OX387443.1",
+    "-",
+    75280404
+   ],
+   "donor24": "TTTTACGAGGAATCTACGCATATG",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    75278313
+   ],
+   "tail24": "GTTTTGAAAAACCATCTGCTATTC",
+   "cls": "cis",
+   "dist": 2091,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTTTGAAAAACCATCTGCTATTCAACAAAGGGCTATTAAACCTATAATGAAAGGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10",
+   "donor": [
+    "OX387449.1",
+    "-",
+    82646825
+   ],
+   "donor24": "CAAGATTTTGTAGAGGTGTCCCTG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    82642050
+   ],
+   "tail24": "ATCCCAAAATTCGTATCTTTGATC",
+   "cls": "cis",
+   "dist": 4775,
+   "reads": 4,
+   "offsets": 4,
+   "read": "ATCCCAAAATTCGTATCTTTGATCTTGGTCGTAAGAAGGCTAAAGTAGATGAATTACCTCTATGCATCCATTTAGTTTCAAATGAATTCGAGCAAATCTCTT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10",
+   "donor": [
+    "OX387449.1",
+    "-",
+    82647402
+   ],
+   "donor24": "CATGGGTCGTCGCCCAGCAAGATG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    82646884
+   ],
+   "tail24": "TTATCGGTACTGTAAAAACAAACC",
+   "cls": "cis",
+   "dist": 518,
+   "reads": 4,
+   "offsets": 4,
+   "read": "TTATCGGTACTGTAAAAACAAACCTTATCCCAAATCAAGATTTTGTAGAGGTGTCCCTGATCCCAAAATTCGTATCTTTGATCTTGGTCGTAAGAAGGCTAAAGTATAGTAATTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_3",
+   "donor": [
+    "OX387441.1",
+    "-",
+    95144708
+   ],
+   "donor24": "AACCAAAATACTGTAACCATTAAG",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    95144248
+   ],
+   "tail24": "GTCTATGAAGGAGAACGTCCTATG",
+   "cls": "cis",
+   "dist": 460,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTCTATGAAGGAGAACGTCCTATGACTAAGGATAACCATCTCCTTGGTTCCTTTGATTTAACTGGTATTCCTCCAGCACCACGAGGTGTCCCTCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS2",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107679989
+   ],
+   "donor24": "CAACAGCAACACTAGGAAACTTTG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107679570
+   ],
+   "tail24": "CTAAAGCAACTTACTTGGCTATTC",
+   "cls": "cis",
+   "dist": 419,
+   "reads": 5,
+   "offsets": 5,
+   "read": "CTAAAGCAACTTACTTGGCTATTCAGAAGACCTATAGCTACCTGACACCTGATTTGTGGAAAGATCAACCCCTTGTTAAGTCTCCGTATCAAGAATATTCTGATTACTTGATGGTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL5",
+   "donor": [
+    "OX387450.1",
+    "-",
+    82226678
+   ],
+   "donor24": "TGGTGGACTTGACATTCCACACAG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    82224284
+   ],
+   "tail24": "TAACAAACGATTCCCTGGATATGA",
+   "cls": "cis",
+   "dist": 2394,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TAACAAACGATTCCCTGGATATGATGCAGAAAGTAAAGAATTTAATGCTGAAGTTCACCGCAAGCACATTTTTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL11",
+   "donor": [
+    "OX387442.1",
+    "-",
+    55057051
+   ],
+   "donor24": "GAAATTCTAGAAAAAGGCTTAAAA",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    55055572
+   ],
+   "tail24": "GTTAGAGAATATGAATTGAAAAGG",
+   "cls": "cis",
+   "dist": 1479,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTTAGAGAATATGAATTGAAAAGGGAAAACTTCTCAGATACCGGAAACTTTGGTTTTGGTATTCAAGAACATATTGATTTAGGCATCAAGTATGATCCTACTATTGGTATATACGGTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7A",
+   "donor": [
+    "OX387448.1",
+    "-",
+    129831675
+   ],
+   "donor24": "AACTTTAATGAAAGAGCTGAAGAG",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    129831061
+   ],
+   "tail24": "ATTCGAAGACACTGGGGTGGTGGC",
+   "cls": "cis",
+   "dist": 614,
+   "reads": 4,
+   "offsets": 4,
+   "read": "ATTCGAAGACACTGGGGTGGTGGCATCTTGGGTGCCAAATCAGCAGCTCGTATCAACAAGATTGAAAAGGCCAGAGCGAAAGAACAAGCCCAGAAAGTGGGTTAAGAGGGCCGTCTGGTGTTAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS7",
+   "donor": [
+    "OX387441.1",
+    "+",
+    40732357
+   ],
+   "donor24": "GAAGTCGATGTTGATGGAAAGAAG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    40733759
+   ],
+   "tail24": "GCCCTGGTAATTTCTGTACCAGTT",
+   "cls": "cis",
+   "dist": 1402,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GCCCTGGTAATTTCTGTACCAGTTCCACAGTTAAAATCCTTTCAAAAAATTCAGGCAAGACTTGTACGAGAACTAGAAAAGAAGTTCAGTGGCAAACATGTTGTATTTATTGCACGAAGAACAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsp83",
+   "donor": [
+    "OX387449.1",
+    "-",
+    56453624
+   ],
+   "donor24": "GAATTGATTTCCAACTCCTCGGAT",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    56453512
+   ],
+   "tail24": "GCTCTTGACAAAATAAGGTATGAG",
+   "cls": "cis",
+   "dist": 112,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GCTCTTGACAAAATAAGGTATGAGAGTCTGACTGATCCTTCCAAACTTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117177731
+   ],
+   "donor24": "CGAGGTCATGAACTTGCATTCACA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117177637
+   ],
+   "tail24": "CTCTCTGAAGATTGGCAGATTGAT",
+   "cls": "cis",
+   "dist": 94,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTCTCTGAAGATTGGCAGATTGATTATGAATCTTATAGCTGGAAGAAACTGGACCCATCTTCTCCGGAGACTAAGAAAATAGTTAATGAATATCTGTCATGGTCTGGCGACTTTGGTGGAAAGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpt6",
+   "donor": [
+    "OX387448.1",
+    "+",
+    107806807
+   ],
+   "donor24": "ATAACAAAAATAGAGGAATTACAG",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    107807052
+   ],
+   "tail24": "CTTATTGTTTCTGAAAAGACTCAA",
+   "cls": "cis",
+   "dist": 245,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTTATTGTTTCTGAAAAGACTCAAAACCTGAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynbeta",
+   "donor": [
+    "OX387450.1",
+    "-",
+    44197091
+   ],
+   "donor24": "CGTGGTGTGCAGAAAATCCTTCAA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    44196762
+   ],
+   "tail24": "GATTACAAATCTCTGCAAGATATT",
+   "cls": "cis",
+   "dist": 329,
+   "reads": 7,
+   "offsets": 7,
+   "read": "GATTACAAATCTCTGCAAGATATTATTGCCATTTTGGGTATGGATGAGTTGTCTGAAGAAGATAAGCTTACTGTATCTCGTGCTCGTAAAATCCAAAGGTTCCTGTCCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7",
+   "donor": [
+    "OX387442.1",
+    "+",
+    126249442
+   ],
+   "donor24": "TTACATGCTGCAAAAACTCAAAAG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    126249661
+   ],
+   "tail24": "CTTCGTCGAGAAAAGAGGCGTTTA",
+   "cls": "cis",
+   "dist": 219,
+   "reads": 7,
+   "offsets": 6,
+   "read": "CTTCGTCGAGAAAAGAGGCGTTTAATTTTCAAACGTGCAGAGTCTTACGTGAAAGAATACAGACGTAAAGAGCGAGATGAAATTCGTCTGAAGCGAATGGCTAGGAAGGCG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3e",
+   "donor": [
+    "OX387442.1",
+    "-",
+    70095367
+   ],
+   "donor24": "TTAGAATTTCTTCATGTGAAGCAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    70085144
+   ],
+   "tail24": "GTTTATGATGAAAGGGAGCTCTTG",
+   "cls": "cis",
+   "dist": 10223,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTTTATGATGAAAGGGAGCTCTTGCTCGGAAAGTTAGAGATTGTCAAGAACACTCGGATGATAGATTATGCTATTGACATATACAAACAACTTTATCCCAGTGCACCTAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL11",
+   "donor": [
+    "OX387442.1",
+    "-",
+    55058507
+   ],
+   "donor24": "GACAGATTGACTCGTGCTGCCAAA",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    55057201
+   ],
+   "tail24": "GTGTTGGAACAGCTGACAGGTCAG",
+   "cls": "cis",
+   "dist": 1306,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTGTTGGAACAGCTGACAGGTCAGCAACCAGTCTTCTCAAAAGCCAGATATACTGTGCGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7A",
+   "donor": [
+    "OX387448.1",
+    "-",
+    129836369
+   ],
+   "donor24": "CTCAAGCACTTGATAGGCAGACAG",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    129836289
+   ],
+   "tail24": "CAACACAGTTATTCAAGCTTTTTG",
+   "cls": "cis",
+   "dist": 80,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CAACACAGTTATTCAAGCTTTTTGACAAATA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8342563
+   ],
+   "donor24": "TAACCAAGGGCAAAGGATTTAAAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8343567
+   ],
+   "tail24": "GTGTAACCAGCCGTTGGCATACAA",
+   "cls": "cis",
+   "dist": 1004,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTGTAACCAGCCGTTGGCATACAAAGAAATTGCCAAGGAAAACTCACAAAGGCTTGCGTAAAGTAGCTTGTATTGGAGCTTGGCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS7",
+   "donor": [
+    "OX387441.1",
+    "+",
+    40735582
+   ],
+   "donor24": "CAGCAAACGAATATAGAACATAAG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    40735798
+   ],
+   "tail24": "GTTGATACTTTTGCTGCAGTTTAT",
+   "cls": "cis",
+   "dist": 216,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTTGATACTTTTGCTGCAGTTTATAAAAAACTGACTGGAAAAGAGGTGACTTTTGAATTCCCTGAGCCTTTGTTCTAAATCAAGTTATGTAACTTCATAAATAAAAAAAAAAATAGAAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_5",
+   "donor": [
+    "OX387449.1",
+    "-",
+    76773559
+   ],
+   "donor24": "AAACTTCTTGGTCAGTTTTCACTT",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    76773441
+   ],
+   "tail24": "GTTGGTATTCCACCTGCTCCCAGG",
+   "cls": "cis",
+   "dist": 118,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGGTATTCCACCTGCTCCCAGGGGTGTTCCACAAATTGAAGTTACATTTGACATTGATGCTAATGGAATTGTTCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS8",
+   "donor": [
+    "OX387447.1",
+    "+",
+    32589615
+   ],
+   "donor24": "AATTCATGTCAGGAAGAATATTAG",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    32590654
+   ],
+   "tail24": "CTTGTATTTCGTCAAGACCAGGCC",
+   "cls": "cis",
+   "dist": 1039,
+   "reads": 3,
+   "offsets": 3,
+   "read": "CTTGTATTTCGTCAAGACCAGGCCAATGTGGTAGATGTGATGGTTACATTCTTGAAGGAAAAGAGTTGGAATTCTACCAACGTAAAATAAAGGCCAAAAAAGGGAAATAAACTTAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114291112
+   ],
+   "donor24": "GTGGAATTCTCTAGTGGTCTGAAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114292158
+   ],
+   "tail24": "GGTATGGCCTTGAACTTGGAACCT",
+   "cls": "cis",
+   "dist": 1046,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GGTATGGCCTTGAACTTGGAACCTGACAATGTAGGTATTGGCGTATTTGGTAATGACAGGCTTATTAAAGAAGGTGATATTGTGAAGAGGACTGGGGCCATT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL8",
+   "donor": [
+    "OX387442.1",
+    "-",
+    96038751
+   ],
+   "donor24": "AATTCATCTATTGTGGAAAAAAAG",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    96037238
+   ],
+   "tail24": "CTGTTTTACAAGTTGGAAATGTAT",
+   "cls": "cis",
+   "dist": 1513,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CTGTTTTACAAGTTGGAAATGTATTGCCAGTCGGAACAATGCCTGAAGGTACTATTATTTGTAATCTTGAAGAAAAGTCTGGAGACCGTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynO",
+   "donor": [
+    "OX387445.1",
+    "-",
+    9769874
+   ],
+   "donor24": "CTCCACTCACTCTGAATTTGTTAG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    9764500
+   ],
+   "tail24": "TTGCTATGGCTGAAAATGGACGTT",
+   "cls": "cis",
+   "dist": 5374,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TTGCTATGGCTGAAAATGGACGTTTGAAAGCATTAATGTCAGTTCTTGATTGTTTTAATGGTATTATGAGCAACATTAGAGGTGAAATTGCTTGCCAGATTGTTACTGCTAAACCTCTTGATG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL40",
+   "donor": [
+    "OX387447.1",
+    "+",
+    79612454
+   ],
+   "donor24": "TTGTGACAAGGTTATTTGCCGAAA",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    79612664
+   ],
+   "tail24": "GTGTTATGCCCGTCTTCATCCAAA",
+   "cls": "cis",
+   "dist": 210,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTGTTATGCCCGTCTTCATCCAAAGGCAACTAACTGCAGAAAGCGCAAATGTGGCCACTGTAACAACCTTAGACCCAAN",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122674885
+   ],
+   "donor24": "GAAAAAAATGAATGGAAATACAGT",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122675063
+   ],
+   "tail24": "GGCATGTATTACAACTTTGAAATC",
+   "cls": "cis",
+   "dist": 178,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GGCATGTATTACAACTTTGAAATCTTCCACATGAGGGAGAAGAACATTCCTGTAGACAATATTGAAATTAAAGATAGTATTGTTGCTTTTGCTT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_blw",
+   "donor": [
+    "OX387443.1",
+    "+",
+    114297816
+   ],
+   "donor24": "GCTCAGACTAAGGCCATGAAACAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    114298606
+   ],
+   "tail24": "GTAGCAGGTTCCATGAAATTGGAA",
+   "cls": "cis",
+   "dist": 790,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTAGCAGGTTCCATGAAATTGGAATTGGCTCAGTATCGTGAAGTGGCTGCTTTCGCTCAGTTTGGTTCCGATTTGGATGCTTCTACACAGCAATTGCTCAACAGAGGTGTGAGGCTGAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF5",
+   "donor": [
+    "OX387445.1",
+    "-",
+    132671614
+   ],
+   "donor24": "ACAGGAAAGCACGGACATGCAAAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    132669434
+   ],
+   "tail24": "GTACATCTTGTAGGACTTGATATT",
+   "cls": "cis",
+   "dist": 2180,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GTACATCTTGTAGGACTTGATATTTTTACTAATAAGAAATATGAAGATTTATGTCCATCTACACATAATATAGATGTACCTAATGTTAATCGTTGTGACT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8343830
+   ],
+   "donor24": "ACTGAGAAGACCATCACCCCAATG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8343907
+   ],
+   "tail24": "GGAGGTTTCCCTCATTATGGTGAA",
+   "cls": "cis",
+   "dist": 77,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GGAGGTTTCCCTCATTATGGTGAAGTTAATTGCGACTACCTGATGTTGAAGGGATGTATTATGGGTCCCAAGAAGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107765659
+   ],
+   "donor24": "CCACCATTGTCTTTGGCAAGATTA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107765559
+   ],
+   "tail24": "GTTAAAATGTTGAAGAAACCTGGT",
+   "cls": "cis",
+   "dist": 100,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTTAAAATGTTGAAGAAACCTGGTAATGAAAATAAGACTGCTGTTGTTGTTGGTACAGTAACGGATGATTTAAGATTGTACGAGGTTCCAAAAATTACGTTATGTGCTTTGAGAATTACTGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117182425
+   ],
+   "donor24": "AATCTGTTGTCTCTGTACCAGCTA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117180683
+   ],
+   "tail24": "GTTTTGGAACCCTCATTCAGACAA",
+   "cls": "cis",
+   "dist": 1742,
+   "reads": 5,
+   "offsets": 5,
+   "read": "GTTTTGGAACCCTCATTCAGACAACCTTACAGATGTGTTAACAGGTGGTTTAAAACTTGTATTAATCAGCCACAATTTAAAGCTGTTTTGGGTGATGTTGTTCTCTGTGAGAAAATGGCTCAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha5",
+   "donor": [
+    "OX387441.1",
+    "-",
+    86213731
+   ],
+   "donor24": "GCTTTGCAGGAGCGCTATGACAAA",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    86213060
+   ],
+   "tail24": "CGAATGACACTAAAAGAAGCTTTA",
+   "cls": "cis",
+   "dist": 671,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CGAATGACACTAAAAGAAGCTTTAAATGCAGCTCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha5",
+   "donor": [
+    "OX387441.1",
+    "-",
+    86212973
+   ],
+   "donor24": "AGATTGAATTCTTCTAATATTGAA",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    86209664
+   ],
+   "tail24": "GTTGCAACAGTGACAAAAGAACAA",
+   "cls": "cis",
+   "dist": 3309,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGCAACAGTGACAAAAGAACAAGGTTACCATATGTTTGCAAAGGATGAAGTTGAAAAAGTCATACAGGGGATTTAGTTGTTATTTTTTTTTAAATCCTAAAGAACATTTTCACAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS16",
+   "donor": [
+    "OX387445.1",
+    "-",
+    80042481
+   ],
+   "donor24": "CTTTGATTGCTTATTATCAGAAAT",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    80040720
+   ],
+   "tail24": "ATGTAGATGAAGCTTCCAAAAAGG",
+   "cls": "cis",
+   "dist": 1761,
+   "reads": 4,
+   "offsets": 4,
+   "read": "ATGTAGATGAAGCTTCCAAAAAGGAAATCAAAGACATTTTAATTCAATATGATAGGTCCTTGTTGGTTGCTGATCCAAGGCGATGCGAAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS20",
+   "donor": [
+    "OX387441.1",
+    "+",
+    54354649
+   ],
+   "donor24": "TGAATGTAAGAAGTTTAGAAAAAG",
+   "acceptor": [
+    "OX387441.1",
+    "+",
+    54356431
+   ],
+   "tail24": "TTTGCAATGATTTAATCAAGGGGG",
+   "cls": "cis",
+   "dist": 1782,
+   "reads": 3,
+   "offsets": 3,
+   "read": "TTTGCAATGATTTAATCAAGGGGGCTAAGGAAAAGGAGCTCAAAGTCAAGGGACCAGTCCGCATGCCTACTCGAGTTCTCCGTATCACCACCCGAAAGACACCTTGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS4",
+   "donor": [
+    "OX387447.1",
+    "-",
+    10258410
+   ],
+   "donor24": "CTGGACAAAATTGGTGGCGTTTTC",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    10258314
+   ],
+   "tail24": "GCACCAAGACCCAGCACTGGCCCC",
+   "cls": "cis",
+   "dist": 96,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GCACCAAGACCCAGCACTGGCCCCCATAAACTTAGGGAGTCTCTACCATTAATAATCATGCTAAGAAACAGGTTAAAGTATGCTTTGACCAATTCTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117180553
+   ],
+   "donor24": "GTGAGAAAATGGCTCAATTTGATG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117179735
+   ],
+   "tail24": "CCAAGAAATTTGCTGACGTTCAGA",
+   "cls": "cis",
+   "dist": 818,
+   "reads": 4,
+   "offsets": 4,
+   "read": "CCAAGAAATTTGCTGACGTTCAGAAAGAGCTTGGTCAGGGAAAACCAGCTAAAGGCAAGGAAGTTGCTGCAGCTACTCCAAAAGACAACAAAAAGAAAAAGCAGGAGCC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosbeta3",
+   "donor": [
+    "OX387448.1",
+    "+",
+    68595708
+   ],
+   "donor24": "TTGGGGTGGAGTAGTTCATATTAT",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    68597382
+   ],
+   "tail24": "TGAAAAGGATAAAGTAACTACAAA",
+   "cls": "cis",
+   "dist": 1674,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TGAAAAGGATAAAGTAACTACAAAACTGTTGAAGACAAGAATGGATTGAGGAGTTGCAGAAAATGTTTTTCATTTAACATATT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_5",
+   "donor": [
+    "OX387449.1",
+    "-",
+    76778225
+   ],
+   "donor24": "AGATCCAGAAGTGCAGAAAGACAT",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    76776785
+   ],
+   "tail24": "GAAAAATTCTGCCTTTAAAATTGT",
+   "cls": "cis",
+   "dist": 1440,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GAAAAATTCTGCCTTTAAAATTGTTCGAGCTTCAAATGGGGATGCATGGCTAGAAGCTCAAGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS8",
+   "donor": [
+    "OX387447.1",
+    "+",
+    32587685
+   ],
+   "donor24": "GAAATTTTGCATGGGCCTCCGAAC",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    32589217
+   ],
+   "tail24": "ATTGCACTCGAAGAACACGTATTG",
+   "cls": "cis",
+   "dist": 1532,
+   "reads": 5,
+   "offsets": 5,
+   "read": "ATTGCACTCGAAGAACACGTATTGTAGATACAGTCTACAATGCCAGCAACAACGAATTGGTGCGTACTAAGACATTAGTAAAAAATGGAATTGTATTAATTGATGCTACTCCTTTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsyngamma",
+   "donor": [
+    "OX387448.1",
+    "-",
+    27219794
+   ],
+   "donor24": "GACCCTTCGGTGAAGGTGCTTCTT",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    27216179
+   ],
+   "tail24": "CTTTCTATGAGGCTGCAGAAGTCA",
+   "cls": "cis",
+   "dist": 3615,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CTTTCTATGAGGCTGCAGAAGTCAAAGGAGATCCTAATAAACCTGGTACCATGATCGTTGCTGTAACATCTGATAGAGGTTTATGTGGTGCTGTCCACTCTAGTGTGTCGAAGAAAGTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7",
+   "donor": [
+    "OX387442.1",
+    "+",
+    126249828
+   ],
+   "donor24": "AGCCATAGTTGTGAGAATAAGAGG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    126250077
+   ],
+   "tail24": "TATCAATGGAGTAAGTCCTAAACC",
+   "cls": "cis",
+   "dist": 249,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TATCAATGGAGTAAGTCCTAAACCTCGCAAAGTACTGCAGTTGTTCCGTCTGAGACAGATCAACAATGCTATGTTCGTTAAATTGAACAAGGCTACCATCAATATGCTTCGTATTGCAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107762630
+   ],
+   "donor24": "TGGTGTACCACACAGTCATACTAA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107762455
+   ],
+   "tail24": "GCCATACGTCAGATCAAAGGGACG",
+   "cls": "cis",
+   "dist": 175,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GCCATACGTCAGATCAAAGGGACGTAAATTTGAGAGAGCCAGAGGTCGTAGGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha3",
+   "donor": [
+    "OX387443.1",
+    "+",
+    15313776
+   ],
+   "donor24": "AGCAAGCTTATACTCAATATGGAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    15315229
+   ],
+   "tail24": "GTAAAAGACCTTTTGGTGTATCTA",
+   "cls": "cis",
+   "dist": 1453,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTAAAAGACCTTTTGGTGTATCTATTCTGTACATGGGTTGGGATAAACATTATGGTTTCCAATTGTATCAATCTGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha3",
+   "donor": [
+    "OX387443.1",
+    "+",
+    15312233
+   ],
+   "donor24": "TGAACTACGCCAGATAGCTCAAAG",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    15313687
+   ],
+   "tail24": "ATATTTACTTCAGTATGGTGAGTC",
+   "cls": "cis",
+   "dist": 1454,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATATTTACTTCAGTATGGTGAGTCAATTCCTTGTGAACGACTGGTGAGTTGGTT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS27A",
+   "donor": [
+    "OX387449.1",
+    "-",
+    93712746
+   ],
+   "donor24": "CTTTCTGTTTTAAAATTCTACAAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    93707868
+   ],
+   "tail24": "GTCGATGAAAATGGTAAAATCACC",
+   "cls": "cis",
+   "dist": 4878,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTCGATGAAAATGGTAAAATCACCCGTCTTCGTAGGGAATGTCCTAATGAGGAGTGTGGAGCTGGGTCCTTCATGGCTTCGCACT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18A",
+   "donor": [
+    "OX387443.1",
+    "-",
+    128469792
+   ],
+   "donor24": "GGTGAAATTGTGTCTATTTCTGAG",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    128461265
+   ],
+   "tail24": "GTTTACGATAAGACACCTACTAAA",
+   "cls": "cis",
+   "dist": 8527,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTTACGATAAGACACCTACTAAAGTAAAGAATTTTGGAATTTGGCTAAGATATAACTCTCGTACTGGGACACATAACATGTACAGAGAATATAGAGACATGACGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18A",
+   "donor": [
+    "OX387443.1",
+    "-",
+    128461135
+   ],
+   "donor24": "TAGCATCGGCTGTTACACAGTGTT",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    128451040
+   ],
+   "tail24": "ATCGTGATATGGGAGCTAAGCATC",
+   "cls": "cis",
+   "dist": 10095,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATCGTGATATGGGAGCTAAGCATCGGGCTCGTGCTGATTCCATTCAGATTATGAAGGTGCAAGAGATTCCTGCATCAAAATGCAGACGACCTCATGTCAAACAGTTCCAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIFbeta",
+   "donor": [
+    "OX387445.1",
+    "+",
+    131720110
+   ],
+   "donor24": "CACACCAAACATTGGCAGTATTTG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    131722673
+   ],
+   "tail24": "GTCATGAAACTGATGACAATAGTA",
+   "cls": "cis",
+   "dist": 2563,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GTCATGAAACTGATGACAATAGTAGTGATTCCAAGCCTGGCAAACTTATGCTAGGTGGCCATGTTCTTCAAAAAGGAGAATGTCG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIFbeta",
+   "donor": [
+    "OX387445.1",
+    "+",
+    131718731
+   ],
+   "donor24": "AGCGGGTCGACTAAAAATAACAAG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    131719970
+   ],
+   "tail24": "AAATGGTGGAAAGACGGACATCAC",
+   "cls": "cis",
+   "dist": 1239,
+   "reads": 3,
+   "offsets": 3,
+   "read": "AAATGGTGGAAAGACGGACATCACATTTTCTTTGTCTGATGAGATGTTGAAGAATACAGATGGGACAATAAAGGCTGATATACCTAAAGAACATCGATTTGTAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS9",
+   "donor": [
+    "OX387450.1",
+    "+",
+    52822935
+   ],
+   "donor24": "TCTTATTCGCCAGAGGCACATAAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    52823417
+   ],
+   "tail24": "GGTTAGGAAACAAGTTGTCAATGT",
+   "cls": "cis",
+   "dist": 482,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GGTTAGGAAACAAGTTGTCAATGTACCATCATTTATTGTCCGATTGGATTCGGAGAAGCATATTGATTTCTCTCTAAAATCTCCATTTGGAGGTGGACGTCCAGGTCGTGTTAGGAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3e",
+   "donor": [
+    "OX387442.1",
+    "-",
+    70076781
+   ],
+   "donor24": "TATTCATCAATGTTTATCAATCAA",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    70075869
+   ],
+   "tail24": "AATGTTGGCAGAAAAGCTGAATAT",
+   "cls": "cis",
+   "dist": 912,
+   "reads": 2,
+   "offsets": 2,
+   "read": "AATGTTGGCAGAAAAGCTGAATATGACACCTGAAGTTGCTGAAAAATGGATTGTCAATTTGATTCGAAATGCTCGATTGGATGCCAAAATTGATTCCCA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynO",
+   "donor": [
+    "OX387445.1",
+    "-",
+    9761294
+   ],
+   "donor24": "GAAAAAGTTTTATTACAAACAAAG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    9760241
+   ],
+   "tail24": "GTTGATCCTTCCATCATTGGTGGT",
+   "cls": "cis",
+   "dist": 1053,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGATCCTTCCATCATTGGTGGTGCTATTGTTACTATAGGAGACAAATATGTGGATATGTCCATTGCTTCGAAAATCAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsynO",
+   "donor": [
+    "OX387445.1",
+    "-",
+    9764387
+   ],
+   "donor24": "GCTTGCCAGATTGTTACTGCTAAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    9761381
+   ],
+   "tail24": "CCTCTTGATGCCCCCACATTGGCA",
+   "cls": "cis",
+   "dist": 3006,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CCTCTTGATGCCCCCACATTGGCAGAATTTGAAAAAACTTTGAAATCTTTTGTGAAGAAAAATGAAAAAGTTTTATTACAAACAAAGGTTGATCCTTCCATCATTGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL7A",
+   "donor": [
+    "OX387448.1",
+    "-",
+    129833575
+   ],
+   "donor24": "TCTTGCTTTGAGTGGTGTGAACCC",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    129831745
+   ],
+   "tail24": "TGAGGACAGAAATAACTTAAACAA",
+   "cls": "cis",
+   "dist": 1830,
+   "reads": 4,
+   "offsets": 4,
+   "read": "TGAGGACAGAAATAACTTAAACAAGTTGGTTGAATCAGTGAAGACCAACTTTAATGAAAGAGCTGAAGAGATTCGAAGACACTGGGGTGGTGGCATCTTGGGTGCCAAAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS3",
+   "donor": [
+    "OX387441.1",
+    "-",
+    49942850
+   ],
+   "donor24": "TCAGCGATCTCTAAGAAACGAAAG",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    49941508
+   ],
+   "tail24": "TTTGTTGCAGATGGCGTCTTCAAG",
+   "cls": "cis",
+   "dist": 1342,
+   "reads": 2,
+   "offsets": 1,
+   "read": "TTTGTTGCAGATGGCGTCTTCAAGGCAAAATTAAATGAATT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10",
+   "donor": [
+    "OX387449.1",
+    "-",
+    82641803
+   ],
+   "donor24": "GTTATCATGTGCTGGAGCTGATAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    82639451
+   ],
+   "tail24": "GCTCCAAACTGGTATGAGGGGTGC",
+   "cls": "cis",
+   "dist": 2352,
+   "reads": 3,
+   "offsets": 3,
+   "read": "GCTCCAAACTGGTATGAGGGGTGCTTTCGGTAAACCCCAAGGAACTGTAGCACGTGTGGATATTGGTCAGAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS9",
+   "donor": [
+    "OX387450.1",
+    "+",
+    52822638
+   ],
+   "donor24": "AAGATACTAGACGATTATTTGAGG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    52822748
+   ],
+   "tail24": "GTAATGCCTTGCTTCGTCGTTTAG",
+   "cls": "cis",
+   "dist": 110,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GTAATGCCTTGCTTCGTCGTTTAGTAAGAATTGGTGTACTGGATGAGAGTAGAATGAAGCTCGACTATGTGTTGGGTTTGCGTGTTGAACATTTCTTAGAACGCCGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS6",
+   "donor": [
+    "OX387439.1",
+    "-",
+    119524951
+   ],
+   "donor24": "TGTGCTTGGTAGTTGTAAAGAAAG",
+   "acceptor": [
+    "OX387439.1",
+    "-",
+    119523654
+   ],
+   "tail24": "GCGAACAGGAAATTCCAGGCCTTA",
+   "cls": "cis",
+   "dist": 1297,
+   "reads": 4,
+   "offsets": 4,
+   "read": "GCGAACAGGAAATTCCAGGCCTTACAGACACTACTATTCCTCGTCGTCTGGGACCCAAGAGAGCTAGTAAAATTAGGAAACTTTTCAATTTATCTAAAGAAGAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122682138
+   ],
+   "donor24": "AATATCGATTAGAACTTCGAAATG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122682251
+   ],
+   "tail24": "GAGTGGACACAGATGAGCTTGATG",
+   "cls": "cis",
+   "dist": 113,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GAGTGGACACAGATGAGCTTGATGCTGATAATGAAAATCTAGAAGAAGAAGTTGTTGAATTCCTTGTTAAAGAAGAAGTTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL11",
+   "donor": [
+    "OX387442.1",
+    "-",
+    55055329
+   ],
+   "donor24": "GCCATGAAATGGTTCCAACAAAAA",
+   "acceptor": [
+    "OX387442.1",
+    "-",
+    55053081
+   ],
+   "tail24": "TATGATGGCATCATCCTTCCCAGT",
+   "cls": "cis",
+   "dist": 2248,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TATGATGGCATCATCCTTCCCAGTAAAAGTGGCAAGTAAATCTGTTATGTTATGTGTAAAAAAAATCCAAATAAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL4",
+   "donor": [
+    "OX387439.1",
+    "+",
+    87049527
+   ],
+   "donor24": "TTCCTGCTTTAGTGATGTCTAAAG",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    87049630
+   ],
+   "tail24": "GACATAGAATTGAAGAAATCCCAG",
+   "cls": "cis",
+   "dist": 103,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GACATAGAATTGAAGAAATCCCAGAAGTACCCTTGGTTGTTAGTGATAAAATTCAGGAATTTGCTAAAACTAAACAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL13A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    136912216
+   ],
+   "donor24": "TATGGAAAGAAGAAGCGTGATGAG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    136914080
+   ],
+   "tail24": "AAACTGAAGCAGTTAGCCATCCAA",
+   "cls": "cis",
+   "dist": 1864,
+   "reads": 1,
+   "offsets": 1,
+   "read": "AAACTGAAGCAGTTAGCCATCCAAAAGGTAGCAAAACATATTGAACCACAAAGAAAAATTCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10Ab",
+   "donor": [
+    "OX387441.1",
+    "-",
+    140043295
+   ],
+   "donor24": "CAAACGTTTCTCCGGCACAGTCAA",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    140042721
+   ],
+   "tail24": "GCTAAAGAATATCCCTCGTCCTAA",
+   "cls": "cis",
+   "dist": 574,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GCTAAAGAATATCCCTCGTCCTAAATTCACTGTATGTGTTCTTGGAGATCAACAACATTGTGATGAAGCTAAAGCTAACAATGTTGCATGTATGGATGCTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS16",
+   "donor": [
+    "OX387445.1",
+    "-",
+    80045263
+   ],
+   "donor24": "GAACCTCAAATTCTAAAATATAAG",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    80044749
+   ],
+   "tail24": "CTTTTGGAGCCTATTCTCCTATTA",
+   "cls": "cis",
+   "dist": 514,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CTTTTGGAGCCTATTCTCCTATTAGGTAAAGAACGATTTGCTGGT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS3",
+   "donor": [
+    "OX387441.1",
+    "-",
+    49941283
+   ],
+   "donor24": "AACTTCCCTGAAGGAACTGTTGAG",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    49941089
+   ],
+   "tail24": "TTATATGCAGAAAAAGTAGCTGCT",
+   "cls": "cis",
+   "dist": 194,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TTATATGCAGAAAAAGTAGCTGCTAGGGGATT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8346196
+   ],
+   "donor24": "CCTGCTGAAAAACTTACCTACATG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8347249
+   ],
+   "tail24": "GGTCCATTAAAGAAGAATAAGATC",
+   "cls": "cis",
+   "dist": 1053,
+   "reads": 2,
+   "offsets": 1,
+   "read": "GGTCCATTAAAGAAGAATAAGATCAAAGAGGAAGTTGCTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122658682
+   ],
+   "donor24": "TTGTGGATGATATATCCGATGAAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122661079
+   ],
+   "tail24": "AACTTTTAGGTGACTTATTAAAGA",
+   "cls": "cis",
+   "dist": 2397,
+   "reads": 1,
+   "offsets": 1,
+   "read": "AACTTTTAGGTGACTTATTAAAGAACAAACCACGAGAAACAGATGGAGTTAAGTCTGTAATTATCGTTGATGGTATACCAAAAGTTGGACCAGAAAGAGTCG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL24",
+   "donor": [
+    "OX387447.1",
+    "+",
+    10319914
+   ],
+   "donor24": "AGCTCAGAGAGAACAAGCTGTCAG",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    10321667
+   ],
+   "tail24": "GGCTGCAAAAGAAAAACAAAGGGC",
+   "cls": "cis",
+   "dist": 1753,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GGCTGCAAAAGAAAAACAAAGGGCACAAAAGGCTCAAAAGAAAGCCACTGCTGCTCCTACAAAGGTTGCTAAGGTTGCCCAGAAGCAGAAGGCTGCCAAGCCTGTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18A",
+   "donor": [
+    "OX387443.1",
+    "-",
+    128450930
+   ],
+   "donor24": "CGACCTCATGTCAAGCAGTTCCAC",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    128449959
+   ],
+   "tail24": "GATAGCAAGATCAAATTCCCCTTG",
+   "cls": "cis",
+   "dist": 971,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GATAGCAAGATCAAATTCCCCTTGCCTTCCAGGATTAACCGCAAGTTCCACGATAGCAAGATCAAATTCCC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL18",
+   "donor": [
+    "OX387450.1",
+    "-",
+    107765460
+   ],
+   "donor24": "TTATACGAGGTTCCAAAAATTACG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    107763383
+   ],
+   "tail24": "TTATGTGCTTTGAGAATTACTGAA",
+   "cls": "cis",
+   "dist": 2077,
+   "reads": 2,
+   "offsets": 2,
+   "read": "TTATGTGCTTTGAGAATTACTGAAAGGGCTAGAGCTCGCATTTTGAAGGCAGGAGGTACCATCATTACTTTCGATCAGTTGGCATTGCAGTCACCACGTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL27A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    130192483
+   ],
+   "donor24": "CCAGTCATTGATGTTGTTAATGCT",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    130192918
+   ],
+   "tail24": "GGTTACTACAAGGTCTTAGGTAAA",
+   "cls": "cis",
+   "dist": 435,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGTTACTACAAGGTCTTAGGTAAAGGAAGACTGCCC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL27A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    130190950
+   ],
+   "donor24": "TCATAGAATCAACTTTGATAAATA",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    130192308
+   ],
+   "tail24": "CCATCCAGGTTATTTTGGTAAAGT",
+   "cls": "cis",
+   "dist": 1358,
+   "reads": 3,
+   "offsets": 3,
+   "read": "CCATCCAGGTTATTTTGGTAAAGTAGGTATGAGGAATTTCCATCTTAAAAAGAACCAAAAGTACATGCCAATCATTAACATAGATAAATTGTGGTCTCTGGTTTCTGAAAAGACAAGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS27A",
+   "donor": [
+    "OX387449.1",
+    "-",
+    93713173
+   ],
+   "donor24": "AGCAAAAAATTCAAGATAAAGAAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    93712964
+   ],
+   "tail24": "GTATCCCACCTGATCAACAGAGAT",
+   "cls": "cis",
+   "dist": 209,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTATCCCACCTGATCAACAGAGATTGATTTTTGCTGGTAAGCAACTGGAAGAGGGACGCACTTTATCTGACTATAATATCCAGAAAGAATCAACCTTGCACTTGGTACTTCGCCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpt2",
+   "donor": [
+    "OX387451.1",
+    "+",
+    29757412
+   ],
+   "donor24": "TCAGAATTGATACAAAAGTATTTG",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    29758334
+   ],
+   "tail24": "GGTGATGGTCCAAAATTAGTTAGA",
+   "cls": "cis",
+   "dist": 922,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGTGATGGTCCAAAATTAGTTAGAGAACTGTTTCGAGTTGCCGAAGAGCATGCACCATC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS6",
+   "donor": [
+    "OX387439.1",
+    "-",
+    119527149
+   ],
+   "donor24": "GATGGATTGGGAGATGAATGGAAA",
+   "acceptor": [
+    "OX387439.1",
+    "-",
+    119525162
+   ],
+   "tail24": "GGATATGTTGTCCGTATCAGTGGA",
+   "cls": "cis",
+   "dist": 1987,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGATATGTTGTCCGTATCAGTGGAGGTAATGACAAACAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CCT1",
+   "donor": [
+    "OX387439.1",
+    "-",
+    78543824
+   ],
+   "donor24": "TAAATTGTACTATCGCTTCTCAGG",
+   "acceptor": [
+    "OX387439.1",
+    "-",
+    78543147
+   ],
+   "tail24": "CTATGCCAAGGTCAGTTTCACCTG",
+   "cls": "cis",
+   "dist": 677,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CTATGCCAAGGTCAGTTTCACCTGCTAAGATAGCTTGTATAGACTTTTCTCTTCAAAAAGCAAAAATGCATCTTGGTGTTCAGGTTTTGATTACTGATCCTGAAAAGCTGGATGCTATTCGACA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL4",
+   "donor": [
+    "OX387439.1",
+    "+",
+    87053842
+   ],
+   "donor24": "TAGGCGTGTAATGAGACCACCAAT",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    87054058
+   ],
+   "tail24": "CACGAAAGTTCAGCGTCACATTTT",
+   "cls": "cis",
+   "dist": 216,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CACGAAAGTTCAGCGTCACATTTTGAAAAAGAACCCATTGAAGAACATTAGAGTAATGATGAAATTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS10a",
+   "donor": [
+    "OX387442.1",
+    "+",
+    8417738
+   ],
+   "donor24": "AAACAACAAGACAGAGGCCCAGAG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    8419544
+   ],
+   "tail24": "CTCCTGATGCTGCTCCTAAAACAA",
+   "cls": "cis",
+   "dist": 1806,
+   "reads": 2,
+   "offsets": 2,
+   "read": "CTCCTGATGCTGCTCCTAAAACAACTAGTGATCGAGAAGGTTACAGATGGGCACCAGGTGGTCCTGATAAGCGAGGAGAAGTTGGTTTGGGATCAGAAGCTAAGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS10b",
+   "donor": [
+    "OX387442.1",
+    "+",
+    8419601
+   ],
+   "donor24": "GAGAAGGTTACAGATGGGCACCAG",
+   "acceptor": [
+    "OX387442.1",
+    "+",
+    8420788
+   ],
+   "tail24": "GTGGTCCTGATAAGCGAGGAGAAG",
+   "cls": "cis",
+   "dist": 1187,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTGGTCCTGATAAGCGAGGAGAAGTTGGTTTGGGATCAGAAGCTAAGCTTGAATTTAAAGGAGGATTTGGTCGTGGACAGAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL10Ab",
+   "donor": [
+    "OX387441.1",
+    "-",
+    140042572
+   ],
+   "donor24": "ATAAAAAGCTTGTTAAGAAATTAG",
+   "acceptor": [
+    "OX387441.1",
+    "-",
+    140041111
+   ],
+   "tail24": "CCAAGAAGTATGATGCTTTCCTTG",
+   "cls": "cis",
+   "dist": 1461,
+   "reads": 1,
+   "offsets": 1,
+   "read": "CCAAGAAGTATGATGCTTTCCTTGCCTCAGAATCTTTAATTAAACAAATCCCTAGGCTATTAGGTCCTGGTCTGAACAAGGCTGGCAAGTTTCCATCTCTG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117179521
+   ],
+   "donor24": "TCCATTTGAAAAATTTCCTAAAGG",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117178601
+   ],
+   "tail24": "CACATTCAATATGGATGAGTTCAA",
+   "cls": "cis",
+   "dist": 920,
+   "reads": 3,
+   "offsets": 3,
+   "read": "CACATTCAATATGGATGAGTTCAAGCGTACTTACAGTAATGAAGACGAAAGTGTATCAATAAAATACTTCTGGGACAAATTTGATGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL4",
+   "donor": [
+    "OX387439.1",
+    "+",
+    87052122
+   ],
+   "donor24": "CCAGAGCTTTCAGAAATATTCCAG",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    87052568
+   ],
+   "tail24": "GTGTTGAAACAATTAATGTTGATA",
+   "cls": "cis",
+   "dist": 446,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTGTTGAAACAATTAATGTTGATAAACTAAATCTTCTACGTCTTGCTCCTGGAGGTCATGTTGGACGTTTTGTTATTTGGACTGAAGGTGCATTTAAAAGACTTGATGCTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1beta",
+   "donor": [
+    "OX387451.1",
+    "+",
+    34763617
+   ],
+   "donor24": "GTCTTTCGGCAATGGTATCACTAG",
+   "acceptor": [
+    "OX387451.1",
+    "+",
+    34766050
+   ],
+   "tail24": "TTTTCCTGGAGTTAAAAAGGACAT",
+   "cls": "cis",
+   "dist": 2433,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TTTTCCTGGAGTTAAAAAGGACATAAGTGCCTTCACTGATGCTTCAAGTGCTT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_ATPsyngamma",
+   "donor": [
+    "OX387448.1",
+    "-",
+    27215712
+   ],
+   "donor24": "AATCATTTTATACAATAAATTCAA",
+   "acceptor": [
+    "OX387448.1",
+    "-",
+    27212278
+   ],
+   "tail24": "GTCAGTTGTGTCATACAGTACTAC",
+   "cls": "cis",
+   "dist": 3434,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTCAGTTGTGTCATACAGTACTACTGAACTGCCTATGTTCAGTGCTGAAGCTATTACGAATGCTGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL4",
+   "donor": [
+    "OX387439.1",
+    "+",
+    87049179
+   ],
+   "donor24": "CTTATGCTGTTTCAAAGGAAGCAG",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    87049281
+   ],
+   "tail24": "GTCATCAAACTTCTGCTGAATCTT",
+   "cls": "cis",
+   "dist": 102,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTCATCAAACTTCTGCTGAATCTTGGGGTACTGGACGTGCTGTTGCTCGTATTCCTAGAGTACGAGGTGGTGGAACTCATCGTTCTGGACAGGGTGCCTTTGGAAACATGTGTCGTGGTGGA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Prosalpha3",
+   "donor": [
+    "OX387443.1",
+    "+",
+    15316339
+   ],
+   "donor24": "TGACTAAGCTTACTGCTGACAAAT",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    15316476
+   ],
+   "tail24": "TGGAAATGGCTACTCTCACTCGTG",
+   "cls": "cis",
+   "dist": 137,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TGGAAATGGCTACTCTCACTCGTGAAAAGGACAAAACTGTTATTCGTATCATGCCATCTTCTGAAGTAGAGGTTCTTATAAAGCAGCACGAAGAAGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL4",
+   "donor": [
+    "OX387439.1",
+    "+",
+    87052725
+   ],
+   "donor24": "ATCTGCCAAAAAGAAGAATTATAA",
+   "acceptor": [
+    "OX387439.1",
+    "+",
+    87053758
+   ],
+   "tail24": "TTTGCCAATGCATAAGATGACAAG",
+   "cls": "cis",
+   "dist": 1033,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TTTGCCAATGCATAAGATGACAAGCACTGATTTGG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122661275
+   ],
+   "donor24": "AGATGAAAACAATGTTACAAAAGG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122665363
+   ],
+   "tail24": "GTATGTGTTCATTGAATTTGCATC",
+   "cls": "cis",
+   "dist": 4088,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTATGTGTTCATTGAATTTGCATCACCAGAAAATGCTTTGGAAGCTGTTAGATTAACAAATGGGCACAAGCTGGATAAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS4",
+   "donor": [
+    "OX387447.1",
+    "-",
+    10257244
+   ],
+   "donor24": "TGGATTTTATTAAATTTGATATTG",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    10256672
+   ],
+   "tail24": "GTAATTTGGTCATGGTGACTGGTG",
+   "cls": "cis",
+   "dist": 572,
+   "reads": 2,
+   "offsets": 2,
+   "read": "GTAATTTGGTCATGGTGACTGGTGGTCACAACTTGGGAAGAGTCGGTACCATCACATCTCGAGAAAGACATCCTGGTTCTTTTGATATTGTCCACG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122665483
+   ],
+   "donor24": "GAACTCTTTCACAGACTATGAAAA",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122667470
+   ],
+   "tail24": "ATATGAAAATATTCCTGATGAGTG",
+   "cls": "cis",
+   "dist": 1987,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATATGAAAATATTCCTGATGAGTGGGAACCTCCAAAACC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CCT1",
+   "donor": [
+    "OX387439.1",
+    "-",
+    78543020
+   ],
+   "donor24": "AAAGCTGGATGCTATTCGACAAAG",
+   "acceptor": [
+    "OX387439.1",
+    "-",
+    78542344
+   ],
+   "tail24": "GGAAGCTGATATTACAAAAGAACG",
+   "cls": "cis",
+   "dist": 676,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGAAGCTGATATTACAAAAGAACGAATCCAGAAGATCTTAGCTGCTGGAGCTAATGTCATCCTTACTACTGGGGGTATTGATGATTTGTGTTTGAAATATTTTGTTGAAGCTGGGGCAATGGCAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eEF1gamma",
+   "donor": [
+    "OX387450.1",
+    "-",
+    117182726
+   ],
+   "donor24": "GGACTAGTACAATTTAATAAGCAA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    117182569
+   ],
+   "tail24": "AGCACAGATAAAGCCAAGGAAGAT",
+   "cls": "cis",
+   "dist": 157,
+   "reads": 3,
+   "offsets": 3,
+   "read": "AGCACAGATAAAGCCAAGGAAGATGTGAAACGAATTCTCCAAATTCTGAATGACCATCTTTTACACAGCACATATTTAGTTGGTGAGCGCATTACACAGGCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122667528
+   ],
+   "donor24": "AAACCTCAGCCGTATACTGATCAT",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122669074
+   ],
+   "tail24": "GGTAATCTTAGATACTGGCTCCAA",
+   "cls": "cis",
+   "dist": 1546,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGTAATCTTAGATACTGGCTCCAAGAACCAGATGCATGTGACCAGTATAGTGTGATGTTTGATGGAGGAGCTAAAACAGCTATTTATTTGAATACCAATCCAGAACCCACACTTCTTCAAGAAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122669203
+   ],
+   "donor24": "CCCACACTTCTTCAAGAACGTGAA",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122669873
+   ],
+   "tail24": "TCCTGGACTGAAACATATGTTGAG",
+   "cls": "cis",
+   "dist": 670,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TCCTGGACTGAAACATATGTTGAGTGGTCACCACGGGGAACTTACTTAGCCACTTTCCATTTTCGAGGTGTGGCTTTGTGGGTAGGCGAAAAATTTGAGCAATTTGTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL3",
+   "donor": [
+    "OX387450.1",
+    "+",
+    8341153
+   ],
+   "donor24": "TAGGCGACGATTCTACAAGAACTG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    8342240
+   ],
+   "tail24": "GTATAAGTCTAAAAAGAAGGCATT",
+   "cls": "cis",
+   "dist": 1087,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTATAAGTCTAAAAAGAAGGCATTTACTAAGTATTCCAAGAAATGGTCTGAAGAT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn10",
+   "donor": [
+    "OX387450.1",
+    "-",
+    19113855
+   ],
+   "donor24": "TGTACTGGAATTCGTGTGGCACAT",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    19113424
+   ],
+   "tail24": "TTGGCTTTAAAACATAGACAAGGC",
+   "cls": "cis",
+   "dist": 431,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TTGGCTTTAAAACATAGACAAGGCAAGCATCATAAAATGAGAATTGTTATCTTTGTGGGTAGTCCTATTGACGATGATGACAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn10",
+   "donor": [
+    "OX387450.1",
+    "-",
+    19112153
+   ],
+   "donor24": "GATATTGTAAATTTTGGAGAAGAT",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    19111799
+   ],
+   "tail24": "GCTACCAATACTGATAAATTAACT",
+   "cls": "cis",
+   "dist": 354,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GCTACCAATACTGATAAATTAACTTTATTTATAAACACTCTTAATGGTAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpn10",
+   "donor": [
+    "OX387450.1",
+    "-",
+    19113337
+   ],
+   "donor24": "CCTATTGACGATGATGACAAAGAA",
+   "acceptor": [
+    "OX387450.1",
+    "-",
+    19112222
+   ],
+   "tail24": "ATTATAAAGCTTGCAAAAAAATTC",
+   "cls": "cis",
+   "dist": 1115,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATTATAAAGCTTGCAAAAAAATTCAAGAAAGAGAAAGTATGTGTGGATATTGTAAATTTTGGAGAAGATGCTACCAATACTGATAAATTAACTTTATTTATAAACACTCTTAATGGTAAAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL15",
+   "donor": [
+    "OX387447.1",
+    "+",
+    70934574
+   ],
+   "donor24": "CGAAGCCATCAGTCTATTGCAGAA",
+   "acceptor": [
+    "OX387447.1",
+    "+",
+    70938462
+   ],
+   "tail24": "GAACGTGTGGGACGTAGATGCAAA",
+   "cls": "cis",
+   "dist": 3888,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GAACGTGTGGGACGTAGATGCAAAGCACTTCGAGTTTTGAATTCTTATTGGGTAGCCCAAGATTCCACTTATAAATTCTATGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF2alpha",
+   "donor": [
+    "OX387440.1",
+    "+",
+    18754175
+   ],
+   "donor24": "TCTACTGAAGATATGCCGATAAAG",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    18755900
+   ],
+   "tail24": "ATCAATTTAATAGCTCCTCCTCTG",
+   "cls": "cis",
+   "dist": 1725,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATCAATTTAATAGCTCCTCCTCTGTATGTATGTACTACAACAAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Rpt6",
+   "donor": [
+    "OX387448.1",
+    "+",
+    107810936
+   ],
+   "donor24": "GCTCTTGGCATTGCACAACCTAAA",
+   "acceptor": [
+    "OX387448.1",
+    "+",
+    107812145
+   ],
+   "tail24": "GGTGTTTTACTTTATGGTCCACCA",
+   "cls": "cis",
+   "dist": 1209,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GGTGTTTTACTTTATGGTCCACCAGGTACTGGAAAGACACTTCTTGCAAGAGCTGTTGCTCACCATACAGATTGTACTTTCATTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CG7483",
+   "donor": [
+    "OX387443.1",
+    "-",
+    75271714
+   ],
+   "donor24": "TAACAGAGAATTGTACATTCACAG",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    75271484
+   ],
+   "tail24": "GATTGGTCGTTCTGGTAGATTTGG",
+   "cls": "cis",
+   "dist": 230,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GATTGGTCGTTCTGGTAGATTTGGAAGAAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CG7483",
+   "donor": [
+    "OX387443.1",
+    "-",
+    75272707
+   ],
+   "donor24": "GAAAGAATTTCGATCTGGACAGAC",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    75271822
+   ],
+   "tail24": "ACGTGTGCTTATTACTACTGATGT",
+   "cls": "cis",
+   "dist": 885,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ACGTGTGCTTATTACTACTGATGTATGGGCCAGAGGCATTGATGTACAGCAAGTGTCATTGGTTATAAATTATGATCTACCAAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_CG7483",
+   "donor": [
+    "OX387443.1",
+    "-",
+    75271356
+   ],
+   "donor24": "AGATTGATGAAATGCCCATGAATG",
+   "acceptor": [
+    "OX387443.1",
+    "-",
+    75271254
+   ],
+   "tail24": "TGGCTGATCTTATTTAAGAAAAGT",
+   "cls": "cis",
+   "dist": 102,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TGGCTGATCTTATTTAAGAAAAGTACTTCATCCACTTATGTTTACCAAGTGACTTCATTATGGC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3d1",
+   "donor": [
+    "OX387447.1",
+    "-",
+    117903347
+   ],
+   "donor24": "CTTATCAAGATCGACGTTATGCTA",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    117902812
+   ],
+   "tail24": "ATAAATATCAAAGTCAGTTTGGTG",
+   "cls": "cis",
+   "dist": 535,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATAAATATCAAAGTCAGTTTGGTGCTGGCAGTCAATATGCTTACTTTCATGAAGAGGATGAAACAACTTTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3d1",
+   "donor": [
+    "OX387447.1",
+    "-",
+    117904338
+   ],
+   "donor24": "TCGAAAAATGATCGACTAGGAAAG",
+   "acceptor": [
+    "OX387447.1",
+    "-",
+    117903393
+   ],
+   "tail24": "GTTGCTGATTGGACTGGGAACACT",
+   "cls": "cis",
+   "dist": 945,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTTGCTGATTGGACTGGGAACACTTATCAAGATCGACGTTATGCTAATAAATATCAAAGTCAGTTTGGTGCTGGCAGTCAATATGCTTACTTTCATGAAGAGGATGAAACAACTTTC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpS16",
+   "donor": [
+    "OX387445.1",
+    "-",
+    80047973
+   ],
+   "donor24": "TCCGTACAAGTTTTCGGTAGGAAA",
+   "acceptor": [
+    "OX387445.1",
+    "-",
+    80045365
+   ],
+   "tail24": "AAAACAGCTACAGCTGTTGCTTAT",
+   "cls": "cis",
+   "dist": 2608,
+   "reads": 1,
+   "offsets": 1,
+   "read": "AAAACAGCTACAGCTGTTGCTTATTGTAAAAATGGAAATGGTCTATTAAAAGTGAATGGAAGACCTCTTGATTTATTAGAACCTCAAATTCTAAAATATAAGCTTTTGGAGCCTA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_Hsc70_5",
+   "donor": [
+    "OX387449.1",
+    "-",
+    76772603
+   ],
+   "donor24": "AAGAGTCAGTTGCCAGAAGAGGAG",
+   "acceptor": [
+    "OX387449.1",
+    "-",
+    76772388
+   ],
+   "tail24": "GTAACTAATATCAAAAAGCGAATT",
+   "cls": "cis",
+   "dist": 215,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GTAACTAATATCAAAAAGCGAATTGAAGAAGTAAGGCAGCTAATATCCAACAAAGACCAAGAATCTCCTGAAACATTAC",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF3b",
+   "donor": [
+    "OX387450.1",
+    "+",
+    122675136
+   ],
+   "donor24": "CTGTAGACAGTATTGAAATTAAAG",
+   "acceptor": [
+    "OX387450.1",
+    "+",
+    122677499
+   ],
+   "tail24": "ATAGTATTGTTGCTTTTGCTTGGG",
+   "cls": "cis",
+   "dist": 2363,
+   "reads": 1,
+   "offsets": 1,
+   "read": "ATAGTATTGTTGCTTTTGCTTGGGAACCTATTGGAAATAAATTTGCTGTAATACATGGAGATAGTCCAAACATCTGTGTTAGCTTTTACGGAATAAAACCAGGCGGAACAGTCAG",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_eIF2alpha",
+   "donor": [
+    "OX387440.1",
+    "+",
+    18753028
+   ],
+   "donor24": "TGATATTTTTAAACATGCTGTCAA",
+   "acceptor": [
+    "OX387440.1",
+    "+",
+    18753817
+   ],
+   "tail24": "TGATCCAAGTATTTTAGATGAATG",
+   "cls": "cis",
+   "dist": 789,
+   "reads": 1,
+   "offsets": 1,
+   "read": "TGATCCAAGTATTTTAGATGAATGTAATTTGGATCCTGATACAAAAAGTACACTTTTAGCAAATATCAAAAGAA",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_TfIIS",
+   "donor": [
+    "OX387443.1",
+    "+",
+    91625264
+   ],
+   "donor24": "CCGATAACATTGGATATACTCCAA",
+   "acceptor": [
+    "OX387443.1",
+    "+",
+    91625364
+   ],
+   "tail24": "AAAACAAGAATTGGCATGACTGTC",
+   "cls": "cis",
+   "dist": 100,
+   "reads": 1,
+   "offsets": 1,
+   "read": "AAAACAAGAATTGGCATGACTGTCAATTCT",
+   "c2h2_open": false
+  },
+  {
+   "kind": "HK",
+   "gene": "HK_RpL27A",
+   "donor": [
+    "OX387445.1",
+    "+",
+    130188887
+   ],
+   "donor24": "TAAGTCATGGACATGGACGAATAG",
+   "acceptor": [
+    "OX387445.1",
+    "+",
+    130190874
+   ],
+   "tail24": "GCAAACATCGTAAGCATCCTGGTG",
+   "cls": "cis",
+   "dist": 1987,
+   "reads": 1,
+   "offsets": 1,
+   "read": "GCAAACATCGTAAGCATCCTGGTGGTCGTGGTAATGCTGGTGGTATGCATCATCATAGAATCAACTTTGATAAATACCA",
+   "c2h2_open": false
+  }
+ ]
+}

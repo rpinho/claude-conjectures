@@ -1,0 +1,42 @@
+{
+ "Isca": {
+  "run": "SRR34872353",
+  "reads": 12000000,
+  "junctions_tested": 20,
+  "replicated": 9,
+  "reads_on_junctions": 23,
+  "control_probes": 100,
+  "control_hit": 0,
+  "control_reads": 0
+ },
+ "Udiv": {
+  "run": "SRR19626862",
+  "reads": 10000000,
+  "junctions_tested": 8,
+  "replicated": 1,
+  "reads_on_junctions": 1,
+  "control_probes": 40,
+  "control_hit": 0,
+  "control_reads": 0
+ },
+ "Tgig": {
+  "run": "SRR11233735",
+  "reads": 8000000,
+  "junctions_tested": 24,
+  "replicated": 7,
+  "reads_on_junctions": 22,
+  "control_probes": 120,
+  "control_hit": 0,
+  "control_reads": 0
+ },
+ "Crot": {
+  "run": "SRR14663349",
+  "reads": 8000000,
+  "junctions_tested": 4,
+  "replicated": 1,
+  "reads_on_junctions": 1,
+  "control_probes": 20,
+  "control_hit": 0,
+  "control_reads": 0
+ }
+}
