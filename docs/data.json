@@ -60,7 +60,7 @@
     "grant_120k_fit": "EXCEEDS_GRANT",
     "cro_roi_10": 7,
     "ext_verdict": "EXTENDED_NEW_DISCOVERY",
-    "ext_finding": "Two uncited Atlantic horseshoe crab eye libraries yielded 12 interchromosomal GT\u2013AG junctions, including four candidates with donor-frame C2H2 motifs absent from the public probe panel. Five independent house-spider short-read projects reproduced seven Iso-Seq junctions, with no junction-spanning peptide detected in the tested proteomics dataset.",
+    "ext_finding": "Wave-2 8-species chelicerate scan (160M reads) found 144 interchromosomal BTB-ZF junctions (108 entering C2H2 zinc-finger exons; 144/151 canonical AG; vs 8/3,536 housekeeping controls), extending Anthropic's horseshoe-crab/spider claim to a new clade: deer tick (Ixodes scapularis, 20 inter-scaffold junctions, 9/20 replicated in an independent tick sample across 23 reads vs 0/100 controls), plus Tachypleus gigas (24 junctions, 7/24 replicated), T. tridentatus (9), Carcinoscorpius (4), and Uloborus spider (8). Earlier eye-library scan also found 12 Limulus GT-AG junctions and 7 spider Iso-Seq junctions.",
     "null_score": 63,
     "null_rating": "Mixed",
     "stack_rank": 2
