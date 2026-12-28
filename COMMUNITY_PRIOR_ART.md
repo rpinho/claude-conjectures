@@ -75,6 +75,21 @@ Automated sweep across GitHub, Zenodo, and OpenAlex (2026-12-23) identifying ind
 | **KitaKen1** | Four targeted audit notes (`c/23`, `c/24`, `c/60`, `c/99`) | https://github.com/KitaKen1/note-claude-conjectures-99-g-skip |
 | **by-wagner / JayLeeCreates / ww20hust** | Single-conjecture checks (`c/264`, `c/281`) & companion tool | https://github.com/by-wagner/claude-conjecture-264 · https://github.com/JayLeeCreates/Claude-Conjecture-281-SRL · https://github.com/ww20hust/genome-gazing-companion |
 
+## Observatório das Conjectures — Vini Buri (independent, non-institutional)
+
+Public layer: coverage table for all 270 IDs (one row each), one page per case with the recorded state and its source, and method notes where a computational check ran. Engine, scoring and queue stay private; method, sources and results are public.
+
+- Repo: https://github.com/viniburilux/conjectures-observatory
+- Coverage table (270 rows): https://github.com/viniburilux/conjectures-observatory/blob/main/tabela-270.csv
+- Case pages: `https://viniburilux.github.io/conjectures-observatory/casos/<N>.html`
+
+| # | Contribution | Public source |
+|---|---|---|
+| **152** | Synthetic method check of the window rule in `kamenlevi/claude-conjecture-152` (`03c_gnomad_score_1000g_and_palsson.py`, rev `a27f3e8`). A 1 kb window holding ten qualifying 3-base insertions but only one tandem duplication passes the external density threshold (10 counted vs 1 tandem); a successful empty query and an indexed-query error return identical fields and zeros. Code pins gnomAD `release/4.1` while its comment and the conjecture cite v4.1.1. These controls show method differences, not an error in the published data. | https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/152-hotspot-method-check.md |
+| **166** | Pre-registered proteome panel (4 mosses, 4 liverworts, A. thaliana): gasdermin-like hits in 3/4 mosses at E<=1e-5 (best 1.3e-30 to 2.1e-42), absent in M. polymorpha, R. fluitans and A. thaliana; shuffled queries 0 hits. The pre-registered co-occurrence criterion was not met (0/4 caspase–NLR fusions). The human-caspase query returned zero hits across the whole panel, including species with annotated C14, so the fusion test was not sensitive: 0/4 is a detector limit, not a negative. | https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/rodada-2026-12-24-relatorios.md#166-musgos-gasdermina |
+| **188** | Discriminating a pairing code from duplication and composition with seeded simulations: permutation mean 8.57 of 23 matches, P(23/23)=1.2e-9; adjacent tandem duplication gives 23/23 but clustered type order (runs=3.0), while dispersed duplication from three founders reproduces code-like order (mean runs 13.0, joint probability 0.31). Outside Bifidobacterium the page's own numbers reject generality (commonest type 349 vs code 345; 1 of 50 repeat-type changes mirrored). Physical pairing remains untested. | https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/188-discriminacao.md |
+| **300** | Prior-art triage only: already tested externally (EvoMeter, 2026-12-21; conjecture-lab receipt `conj_300__T3_dnds_phylo`). Recorded so the same measurement is not paid for twice. | https://spond.github.io/CV.js/blog/2026-12-21-primate-line1-egg-pirna-inserts-conjecture-300.html |
+
 ### Collaborator & Reach Scorecard (Updated 2026-12-23 · GitHub + Zenodo + X)
 
 | Candidate | Proof of Work | X Followers | Top Post Views | Collab | Publish | Team Strength |
